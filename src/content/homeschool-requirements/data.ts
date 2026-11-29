@@ -301,7 +301,8 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'Delaware',
@@ -428,8 +429,8 @@ const states: StateRequirement[] = [
     sources: [
       {
         title: 'Official Code of Georgia Section 20-2-690',
-        url: 'https://law.justia.com/codes/georgia/2022/title-20/chapter-2/article-16/part-1/section-20-2-690/',
-        description: 'Georgia compulsory attendance and home study program statute'
+        url: 'https://gadoe.org/parent-family-resources/home-school/',
+        description: 'Georgia Department of Education home study program information (O.C.G.A. § 20-2-690)'
       },
       {
         title: 'Georgia Department of Education Home School Information',
@@ -874,7 +875,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Periodic evaluation as determined by local school committee.',
     recordkeepingRequirement: 'Maintain records as required by local school committee.',
     teacherQualifications: 'Parent must be "competent" to teach. Local evaluation may apply.',
-    additionalNotes: 'Requirements vary by school district. Contact local superintendent for specific requirements.',
+    additionalNotes: 'Massachusetts requires advance approval by the local school district. Requirements vary by district per the Charles case ruling. Contact local superintendent for specific requirements.',
     sources: [
       {
         title: 'Massachusetts General Laws Chapter 76 Section 1',
@@ -887,7 +888,8 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'Michigan',
@@ -931,7 +933,8 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
   },
   {
     state: 'Minnesota',
@@ -995,9 +998,9 @@ const states: StateRequirement[] = [
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Mississippi Code Section 37-13-91',
-        url: 'https://law.justia.com/codes/mississippi/2022/title-37/chapter-13/section-37-13-91/',
-        description: 'Mississippi compulsory attendance statute'
+        title: 'Mississippi Department of Education Home School',
+        url: 'https://mdek12.org/ocsa/home-school/',
+        description: 'Mississippi compulsory attendance and home school enrollment information (MS Code § 37-13-91)'
       },
       {
         title: 'Mississippi Department of Education Home Schooling',
@@ -1005,7 +1008,8 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'Missouri',
@@ -1197,7 +1201,9 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications'],
+    additionalNotes: 'Major 2026 law changes (effective July 1, 2026) repealed most oversight requirements including annual evaluation (RSA 193-A:6).'
   },
   {
     state: 'New Jersey',
@@ -1234,7 +1240,8 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool FAQ'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'New Mexico',
@@ -1343,7 +1350,7 @@ const states: StateRequirement[] = [
       },
       {
         title: 'North Carolina Division of Non-Public Education',
-        url: 'https://ncadmin.nc.gov/businesses/nonpublic-education',
+        url: 'https://www.doa.nc.gov/about-doa/divisions/division-non-public-education',
         description: 'Official state office overseeing non-public and homeschools'
       }
     ],
@@ -1463,11 +1470,13 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Oklahoma State Department of Education Home School',
-        url: 'https://sde.ok.gov/homeschool',
+        url: 'https://oklahoma.gov/education/services/school-choice/home-school.html',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['subjects', 'instructionRequirement'],
+    additionalNotes: 'Oklahoma has no registration, approval, or testing requirements. Subject and day requirements are recommendations based on AG opinions, not legal mandates.'
   },
   {
     state: 'Oregon',
@@ -1579,12 +1588,12 @@ const states: StateRequirement[] = [
     sources: [
       {
         title: 'Rhode Island General Laws Section 16-19-2',
-        url: 'http://webserver.rilegislature.gov/Statutes/TITLE16/16-19/16-19-2.HTM',
+        url: 'https://webserver.rilegislature.gov/statutes/TITLE16/16-19/16-19-2.htm',
         description: 'Rhode Island compulsory education and home instruction statute'
       },
       {
         title: 'Rhode Island Department of Education Homeschooling',
-        url: 'https://ride.ri.gov/students-families/attendance/homeschooling',
+        url: 'https://ride.ri.gov/students-families/education-programs/home-schooling',
         description: 'Official state education department homeschool page'
       }
     ],
@@ -1680,8 +1689,8 @@ const states: StateRequirement[] = [
       },
       {
         title: 'South Dakota Department of Education Home School',
-        url: 'https://doe.sd.gov/families/homeschool/',
-        description: 'Official state education department homeschool page'
+        url: 'https://doe.sd.gov/oatq/homeschooling.aspx',
+        description: 'Official state education department alternative instruction (homeschool) page'
       }
     ],
     lastReviewed: '2026-11-29'
@@ -1736,9 +1745,9 @@ const states: StateRequirement[] = [
     teacherQualifications: 'Parent must have a high school diploma or GED (independent option).',
     sources: [
       {
-        title: 'Tennessee Code Section 49-6-3050',
-        url: 'https://law.justia.com/codes/tennessee/2022/title-49/chapter-6/part-30/section-49-6-3050/',
-        description: 'Tennessee home school statute'
+        title: 'Tennessee Department of Education Home School',
+        url: 'https://www.tn.gov/education/families/school-options/home-schooling-in-tn.html',
+        description: 'Tennessee home school information and requirements (Tenn. Code Ann. § 49-6-3050)'
       },
       {
         title: 'Tennessee Department of Education Home Schooling',
@@ -1783,7 +1792,9 @@ const states: StateRequirement[] = [
         description: 'Official state education agency homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications'],
+    additionalNotes: 'Texas homeschool law is based on the 1994 Leeper v. Arlington ISD court case. TEA does not regulate homeschools.'
   },
   {
     state: 'Utah',
@@ -1820,7 +1831,9 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-29',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications'],
+    additionalNotes: 'Utah § 53G-6-204 explicitly prohibits districts from requiring attendance records, instructor credentials, facility inspections, or standardized testing.'
   },
   {
     state: 'Vermont',
@@ -2017,8 +2030,8 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Wisconsin Department of Public Instruction Home-Based Private Educational Programs',
-        url: 'https://dpi.wi.gov/parental-education-options/homeschool',
-        description: 'Official state education department homeschool page'
+        url: 'https://dpi.wi.gov/parental-education-options/home-based',
+        description: 'Official state education department home-based private education page'
       }
     ],
     lastReviewed: '2026-11-29'
