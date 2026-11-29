@@ -10,6 +10,9 @@ export function PicoFooter() {
       <nav aria-label="Footer navigation">
         <ul>
           <li>
+            <Link href="/homeschool-requirements">State Requirements</Link>
+          </li>
+          <li>
             <Link href="/help">Help</Link>
           </li>
           <li>

@@ -1,9 +1,10 @@
 import { getAllPosts } from '@/lib/blog'
 import { getLandingContent, getRegisteredCurriculumIds } from '@/content/curricula'
+import { getAllStates } from '@/content/homeschool-requirements'
 
 const SITE_URL = 'https://lessonhollow.com'
 
-const SUMMARY = `Lesson Hollow is an online dashboard for homeschool families with AI assistance for managing curricula. Parents build or import curricula, enroll children (called players), and track daily learning tasks. The platform includes a Model Context Protocol (MCP) server that lets AI assistants create curriculums, enroll children, and work the daily task list. One parent account can follow up to 20 children. The app is open source under the MIT license.`
+const SUMMARY = `Lesson Hollow is an online dashboard for homeschool families with AI assistance for managing curricula. Parents build or import curricula, enroll children (called players), and track daily learning tasks. The platform includes a Model Context Protocol (MCP) server that lets AI assistants create curriculums, enroll children, and work the daily task list. One parent account can follow up to 20 children. The app is open source under the MIT license. Lesson Hollow also provides a free tool showing homeschool requirements for all 50 United States plus Washington D.C.`
 
 const STATIC_PAGES: Array<{ title: string; path: string; description: string }> = [
   {
@@ -71,6 +72,24 @@ const STATIC_PAGES: Array<{ title: string; path: string; description: string }> 
     description:
       'Full source code, curriculum CSV examples, and format documentation. MIT license.',
   },
+  {
+    title: 'Homeschool Requirements by State',
+    path: '/homeschool-requirements',
+    description:
+      'Find homeschool laws and requirements for all 50 United States plus Washington D.C. Learn about notice requirements, required subjects, testing, recordkeeping, and teacher qualifications.',
+  },
+  {
+    title: 'Compare State Homeschool Requirements',
+    path: '/homeschool-requirements/compare',
+    description:
+      'Compare homeschool laws between two states side by side. See differences in notice, subjects, testing, recordkeeping, and teacher qualifications.',
+  },
+  {
+    title: 'Common Homeschool Requirements',
+    path: '/homeschool-requirements/common-ground',
+    description:
+      'What most states require for homeschooling. Find curriculum sequences that meet common state standards.',
+  },
 ]
 
 function generateLlmsTxt(): string {
@@ -113,6 +132,14 @@ function generateLlmsTxt(): string {
     const url = `${SITE_URL}/blog/${post.slug}`
     const description = post.description || post.excerpt || `${post.title} on the Lesson Hollow blog.`
     lines.push(`- [${title}](${url}): ${description}`)
+  }
+  lines.push('')
+
+  lines.push('## State Homeschool Requirements')
+  const states = getAllStates()
+  for (const state of states) {
+    const url = `${SITE_URL}/homeschool-requirements/${state.slug}`
+    lines.push(`- [${state.state} Homeschool Requirements](${url}): ${state.summary}`)
   }
 
   return lines.join('\n')
