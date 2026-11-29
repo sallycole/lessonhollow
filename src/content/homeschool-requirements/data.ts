@@ -41,11 +41,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Alabama State Department of Education Home Schooling Information',
-        url: 'https://www.alsde.edu/sec/ses/Pages/homeschool.aspx',
+        url: 'https://instructional-services.alsde.edu/homeschool',
         description: 'Official state education department homeschool information'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Alaska',
@@ -84,12 +84,12 @@ const states: StateRequirement[] = [
         description: 'Alaska compulsory education statute and homeschool exemption'
       },
       {
-        title: 'Alaska Department of Education and Early Development Homeschooling',
-        url: 'https://education.alaska.gov/homeschool',
-        description: 'Official state education department homeschool information'
+        title: 'Alaska Department of Education and Early Development Alternative Schooling Options',
+        url: 'https://education.alaska.gov/alaskan_schools/schooloptions',
+        description: 'Official state education department homeschool and correspondence options'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Arizona',
@@ -121,11 +121,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Arizona Department of Education Homeschool Information',
-        url: 'https://www.azed.gov/communications/homeschool',
+        url: 'https://www.azed.gov/parents',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Arkansas',
@@ -157,11 +157,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Arkansas Department of Education Home School Information',
-        url: 'https://dese.ade.arkansas.gov/Offices/learning-services/curriculum-and-instruction/home-school',
+        url: 'https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/notice-of-intent',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'California',
@@ -218,7 +218,7 @@ const states: StateRequirement[] = [
         description: 'Official CDE page on homeschooling and private school affidavit'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Colorado',
@@ -264,7 +264,7 @@ const states: StateRequirement[] = [
         description: 'Official CDE homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Connecticut',
@@ -297,11 +297,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Connecticut State Department of Education Homeschooling Information',
-        url: 'https://portal.ct.gov/sde/services/homeschooling',
+        url: 'https://portal.ct.gov/sde/homeschooling/homeschooling-in-connecticut',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Delaware',
@@ -350,11 +350,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Delaware Department of Education Home School Program',
-        url: 'https://www.doe.k12.de.us/Page/2498',
+        url: 'https://education.delaware.gov/families/k12/homeschools-and-private-schools/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Florida',
@@ -395,11 +395,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Florida Department of Education Home Education',
-        url: 'https://www.fldoe.org/schools/school-choice/other-school-choice-options/home-edu/',
+        url: 'https://www.fldoe.org/schools/school-choice/home-edu/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Georgia',
@@ -433,11 +433,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Georgia Department of Education Home School Information',
-        url: 'https://www.gadoe.org/External-Affairs-and-Policy/Policy/Pages/Home-Schools.aspx',
+        url: 'https://gadoe.org/parent-family-resources/home-school/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Hawaii',
@@ -471,11 +471,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Hawaii Department of Education Homeschool',
-        url: 'https://www.hawaiipublicschools.org/ParentsAndStudents/EnrollingInSchool/Pages/Homeschool.aspx',
+        url: 'https://hawaiipublicschools.org/enrolling-in-school/homeschool/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Idaho',
@@ -508,11 +508,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Idaho State Department of Education Home School',
-        url: 'https://www.sde.idaho.gov/student-engagement/attendance/homeschool.html',
+        url: 'https://www.sde.idaho.gov/about-us/departments/school-choice/home-school/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Illinois',
@@ -545,11 +545,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Illinois State Board of Education Homeschooling',
-        url: 'https://www.isbe.net/Pages/Home-Schooling.aspx',
+        url: 'https://www.isbe.net/Pages/Homeschool.aspx',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Indiana',
@@ -581,11 +581,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Indiana Department of Education Nonpublic Schools',
-        url: 'https://www.in.gov/doe/students/nonpublic-schools/',
+        url: 'https://www.in.gov/doe/students/homeschool-information/',
         description: 'Official state education department page on nonpublic schools'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Iowa',
@@ -636,11 +636,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Iowa Department of Education Competent Private Instruction',
-        url: 'https://educateiowa.gov/pk-12/options-educational-choice/competent-private-instruction-homeschooling',
+        url: 'https://educateiowa.gov/pk-12/educational-choice/homeschooling',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Kansas',
@@ -672,11 +672,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Kansas State Department of Education Private Schools',
-        url: 'https://www.ksde.org/Agency/Fiscal-and-Administrative-Services/School-Finance/Private-Schools',
+        url: 'https://www.ksde.org/agency/division-of-learning-services/special-education-and-title-services/title-services/non-accredited-private-schools',
         description: 'Official state education department page on private schools'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Kentucky',
@@ -709,11 +709,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Kentucky Department of Education Home School',
-        url: 'https://education.ky.gov/comm/Pages/Home-School.aspx',
+        url: 'https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Louisiana',
@@ -758,7 +758,7 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Maine',
@@ -803,7 +803,7 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Maryland',
@@ -844,11 +844,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Maryland State Department of Education Homeschooling',
-        url: 'https://marylandpublicschools.org/about/Pages/DSFSS/Homeschooling/index.aspx',
+        url: 'https://msde.maryland.gov/academics-0/home-instruction',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Massachusetts',
@@ -887,7 +887,7 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Michigan',
@@ -927,11 +927,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Michigan Department of Education Home Schooling',
-        url: 'https://www.michigan.gov/mde/services/academic-standards/home-schooling',
+        url: 'https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Minnesota',
@@ -965,11 +965,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Minnesota Department of Education Homeschool',
-        url: 'https://education.mn.gov/MDE/fam/nphs/Home/',
+        url: 'https://education.mn.gov/MDE/fam/nphs/index.htm',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Mississippi',
@@ -1001,11 +1001,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Mississippi Department of Education Home Schooling',
-        url: 'https://www.mdek12.org/Policy/home-school',
+        url: 'https://mdek12.org/ocsa/home-school/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Missouri',
@@ -1038,11 +1038,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Missouri Department of Elementary and Secondary Education Home Schools',
-        url: 'https://dese.mo.gov/quality-schools/school-laws-regulations/home-schools',
+        url: 'https://dese.mo.gov/transcripts-diplomas/homeschooling',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Montana',
@@ -1074,11 +1074,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Montana Office of Public Instruction Home Schools',
-        url: 'https://opi.mt.gov/Families-Students/Family-Student-Support/Home-Schools',
+        url: 'https://opi.mt.gov/Families-Students/Home-School',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Nebraska',
@@ -1111,11 +1111,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Nebraska Department of Education Exempt Schools (Home Schools)',
-        url: 'https://www.education.ne.gov/fos/exempt-schools-home-schools/',
+        url: 'https://www.education.ne.gov/fos/home-schools/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Nevada',
@@ -1148,11 +1148,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Nevada Department of Education Homeschool Information',
-        url: 'https://doe.nv.gov/Homeschool_Programs/',
+        url: 'https://doe.nv.gov/family/homeschool/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'New Hampshire',
@@ -1193,11 +1193,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'New Hampshire Department of Education Home Education',
-        url: 'https://www.education.nh.gov/who-we-are/division-of-learner-support/bureau-of-educational-opportunities/home-education',
+        url: 'https://www.education.nh.gov/partners/education-outside-public-school/home-education',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'New Jersey',
@@ -1230,11 +1230,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'New Jersey Department of Education Homeschooling',
-        url: 'https://www.nj.gov/education/genfo/faq/faq_homeschool.shtml',
+        url: 'https://www.nj.gov/education/families/homeschool/',
         description: 'Official state education department homeschool FAQ'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'New Mexico',
@@ -1267,11 +1267,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'New Mexico Public Education Department Home Schools',
-        url: 'https://webnew.ped.state.nm.us/bureaus/options-for-parents/home-schools/',
+        url: 'https://webnew.ped.state.nm.us/families/home-schools/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'New York',
@@ -1305,11 +1305,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'New York State Education Department Home Instruction',
-        url: 'https://www.nysed.gov/nonpublic-schools/information-home-instruction',
+        url: 'https://www.nysed.gov/nonpublic-schools/home-instruction',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'North Carolina',
@@ -1343,11 +1343,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'North Carolina Division of Non-Public Education',
-        url: 'https://ncadmin.nc.gov/public/private-and-homeschools',
+        url: 'https://ncadmin.nc.gov/businesses/nonpublic-education',
         description: 'Official state office overseeing non-public and homeschools'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'North Dakota',
@@ -1388,11 +1388,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'North Dakota Department of Public Instruction Home Education',
-        url: 'https://www.nd.gov/dpi/students-parents/home-education',
+        url: 'https://www.nd.gov/dpi/families/home-education',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Ohio',
@@ -1426,11 +1426,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Ohio Department of Education Home Schooling',
-        url: 'https://education.ohio.gov/Topics/Quality-School-Choice/Private-Schools/Home-Schooling',
+        url: 'https://education.ohio.gov/topics/ohio-education-options/home-schooling',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Oklahoma',
@@ -1463,11 +1463,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Oklahoma State Department of Education Home School',
-        url: 'https://sde.ok.gov/home-school',
+        url: 'https://sde.ok.gov/homeschool',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Oregon',
@@ -1501,11 +1501,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Oregon Department of Education Home Schooling',
-        url: 'https://www.oregon.gov/ode/students-and-family/schoolinghomeschooling/Pages/Home-Schooling.aspx',
+        url: 'https://www.oregon.gov/ode/students-and-family/Pages/Homeschooling.aspx',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Pennsylvania',
@@ -1545,11 +1545,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Pennsylvania Department of Education Home Education',
-        url: 'https://www.education.pa.gov/K-12/Home%20Education/Pages/default.aspx',
+        url: 'https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Rhode Island',
@@ -1584,11 +1584,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Rhode Island Department of Education Homeschooling',
-        url: 'https://ride.ri.gov/students-families/families/homeschooling',
+        url: 'https://ride.ri.gov/students-families/attendance/homeschooling',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'South Carolina',
@@ -1642,11 +1642,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'South Carolina Department of Education Homeschooling',
-        url: 'https://ed.sc.gov/parents/homeschooling/',
+        url: 'https://ed.sc.gov/educators/certification/homeschool/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'South Dakota',
@@ -1680,11 +1680,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'South Dakota Department of Education Home School',
-        url: 'https://doe.sd.gov/homeschool/',
+        url: 'https://doe.sd.gov/families/homeschool/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Tennessee',
@@ -1742,11 +1742,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Tennessee Department of Education Home Schooling',
-        url: 'https://www.tn.gov/education/families/school-options/home-schooling.html',
+        url: 'https://www.tn.gov/education/families/school-options/homeschool.html',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Texas',
@@ -1779,11 +1779,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Texas Education Agency Home Schooling',
-        url: 'https://tea.texas.gov/academics/learning-support-and-programs/home-schooling',
+        url: 'https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling',
         description: 'Official state education agency homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Utah',
@@ -1816,11 +1816,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Utah State Board of Education Home Schooling',
-        url: 'https://www.schools.utah.gov/schoolchoice/homeschool',
+        url: 'https://www.schools.utah.gov/schoolchoice/homeschool/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Vermont',
@@ -1858,7 +1858,7 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Virginia',
@@ -1899,11 +1899,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Virginia Department of Education Home Instruction',
-        url: 'https://www.doe.virginia.gov/families/private-home/home-instruction/index.shtml',
+        url: 'https://www.doe.virginia.gov/parents-students/home-instruction',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Washington',
@@ -1941,7 +1941,7 @@ const states: StateRequirement[] = [
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'West Virginia',
@@ -1980,11 +1980,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'West Virginia Department of Education Home School',
-        url: 'https://wvde.us/school-innovations/home-school/',
+        url: 'https://wvde.us/families/homeschool/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Wisconsin',
@@ -2017,11 +2017,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Wisconsin Department of Public Instruction Home-Based Private Educational Programs',
-        url: 'https://dpi.wi.gov/sms/homeschool',
+        url: 'https://dpi.wi.gov/parental-education-options/homeschool',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Wyoming',
@@ -2054,11 +2054,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Wyoming Department of Education Home-Based Educational Programs',
-        url: 'https://edu.wyoming.gov/for-parents-students/home-based-educational-programs/',
+        url: 'https://edu.wyoming.gov/for-parents-students/home-school/',
         description: 'Official state education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'District of Columbia',
@@ -2091,11 +2091,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Office of the State Superintendent of Education (OSSE) Homeschooling',
-        url: 'https://osse.dc.gov/service/homeschooling',
+        url: 'https://osse.dc.gov/page/homeschooling-district-local-requirements',
         description: 'Official District education department homeschool page'
       }
     ],
-    lastReviewed: '2024-11-01'
+    lastReviewed: '2026-11-29'
   }
 ]
 
