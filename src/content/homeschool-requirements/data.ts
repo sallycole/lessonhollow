@@ -33,6 +33,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing requirement in state law for either option.',
     recordkeepingRequirement: 'Church school: enrollment and attendance reporting only. Private tutor: keep a daily register of instruction hours and attendance.',
     teacherQualifications: 'Church school: none set by state law. Private tutor: must hold a certificate issued by the State Superintendent of Education.',
+    requires: { noticeRequirement: 'required', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
     sources: [
       {
         title: 'Alabama State Department of Education Homeschool Information',
@@ -89,6 +90,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing required for independent homeschoolers.',
     recordkeepingRequirement: 'No state-mandated recordkeeping for independent homeschoolers.',
     teacherQualifications: 'No qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Alaska Statutes Section 14.30.010',
@@ -128,6 +130,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Arizona Revised Statutes Section 15-802',
@@ -161,6 +164,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Arkansas Department of Education Home School Notice of Intent',
@@ -221,6 +225,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing required for private school or PSP options.',
     recordkeepingRequirement: 'Maintain attendance records. Keep faculty and course of study records on file.',
     teacherQualifications: 'Private school: capable of teaching (no credential required). Private tutor: credential required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'some' },
     sources: [
       {
         title: 'California Department of Education Homeschooling',
@@ -288,6 +293,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Students must be tested or evaluated at grades 3, 5, 7, 9, and 11.',
     recordkeepingRequirement: 'Keep permanent records, including attendance, test and evaluation results, and immunization records.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Colorado Department of Education Homeschool Information',
@@ -327,6 +333,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Connecticut State Department of Education Homeschooling in Connecticut',
@@ -372,6 +379,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No standardized testing required for single-family or multi-family schools.',
     recordkeepingRequirement: 'Report enrollment and attendance each year. The Department recommends keeping an academic portfolio (grades, attendance, test scores).',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Delaware Department of Education Homeschools and Private Schools',
@@ -420,6 +428,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Annual evaluation required through one of several approved methods.',
     recordkeepingRequirement: 'Maintain a portfolio of records for two years. Submit annual evaluation to superintendent.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     additionalNotes: 'File notice of termination with superintendent when homeschool program ends.',
     sources: [
       {
@@ -461,6 +470,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Standardized test every three years starting at end of third grade. Parents retain results.',
     recordkeepingRequirement: 'Keep standardized test scores, and write an annual progress assessment report for each student in each required subject.',
     teacherQualifications: 'Parent must have a high school diploma or GED.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'Georgia Department of Education Home School Overview',
@@ -506,6 +516,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Submit an annual progress report. Standardized tests are required in grades 3, 5, 8, and 10; test scores may serve as the progress report for that year.',
     recordkeepingRequirement: 'Keep a record of the planned curriculum: start and end dates, hours of instruction per week, subjects, how mastery is measured, and materials used.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Hawaii State Department of Education Homeschool',
@@ -546,6 +557,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state records requirement. The Department recommends keeping your own attendance and work records.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Idaho Department of Education Home School FAQ',
@@ -592,6 +604,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No recordkeeping is required. The State Board strongly encourages keeping good records.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Illinois State Board of Education Homeschooling Guide',
@@ -643,6 +656,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'Keep an accurate daily attendance record, provided on request of the Secretary of Education or the local superintendent.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Indiana Department of Education Homeschool Information',
@@ -701,6 +715,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'An annual evaluation applies only to Competent Private Instruction under Option 2 with dual enrollment or optional reporting.',
     recordkeepingRequirement: 'Not confirmed on a linked official page.',
     teacherQualifications: 'Option 1 uses a licensed practitioner. Option 2 and Independent Private Instruction require no license.',
+    requires: { noticeRequirement: 'some', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'none', teacherQualifications: 'some' },
     sources: [
       {
         title: 'Iowa Department of Education Homeschooling (Private Instruction)',
@@ -740,6 +755,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No state license required, but courses must be taught by competent instructors.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Kansas State Department of Education Nonaccredited Private Schools',
@@ -786,6 +802,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'Keep attendance records and scholarship reports (courses completed and grades), open to inspection by the local Director of Pupil Personnel.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Kentucky Department of Education Homeschool Information Packet',
@@ -835,6 +852,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No state testing required. Each renewal needs one form of evidence: a curriculum packet, standardized test scores, or a statement from a certified teacher.',
     recordkeepingRequirement: 'Keep enough of the year\'s work (subjects outline, materials list, work samples, or test scores) to provide the renewal documentation.',
     teacherQualifications: 'No teaching certification required; a parent or tutor may teach.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Louisiana Department of Education BESE Approved Home Study Guidelines',
@@ -882,6 +900,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'An annual assessment of academic progress, using one of the forms listed in the statute (such as a standardized achievement test), filed with the September 1 letter.',
     recordkeepingRequirement: 'Keep the information you file until the home instruction program ends, and make it available to the Commissioner on request.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Maine Revised Statutes Title 20-A Section 5001-A',
@@ -929,6 +948,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Portfolio review by the local school system, usually at the end of each semester and no more than three times per school year, unless supervised by a church school or approved nonpublic school.',
     recordkeepingRequirement: 'Maintain a portfolio of instructional materials and work samples.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Code of Maryland Regulations (COMAR) 13A.10.01.01 Home Instruction Program',
@@ -975,6 +995,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'The district reviews the plan, including its method of evaluation; evaluation terms are set by each district\'s approval.',
     recordkeepingRequirement: 'Not confirmed on a linked official page; set by each district\'s approval terms.',
     teacherQualifications: 'Districts may consider the competency of the parent when approving the plan.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     additionalNotes: 'Massachusetts requires advance approval by the local school district. Requirements vary by district per the Charles case ruling. Contact local superintendent for specific requirements.',
     sources: [
       {
@@ -1026,6 +1047,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No minimum qualifications, except that the teacher must be the child\'s parent or legal guardian.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Michigan Department of Education Home School Exemption (f)',
@@ -1068,6 +1090,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Every child ages 7 through 16 must take a nationally norm-referenced standardized achievement test each year, agreed with the superintendent.',
     recordkeepingRequirement: 'Not confirmed on a linked official page.',
     teacherQualifications: 'Each instructor must meet one of five requirements: a Minnesota teaching license, supervision by a licensed teacher, an accredited or recognized school, a bachelor\'s degree, or being the parent of a child who is assessed each year.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
     sources: [
       {
         title: 'Minnesota Statutes Section 120A.22',
@@ -1113,6 +1136,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No records are required. The Department advises keeping a copy of the enrollment form.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Mississippi Department of Education Home School',
@@ -1160,6 +1184,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing required.',
     recordkeepingRequirement: 'Keep a plan book, diary, or other written record of subjects taught and activities; a portfolio of work samples; and a record of evaluations of academic progress (or equivalent evidence). These requirements do not apply to students 16 or older.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Missouri Revised Statutes Section 167.012',
@@ -1204,6 +1229,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'Keep pupil attendance records and make them available to the county superintendent on request.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Montana Code Annotated Section 20-5-109',
@@ -1245,6 +1271,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping. Keeping attendance, transcript, and immunization records is advised.',
     teacherQualifications: 'No teaching certificate or diploma required. Instructors must not have certain felony convictions (section 79-1601, effective July 18, 2026).',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     additionalNotes: 'The Department of Education no longer collects curriculum information (LB 1027, 2024). Rule 13 governing exempt schools took effect June 28, 2026.',
     sources: [
       {
@@ -1292,6 +1319,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No standardized testing required.',
     recordkeepingRequirement: 'No records are required beyond the educational plan, which the parent must be ready to present to a court if required.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Nevada Revised Statutes Chapter 388D',
@@ -1333,6 +1361,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No evaluation or testing required (annual evaluation repealed July 1, 2026).',
     recordkeepingRequirement: 'No records required.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     additionalNotes: 'HB 1268 (2026) repealed the notice, subject, record, and annual evaluation requirements effective July 1, 2026. Parents may file an optional certificate of completion with the Department of Education.',
     sources: [
       {
@@ -1373,6 +1402,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No state or district standardized test is required, and the local board does not review the program.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No teaching certification required.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'New Jersey Department of Education Homeschooling Questions and Answers',
@@ -1408,6 +1438,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No standardized testing required.',
     recordkeepingRequirement: 'Maintain immunization records or a waiver for each student.',
     teacherQualifications: 'High school diploma or equivalent required for the instructor.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'New Mexico Public Education Department Home Schooling',
@@ -1449,6 +1480,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Annual assessment required. File quarterly reports with school district.',
     recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
     teacherQualifications: 'Instruction must be given by a competent teacher; no specific credential is required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'New York Codes, Rules and Regulations (NYCRR) Title 8 Section 100.10 Home Instruction',
@@ -1501,6 +1533,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Each student takes a nationally standardized achievement test every academic year. Keep results for at least one year and provide them to the Division if requested.',
     recordkeepingRequirement: 'Maintain attendance and immunization records. Keep test records for at least one year.',
     teacherQualifications: 'Parent must have a high school diploma or equivalent.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'North Carolina Division of Non-Public Education Home School Requirements',
@@ -1551,6 +1584,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Standardized achievement test in grades 4, 6, 8, and 10, unless the parent is licensed or approved to teach, holds a bachelor\'s degree, passed a national teacher exam, or files a philosophical, moral, or religious objection.',
     recordkeepingRequirement: 'Keep an annual record of courses taken and academic progress assessments, including any test results.',
     teacherQualifications: 'The parent must hold a high school diploma or GED (General Educational Development) diploma, or be monitored by a licensed teacher for the first two years.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'North Dakota Century Code Chapter 15.1-23',
@@ -1591,6 +1625,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No assessment required by the home education law.',
     recordkeepingRequirement: 'No records required by the home education law.',
     teacherQualifications: 'No qualifications required by the home education law.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Ohio Revised Code Section 3321.042',
@@ -1635,6 +1670,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     additionalNotes: 'Oklahoma has no registration, approval, or testing requirements.',
     sources: [
       {
@@ -1678,6 +1714,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Your child must take an approved comprehensive exam in grades 3, 5, 8, and 10, given by a qualified neutral person.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Oregon Revised Statutes Chapter 339 (Section 339.035)',
@@ -1725,6 +1762,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
     recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
     teacherQualifications: 'The supervising parent must have a high school diploma or its equivalent.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'Pennsylvania Department of Education Home Education and Private Tutoring Guide',
@@ -1771,6 +1809,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'The parent and school committee agree on how progress will be evaluated, which may include testing at regular intervals.',
     recordkeepingRequirement: 'Keep attendance registers like those of public schools and return them as required.',
     teacherQualifications: 'No minimum education requirement for parents.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     additionalNotes: 'Requirements may vary by school district. Contact the local school committee for specific procedures.',
     sources: [
       {
@@ -1830,6 +1869,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Option 1: students take the annual statewide tests. Options 2 and 3: no state testing in the statute; the association sets its own academic standards.',
     recordkeepingRequirement: 'Options 1 and 3: keep a plan book or diary, a portfolio of work samples, and progress records, with a semiannual progress report (submitted to the district under Option 1).',
     teacherQualifications: 'The parent must hold at least a high school diploma or GED (General Educational Development) certificate. Option 1 also accepts a bachelor\'s degree.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'required' },
     sources: [
       {
         title: 'South Carolina Code Sections 59-65-40, 59-65-45, and 59-65-47',
@@ -1870,6 +1910,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing is required by Section 13-27-3.',
     recordkeepingRequirement: 'No records are required by Section 13-27-3.',
     teacherQualifications: 'The instructor is not required to be certified.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'South Dakota Codified Laws Section 13-27-3',
@@ -1916,6 +1957,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Independent home school students in grades 5, 7, and 9 take a nationally normed standardized test or the state assessment.',
     recordkeepingRequirement: 'Not confirmed on a linked official page. For umbrella schools, the church-related school keeps records.',
     teacherQualifications: 'Independent home school: the parent must hold a high school diploma or an approved equivalency credential.',
+    requires: { noticeRequirement: 'some', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'some', recordkeepingRequirement: 'none', teacherQualifications: 'some' },
     sources: [
       {
         title: 'Tennessee Department of Education Home Schooling in Tennessee',
@@ -1956,6 +1998,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     additionalNotes: 'Texas homeschool law rests on the 1994 Texas Supreme Court decision in Texas Education Agency v. Leeper, which recognized bona fide home schools as private schools. The Texas Education Agency does not regulate, monitor, approve, or register homeschools.',
     sources: [
       {
@@ -2008,6 +2051,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Parents evaluate their own instruction. Districts may not require standardized or other testing.',
     recordkeepingRequirement: 'Districts may not require records of instruction or attendance.',
     teacherQualifications: 'Districts may not require instructor credentials.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     additionalNotes: 'Utah Code 53G-6-204 (as amended in 2025) replaced the annual affidavit with a one-time notification and prohibits districts from requiring attendance records, instructor credentials, facility inspections, or testing. On request, the local school board must share recommended grade level knowledge and skills.',
     sources: [
       {
@@ -2044,6 +2088,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Assess each student at the end of the school year and keep the result. It is no longer sent to the Agency unless you want it reviewed.',
     recordkeepingRequirement: 'Keep your Minimum Course of Study and documentation of each student\'s progress.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Vermont Agency of Education Home Study',
@@ -2088,6 +2133,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'By August 1 after each school year, give the superintendent a standardized test composite at or above the fourth stanine (or equivalent ACT, SAT, or PSAT score), or an evaluation showing adequate progress.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'The parent must meet one of four options: hold a high school diploma, be a teacher with Board-prescribed qualifications, provide a program of study or curriculum, or show the ability to provide an adequate education.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
     sources: [
       {
         title: 'Code of Virginia Section 22.1-254.1',
@@ -2129,6 +2175,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Each year, a standardized achievement test approved by the State Board of Education, or an assessment by a certificated person.',
     recordkeepingRequirement: 'Keep test scores or annual assessments and immunization records, and forward them (with any other instructional records) if your child transfers to a school.',
     teacherQualifications: 'The parent must be supervised by a certificated person, have 45 college quarter credit hours (or the semester equivalent), complete a course in home-based instruction, or be deemed qualified by the local superintendent.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'Revised Code of Washington 28A.200.010',
@@ -2174,6 +2221,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'Obtain an academic assessment every year (standardized test, public school testing, portfolio review by a certified teacher, or an agreed alternative). Submit results for grades 3, 5, 8, and 11 to the county superintendent by June 30.',
     recordkeepingRequirement: 'No specific state requirements, but records are recommended.',
     teacherQualifications: 'The instructor must submit evidence of a high school diploma or equivalent, or a post-secondary degree or certificate.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
     sources: [
       {
         title: 'West Virginia Department of Education Homeschool State Code',
@@ -2214,6 +2262,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Wisconsin Department of Public Instruction Home-Based Private Educational Programs',
@@ -2255,6 +2304,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Wyoming Statutes Title 21',
@@ -2296,6 +2346,7 @@ const states: StateRequirement[] = [
     assessmentRequirement: 'No testing required. The Office of the State Superintendent of Education may review the portfolio on request.',
     recordkeepingRequirement: 'Keep a portfolio of the student\'s work and materials for at least one year and make it available for review on request.',
     teacherQualifications: 'The parent must have a high school diploma or its equivalent, or petition for a waiver.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'Office of the State Superintendent of Education Homeschooling',
@@ -2314,36 +2365,37 @@ const states: StateRequirement[] = [
   }
 ]
 
-const commonRequirements = [
+// State counts for these categories are computed from each state's `requires` entry (see counts.ts).
+const commonRequirements: HomeschoolData['commonRequirements'] = [
   {
+    field: 'noticeRequirement',
     category: 'Notice to State or Local Authority',
-    description: 'Most states require parents to notify the state department of education, local school district, or superintendent of their intent to homeschool. This notification typically includes the names and ages of children being homeschooled.',
-    stateCount: 38
+    description: 'Parents notify or register with the state education agency, the local school district, or the superintendent, often once a year. The notice usually includes the names and ages of the children.'
   },
   {
+    field: 'subjects',
     category: 'Required Subjects',
-    description: 'A majority of states require instruction in core academic subjects such as reading, writing, mathematics, science, and social studies. Some states also require health, physical education, and citizenship.',
-    stateCount: 35
+    description: 'The law names subjects that must be taught, such as reading, mathematics, science, and social studies, or requires the subjects taught in public schools.'
   },
   {
+    field: 'instructionRequirement',
     category: 'Minimum Instruction Days or Hours',
-    description: 'Many states specify a minimum number of instruction days (commonly 175 to 180) or hours (commonly 900 to 1,000 hours annually) for homeschool programs.',
-    stateCount: 28
+    description: 'The law sets a minimum number of instruction days or hours, or a term that matches the public school year.'
   },
   {
+    field: 'recordkeepingRequirement',
     category: 'Recordkeeping',
-    description: 'Several states require parents to maintain attendance records, portfolios of student work, or other documentation of the educational program.',
-    stateCount: 25
+    description: 'Parents must keep attendance records, a portfolio of student work, test results, or other documentation of the program.'
   },
   {
+    field: 'assessmentRequirement',
     category: 'Assessment or Testing',
-    description: 'Some states require periodic standardized testing or other forms of assessment to evaluate student progress. Testing requirements vary from annual to every few years.',
-    stateCount: 22
+    description: 'Students take a standardized test or receive another evaluation of their progress, from every year to only certain grades.'
   },
   {
+    field: 'teacherQualifications',
     category: 'Parent Qualifications',
-    description: 'A smaller number of states require the instructing parent to have a high school diploma, GED, or other qualifications. Most states have no specific parent qualification requirements.',
-    stateCount: 12
+    description: 'The teaching parent must hold a credential such as a high school diploma or a GED certificate, or meet one of several qualification options.'
   }
 ]
 

@@ -6,6 +6,14 @@ export type RequirementField =
   | 'recordkeepingRequirement'
   | 'teacherQualifications'
 
+/**
+ * How a state treats one requirement, used to compute the counts on the index and common ground pages.
+ * required: applies to families using the state's usual homeschool option (or every option).
+ * some: applies only under some of the state's legal options or circumstances.
+ * none: not required by state law (recommendations do not count).
+ */
+export type RequirementStatus = 'required' | 'some' | 'none'
+
 export type LegalOption = {
   name: string
   description: string
@@ -40,6 +48,7 @@ export type StateRequirement = {
   assessmentRequirement: string
   recordkeepingRequirement: string
   teacherQualifications: string
+  requires: Record<RequirementField, RequirementStatus>
   additionalNotes?: string
   sources: StateSource[]
   lastReviewed: string
@@ -51,8 +60,8 @@ export type HomeschoolData = {
   states: StateRequirement[]
   disclaimer: string
   commonRequirements: {
+    field: RequirementField
     category: string
     description: string
-    stateCount: number
   }[]
 }

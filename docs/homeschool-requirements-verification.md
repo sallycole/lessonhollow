@@ -1715,3 +1715,35 @@ This pass started from a question about Texas: the statute we had labeled as the
 ### Final link check (2026-11-30)
 
 All 125 source links were requested with a browser user agent. 112 returned 200 directly. Most of the rest returned 200 on retry, or block automated requests but open normally in a browser: Arkansas Division of Elementary and Secondary Education, Connecticut General Assembly, Illinois General Assembly, New York State Education Department, Westlaw (New York regulations), Alaska Legislature, Missouri Department of Elementary and Secondary Education (403 to scripts), and CourtListener (bot check). The West Virginia Code site (code.wvlegislature.gov) did not respond from our network, so it is listed only as background and the West Virginia Department of Education page is the primary source. Two links were repaired during the check: the Michigan exemption page address and the Florida Statutes 1002.41 address (the .htm form shows an empty page; the .html form shows the statute).
+
+## Computed State Counts (2026-11-30)
+
+The state counts on the index and common ground pages are no longer typed in by hand. Each state entry in data.ts now has a `requires` field that marks each of the six requirements as required (applies to families using the state's usual homeschool option, or every option), some (applies only under some legal options), or none (not required by state law; recommendations do not count). The counts are computed from those entries at build time in src/content/homeschool-requirements/counts.ts.
+
+Counting rules, also stated briefly on both pages:
+
+- A state counts for a requirement when it is required or applies under some options. The "some options" number is shown separately.
+- The District of Columbia is included, so counts are out of 51.
+- A field that no linked source confirms yet is counted the way its state page describes it, and the common ground page shows how many entries in each category are not yet confirmed.
+- Subject areas count only states that require subjects and list them. States that require "the subjects taught in public schools" without a list are counted separately.
+
+| Count | Old hardcoded | Computed |
+| --- | --- | --- |
+| Notice | 38 | 39 (2 only under some options; 1 not yet confirmed) |
+| Required subjects | 35 | 34 (2 only under some options; 6 not yet confirmed) |
+| Minimum days or hours | 28 | 22 (3 only under some options; 9 not yet confirmed) |
+| Recordkeeping | 25 | 24 (3 only under some options; 15 not yet confirmed) |
+| Assessment or testing | 22 | 22 (4 only under some options; 15 not yet confirmed) |
+| Parent qualifications | 12 | 15 (4 only under some options; 15 not yet confirmed) |
+| Index question on testing | "about 22 states" | 22 of 51 (4 only under some options) |
+| Reading | 42 | merged into reading and language arts: 29 |
+| Writing | 40 | merged into reading and language arts: 29 |
+| Mathematics | 45 | 29 |
+| Science | 38 | 24 |
+| Social studies | 40 | social studies, history, or civics: 28 |
+| Health | 28 | 13 |
+| Physical education | 22 | 10 |
+| Arts and music | (not shown) | 10 |
+| History and civics tip | "many states" | 13 of 51 |
+
+Of the 61 unconfirmed entries, 60 say the state has no such requirement, so they are not counted. The one exception is Vermont subjects, counted as required because the notice requires a Minimum Course of Study.

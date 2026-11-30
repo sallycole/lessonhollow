@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { getAllStates, homeschoolData } from '@/content/homeschool-requirements'
+import { getAllStates, homeschoolData, getCommonRequirementCounts, countRequirement, getJurisdictionCount } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
 import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
@@ -50,6 +50,9 @@ function getRegulatoryLevelColor(level: 'low' | 'moderate' | 'high'): string {
 export default function HomeschoolRequirementsPage() {
   const states = getAllStates()
   const x = createAcronymExpander()
+  const total = getJurisdictionCount()
+  const commonCounts = getCommonRequirementCounts()
+  const testing = countRequirement('assessmentRequirement')
 
   const faqData = {
     '@context': 'https://schema.org',
@@ -76,7 +79,7 @@ export default function HomeschoolRequirementsPage() {
         name: 'Are there standardized testing requirements for homeschoolers?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'About 22 states require some form of standardized testing or assessment. The frequency and type of testing varies widely, from annual testing to testing only at certain grade levels.',
+          text: `${testing.stateCount} of the ${total} jurisdictions we cover (the 50 states plus the District of Columbia) require some form of standardized testing or other assessment${testing.someCount > 0 ? `, ${testing.someCount} of them only under certain legal options` : ''}. The frequency and type of testing varies widely, from annual testing to testing only at certain grade levels.`,
         },
       },
     ],
@@ -171,12 +174,17 @@ export default function HomeschoolRequirementsPage() {
           While specific requirements vary, there are common themes across most states. See our <Link href="/homeschool-requirements/common-ground">common ground analysis</Link> for a closer look at the requirements most states share.
         </p>
         <ul>
-          {homeschoolData.commonRequirements.map((req) => (
+          {commonCounts.map((req) => (
             <li key={req.category}>
-              <strong>{req.category}</strong> ({req.stateCount} states): {x(req.description)}
+              <strong>{req.category}</strong> ({req.stateCount} of {total}{req.someCount > 0 ? `, ${req.someCount} only under certain options` : ''}): {x(req.description)}
             </li>
           ))}
         </ul>
+        <p className="count-rule">
+          <small>
+            How we count: a state counts when its law requires this of families using its usual homeschool option, or under at least one of its legal options (noted separately). Recommendations do not count. The District of Columbia is included, so counts are out of {total}. Where a state&apos;s entry is not yet confirmed by a linked source, it is counted the way its state page describes it.
+          </small>
+        </p>
       </section>
     </>
   )

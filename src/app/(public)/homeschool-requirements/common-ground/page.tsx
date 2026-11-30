@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { homeschoolData, getAllStates } from '@/content/homeschool-requirements'
+import { homeschoolData, getAllStates, getCommonRequirementCounts, getSubjectCounts, getCivicsCount, getJurisdictionCount } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
 import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
@@ -32,22 +32,16 @@ export const metadata: Metadata = {
   },
 }
 
-const COMMON_SUBJECTS = [
-  { subject: 'Reading', stateCount: 42, description: 'Foundational literacy skills including phonics, comprehension, and vocabulary development.' },
-  { subject: 'Writing', stateCount: 40, description: 'Written communication skills including composition, grammar, and mechanics.' },
-  { subject: 'Mathematics', stateCount: 45, description: 'Number sense, arithmetic, geometry, and mathematical reasoning.' },
-  { subject: 'Science', stateCount: 38, description: 'Natural sciences including biology, chemistry, physics, and earth science.' },
-  { subject: 'Social Studies', stateCount: 40, description: 'History, geography, civics, and economics.' },
-  { subject: 'Health', stateCount: 28, description: 'Physical health, nutrition, and wellness education.' },
-  { subject: 'Physical Education', stateCount: 22, description: 'Physical fitness, movement, and sports.' },
-]
-
 export default function CommonGroundPage() {
   const allStates = getAllStates()
   const lowRegStates = allStates.filter(s => s.regulatoryLevel === 'low')
   const modRegStates = allStates.filter(s => s.regulatoryLevel === 'moderate')
   const highRegStates = allStates.filter(s => s.regulatoryLevel === 'high')
   const x = createAcronymExpander()
+  const total = getJurisdictionCount()
+  const commonCounts = getCommonRequirementCounts()
+  const subjectCounts = getSubjectCounts()
+  const civicsCount = getCivicsCount()
 
   const articleData = {
     '@context': 'https://schema.org',
@@ -126,12 +120,20 @@ export default function CommonGroundPage() {
         <p>
           Based on our analysis of all 50 states plus Washington D.C., these are the most common requirements:
         </p>
+        <p className="count-rule">
+          <small>
+            How we count: a state counts when its law requires this of families using its usual homeschool option, or under at least one of its legal options (noted separately). Recommendations do not count. The District of Columbia is included, so counts are out of {total}. Where a state&apos;s entry is not yet confirmed by a linked source, it is counted the way its state page describes it.
+          </small>
+        </p>
+
         <ol className="common-reqs-list">
-          {homeschoolData.commonRequirements.map((req) => (
+          {commonCounts.map((req) => (
             <li key={req.category}>
               <h3>{req.category}</h3>
               <p>
-                <strong>{req.stateCount} states</strong> have this type of requirement.
+                <strong>{req.stateCount} of {total}</strong> have this type of requirement
+                {req.someCount > 0 ? <>, including {req.someCount} where it applies only under certain legal options</> : null}.
+                {req.unconfirmedCount > 0 ? <> The entry is not yet confirmed by a linked source for {req.unconfirmedCount} of the {total}.</> : null}
               </p>
               <p>{x(req.description)}</p>
             </li>
@@ -142,7 +144,7 @@ export default function CommonGroundPage() {
       <section className="common-subjects">
         <h2>Subjects required by most states</h2>
         <p>
-          Even states with minimal regulation often specify certain subjects that must be covered. Here are the subjects most commonly required:
+          {subjectCounts.requiringCount} of {total} require subjects to be taught. Of those, {subjectCounts.requiringCount - subjectCounts.unlistedCount} list specific subjects, and {subjectCounts.unlistedCount} require the subjects taught in public schools without listing them. Here is how often each subject area appears in the listed subjects:
         </p>
         <table className="subjects-table">
           <thead>
@@ -153,10 +155,10 @@ export default function CommonGroundPage() {
             </tr>
           </thead>
           <tbody>
-            {COMMON_SUBJECTS.map((subj) => (
+            {subjectCounts.areas.map((subj) => (
               <tr key={subj.subject}>
                 <td><strong>{subj.subject}</strong></td>
-                <td>{subj.stateCount} states</td>
+                <td>{subj.stateCount} of {total}</td>
                 <td>{subj.description}</td>
               </tr>
             ))}
@@ -174,10 +176,10 @@ export default function CommonGroundPage() {
             <strong>Keep thorough records.</strong> Even if your state does not require it, maintaining attendance records, samples of student work, and documentation of subjects covered will help if you move to a state with stricter requirements.
           </li>
           <li>
-            <strong>Cover the core subjects.</strong> Reading, writing, mathematics, science, and social studies are required or expected in nearly every state.
+            <strong>Cover the core subjects.</strong> Reading, writing, mathematics, science, and social studies are the subjects states list most often.
           </li>
           <li>
-            <strong>Include United States history and civics.</strong> Many states specifically require instruction in American history and government, including study of the Constitution.
+            <strong>Include United States history and civics.</strong> {civicsCount} of {total} list United States history, government, civics, citizenship, or the Constitution among their required subjects.
           </li>
           <li>
             <strong>Consider periodic assessments.</strong> Even if your state does not require testing, administering standardized tests or keeping portfolio assessments can demonstrate progress and prepare students for future requirements.

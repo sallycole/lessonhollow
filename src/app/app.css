@@ -8197,43 +8197,6 @@ html {
   white-space: nowrap;
 }
 
-.pico .curriculum-sequences {
-  margin-bottom: 2rem;
-}
-.pico .curriculum-sequences h2 {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-}
-.pico .curriculum-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
-}
-.pico .curriculum-sequence-card {
-  background: var(--pico-card-background-color);
-  border: 1px solid var(--pico-muted-border-color);
-  border-radius: var(--pico-border-radius);
-  padding: 1.5rem;
-}
-.pico .curriculum-sequence-card h3 {
-  margin: 0 0 0.25rem;
-  font-size: 1.125rem;
-}
-.pico .curriculum-sequence-card .curriculum-grades {
-  margin: 0 0 0.75rem;
-  font-size: 0.875rem;
-  color: var(--pico-muted-color);
-}
-.pico .curriculum-sequence-card .curriculum-subjects {
-  margin: 0.75rem 0 0;
-  font-size: 0.875rem;
-}
-.pico .curriculum-sequence-card .curriculum-link {
-  display: inline-block;
-  margin-top: 1rem;
-  font-weight: 600;
-}
-
 .pico .planning-tips {
   margin-bottom: 2rem;
 }
