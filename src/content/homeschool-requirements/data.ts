@@ -1992,9 +1992,9 @@ const states: StateRequirement[] = [
         description: 'Free public access to the Tennessee Code; home school law is Section 49-6-3050'
       },
       {
-        title: 'Tennessee Code Section 49-6-3050 (Home Schools)',
-        url: 'https://law.justia.com/codes/tennessee/title-49/chapter-6/part-30/section-49-6-3050',
-        description: 'Independent home school rules: 4 hours a day, public school day count, and attendance records submitted each year',
+        title: 'Tennessee Department of Education Independent Home School Requirements',
+        url: 'https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf',
+        description: 'Official summary of Section 49-6-3050: 4 hours a day for 180 days, and attendance records submitted each year',
         supports: ['instructionRequirement', 'recordkeepingRequirement']
       },
       {
