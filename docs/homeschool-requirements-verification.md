@@ -1731,7 +1731,7 @@ Counting rules, also stated briefly on both pages:
 | --- | --- | --- |
 | Notice | 38 | 39 (2 only under some options; 1 not yet confirmed) |
 | Required subjects | 35 | 34 (2 only under some options; 6 not yet confirmed) |
-| Minimum days or hours | 28 | 22 (3 only under some options; 9 not yet confirmed) |
+| Minimum days or hours | 28 | 22 (4 only under some options; 8 not yet confirmed) |
 | Recordkeeping | 25 | 24 (3 only under some options; 15 not yet confirmed) |
 | Assessment or testing | 22 | 22 (4 only under some options; 15 not yet confirmed) |
 | Parent qualifications | 12 | 15 (4 only under some options; 15 not yet confirmed) |
@@ -1747,3 +1747,27 @@ Counting rules, also stated briefly on both pages:
 | History and civics tip | "many states" | 13 of 51 |
 
 Of the 61 unconfirmed entries, 60 say the state has no such requirement, so they are not counted. The one exception is Vermont subjects, counted as required because the notice requires a Minimum Course of Study.
+
+## Instruction days and hours corrections (2026-11-30)
+
+A later review compared each state's instruction text with the official sources already cited on the state pages. Three corrections were made the same day. State slugs were not changed. The `lastReviewed` date on Iowa, New York, and Wyoming remains 2026-11-30.
+
+The live computed count for minimum days or hours had been 23 of 51 (19 required and 4 only under some options). After the Wyoming change it is 22 of 51 (18 required and 4 only under some options). Eight instruction entries are not yet confirmed by a linked source, all of them marked none, so they are not included in the 22. The computed counts table above was updated to match. No page copy hardcodes the number 23.
+
+#### Iowa
+
+- Changed: Competent Private Instruction Option 2 instruction text, and the top-level instruction summary
+- Why: Option 2 had no instruction days listed. The Iowa Department of Education page already cited on the state page defines all Competent Private Instruction, Option 1 and Option 2, as at least 148 days a year, with at least 37 days each quarter. Independent Private Instruction still has no day or hour minimum, so the requirement remains marked some.
+- Sources: the same Iowa Department of Education Homeschooling (Private Instruction) page already listed as the primary source.
+
+#### New York
+
+- Changed: instruction text in the Home Instruction option and in the top-level summary
+- Why: The entry listed 900 hours a year for grades 1 to 6 and 990 hours a year for grades 7 to 12, but omitted the day rule. New York Codes, Rules and Regulations Title 8, section 100.10 requires the substantial equivalent of 180 days of instruction each school year, plus those hours.
+- Sources: the same section 100.10 page already listed as the primary source.
+
+#### Wyoming
+
+- Changed: instruction text in the Home-Based Educational Program option and in the top-level summary; `requires.instructionRequirement` from required to none
+- Why: The entry said attendance must run the entire time local public schools are in session. That wording is in Wyoming Statutes 21-4-102(a), which covers attendance at a public or private school. Section 21-4-102(b) and the Wyoming Department of Education page require a home-based educational program to provide a basic academic curriculum and do not state a day or hour number.
+- Sources: the same Wyoming Statutes Title 21 PDF and Wyoming Department of Education Homeschooling page already listed on the state page.
