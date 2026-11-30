@@ -6,6 +6,7 @@ import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
 import { renderSourceList, renderSourceRefs } from '@/components/homeschool-sources'
 import { createAcronymExpander, REQUIREMENT_FIELD_LABELS } from '@/content/homeschool-requirements/acronyms'
+import { CompareSelector } from './compare-selector'
 
 type Props = {
   params: Promise<{ state: string }>
@@ -278,23 +279,14 @@ export default async function StateHomeschoolPage({ params }: Props) {
         <p>
           Moving to a new state or curious how {state.state} compares? Select another state to compare requirements side by side.
         </p>
-        <form
-          className="compare-selector"
-          action="/homeschool-requirements/compare"
-          method="GET"
-        >
-          <input type="hidden" name="state1" value={state.slug} />
-          <label htmlFor="compare-state">Compare {state.state} with:</label>
-          <select id="compare-state" name="state2">
-            <option value="">Select a state</option>
-            {otherStates.map((s) => (
-              <option key={s.slug} value={s.slug}>
-                {s.state}
-              </option>
-            ))}
-          </select>
-          <button type="submit">Compare</button>
-        </form>
+        <CompareSelector
+          currentSlug={state.slug}
+          currentName={state.state}
+          otherStates={otherStates.map((item) => ({
+            slug: item.slug,
+            state: item.state,
+          }))}
+        />
       </section>
 
       <section className="related-links">
