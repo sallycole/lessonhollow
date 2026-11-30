@@ -3,10 +3,11 @@ import Link from 'next/link'
 import { homeschoolData, getAllStates } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
+import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
 
 const PAGE_URL = `${SITE_URL}/homeschool-requirements/common-ground`
 const title = 'What Most States Require for Homeschooling'
-const rawDescription = 'Discover what homeschool requirements most United States have in common, and find curriculum sequences that meet these common standards. Plan a homeschool program that works wherever you live.'
+const rawDescription = 'See which homeschool requirements most states have in common, from notice and recordkeeping to required subjects. Plan a homeschool program that works wherever you live.'
 const description = trimMetaDescription(rawDescription)
 
 export const metadata: Metadata = {
@@ -41,38 +42,12 @@ const COMMON_SUBJECTS = [
   { subject: 'Physical Education', stateCount: 22, description: 'Physical fitness, movement, and sports.' },
 ]
 
-const CURRICULUM_SEQUENCES = [
-  {
-    id: 'us-history-civics',
-    title: 'K to 8 American History',
-    grades: 'Grades K to 8',
-    description: 'A thorough study of American history from the founding era through modern times, meeting the civics and citizenship requirements found in many state homeschool laws. Includes study of the United States Constitution.',
-    subjects: ['U.S. History', 'Government', 'Civics', 'Constitution'],
-    discoverSlug: 'k-8-american-history',
-  },
-  {
-    id: 'standard-algorithms',
-    title: 'The Standard Algorithms',
-    grades: 'Elementary',
-    description: 'A procedure-first path through the four standard arithmetic algorithms: addition, subtraction, long multiplication, and long division. Meets the mathematics requirements found in every state.',
-    subjects: ['Mathematics', 'Arithmetic'],
-    discoverSlug: 'standard-algorithms',
-  },
-  {
-    id: 'library-visits',
-    title: '52 Library Visits in 52 Weeks',
-    grades: 'All ages',
-    description: 'A year of weekly library visits with themed reading lists. Covers reading and language arts requirements while building a lifelong love of learning.',
-    subjects: ['Reading', 'Language Arts', 'Literature'],
-    discoverSlug: '52-library-visits-in-52-weeks',
-  },
-]
-
 export default function CommonGroundPage() {
   const allStates = getAllStates()
   const lowRegStates = allStates.filter(s => s.regulatoryLevel === 'low')
   const modRegStates = allStates.filter(s => s.regulatoryLevel === 'moderate')
   const highRegStates = allStates.filter(s => s.regulatoryLevel === 'high')
+  const x = createAcronymExpander()
 
   const articleData = {
     '@context': 'https://schema.org',
@@ -158,7 +133,7 @@ export default function CommonGroundPage() {
               <p>
                 <strong>{req.stateCount} states</strong> have this type of requirement.
               </p>
-              <p>{req.description}</p>
+              <p>{x(req.description)}</p>
             </li>
           ))}
         </ol>
@@ -187,33 +162,6 @@ export default function CommonGroundPage() {
             ))}
           </tbody>
         </table>
-      </section>
-
-      <section className="curriculum-sequences">
-        <h2>Curriculum sequences that meet common standards</h2>
-        <p>
-          These Lesson Hollow curriculum sequences are designed to cover the subjects and standards that most states require. Each curriculum can be imported directly into your Lesson Hollow account.
-        </p>
-        <div className="curriculum-cards">
-          {CURRICULUM_SEQUENCES.map((curriculum) => (
-            <article key={curriculum.id} className="curriculum-sequence-card">
-              <h3>{curriculum.title}</h3>
-              <p className="curriculum-grades">{curriculum.grades}</p>
-              <p>{curriculum.description}</p>
-              <p className="curriculum-subjects">
-                <strong>Covers:</strong> {curriculum.subjects.join(', ')}
-              </p>
-              <p>
-                <Link
-                  href={`/discover/${curriculum.discoverSlug}`}
-                  className="curriculum-link"
-                >
-                  View and import this curriculum
-                </Link>
-              </p>
-            </article>
-          ))}
-        </div>
       </section>
 
       <section className="planning-tips">
@@ -245,9 +193,6 @@ export default function CommonGroundPage() {
           </li>
           <li>
             <Link href="/homeschool-requirements/compare">Compare two states</Link>
-          </li>
-          <li>
-            <Link href="/discover">Browse all ready-made curriculums</Link>
           </li>
         </ul>
       </section>

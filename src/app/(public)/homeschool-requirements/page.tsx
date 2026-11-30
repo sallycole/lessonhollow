@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { getAllStates, homeschoolData } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
+import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
 
 const PAGE_URL = `${SITE_URL}/homeschool-requirements`
 const title = 'Homeschool Requirements by State'
@@ -48,6 +49,7 @@ function getRegulatoryLevelColor(level: 'low' | 'moderate' | 'high'): string {
 
 export default function HomeschoolRequirementsPage() {
   const states = getAllStates()
+  const x = createAcronymExpander()
 
   const faqData = {
     '@context': 'https://schema.org',
@@ -166,12 +168,12 @@ export default function HomeschoolRequirementsPage() {
       <section className="homeschool-common-reqs">
         <h2>What most states require</h2>
         <p>
-          While specific requirements vary, there are common themes across most states. See our <Link href="/homeschool-requirements/common-ground">common ground analysis</Link> for curriculum suggestions that work in most states.
+          While specific requirements vary, there are common themes across most states. See our <Link href="/homeschool-requirements/common-ground">common ground analysis</Link> for a closer look at the requirements most states share.
         </p>
         <ul>
           {homeschoolData.commonRequirements.map((req) => (
             <li key={req.category}>
-              <strong>{req.category}</strong> ({req.stateCount} states): {req.description}
+              <strong>{req.category}</strong> ({req.stateCount} states): {x(req.description)}
             </li>
           ))}
         </ul>

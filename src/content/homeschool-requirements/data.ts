@@ -6,46 +6,61 @@ const states: StateRequirement[] = [
     slug: 'alabama',
     abbreviation: 'AL',
     regulatoryLevel: 'low',
-    summary: 'Alabama offers two primary homeschooling options: operating as a church school or using a private tutor. Church schools must file a notice with the state, while private tutors must be certified teachers.',
+    summary: 'Alabama families homeschool by enrolling in a church school or by using a certified private tutor. Church school families report enrollment and attendance to the local superintendent. Private tutors must hold an Alabama teaching certificate and meet hour and day requirements.',
     legalOptions: [
       {
         name: 'Church School',
-        description: 'Operate under a church school or church school covering. This is the most common option for Alabama homeschoolers.',
-        noticeRequirement: 'File enrollment and attendance forms with the local superintendent by the first school day of each year.',
-        subjects: ['Reading', 'Spelling', 'Writing', 'Arithmetic', 'English', 'Geography', 'History of the United States', 'Science', 'Health', 'Physical Education', 'Alabama History'],
-        instructionRequirement: 'Instruction between 8:00 AM and 4:00 PM for the same number of days as public schools (typically 180 days).',
-        recordkeepingRequirement: 'Maintain attendance records. Keep records for the current and preceding year.',
-        teacherQualifications: 'No specific qualifications required for instructors at church schools.'
+        description: 'Enroll in a church school, which state law defines as a school operated as a ministry of a local church, group of churches, denomination, or association of churches that receives no state or federal funding.',
+        noticeRequirement: 'The parent files the enrollment and attendance form provided by the local superintendent, countersigned by the church school administrator (Code of Alabama 16-28-7).',
+        subjects: ['No subjects set by state law'],
+        instructionRequirement: 'No hours or days set by state law.',
+        recordkeepingRequirement: 'Enrollment and attendance reporting only.',
+        teacherQualifications: 'No qualifications set by state law.'
       },
       {
         name: 'Private Tutor',
-        description: 'Instruction by a private tutor who meets state certification requirements.',
-        noticeRequirement: 'No formal notice required to the state.',
-        subjects: ['Reading', 'Spelling', 'Writing', 'Arithmetic', 'English', 'Geography', 'History of the United States', 'Science', 'Health', 'Physical Education', 'Alabama History'],
-        instructionRequirement: '140 hours of instruction per year.',
-        recordkeepingRequirement: 'Maintain attendance records.',
+        description: 'Instruction by a tutor who holds an Alabama teaching certificate (Code of Alabama 16-28-5).',
+        noticeRequirement: 'Before instruction begins, file a statement with the local superintendent listing the children, the subjects, and the period of instruction.',
+        subjects: ['The branches of study required in Alabama public schools'],
+        instructionRequirement: 'At least 3 hours a day for 140 days a year, between 8:00 AM and 4:00 PM, in English.',
+        recordkeepingRequirement: 'Keep a daily register of instruction hours and attendance.',
         teacherQualifications: 'Tutor must hold a certificate issued by the State Superintendent of Education.'
       }
     ],
-    noticeRequirement: 'Church schools must file enrollment and attendance forms with the local superintendent annually. Private tutors have no state notice requirement.',
-    subjects: ['Reading', 'Spelling', 'Writing', 'Arithmetic', 'English', 'Geography', 'History of the United States', 'Science', 'Health', 'Physical Education', 'Alabama History'],
-    instructionRequirement: 'Church schools: same days as public schools during 8:00 AM to 4:00 PM. Private tutors: 140 hours per year.',
-    assessmentRequirement: 'No standardized testing or assessment required by the state.',
-    recordkeepingRequirement: 'Maintain attendance records. Church schools must keep records for the current year and preceding year.',
-    teacherQualifications: 'No qualifications required for church school instructors. Private tutors must be state certified.',
+    noticeRequirement: 'Church school: the parent files the enrollment and attendance form provided by the local superintendent, countersigned by the church school. Private tutor: the tutor files a statement with the local superintendent before instruction begins, listing the children, subjects, and period of instruction.',
+    subjects: ['Church school: no subjects set by state law', 'Private tutor: the branches of study required in Alabama public schools'],
+    instructionRequirement: 'Church school: no hours or days set by state law. Private tutor: at least 3 hours a day for 140 days a year, between 8:00 AM and 4:00 PM.',
+    assessmentRequirement: 'No testing requirement in state law for either option.',
+    recordkeepingRequirement: 'Church school: enrollment and attendance reporting only. Private tutor: keep a daily register of instruction hours and attendance.',
+    teacherQualifications: 'Church school: none set by state law. Private tutor: must hold a certificate issued by the State Superintendent of Education.',
     sources: [
+      {
+        title: 'Alabama State Department of Education Homeschool Information',
+        url: 'https://instructional-services.alsde.edu/homeschool',
+        description: 'Official page listing the legal options and the Code of Alabama sections for each',
+        primary: true,
+        supports: ['noticeRequirement']
+      },
       {
         title: 'Code of Alabama Section 16-28-3',
         url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-3',
-        description: 'Alabama compulsory attendance law, including church school and private tutor options (see sections 16-28-1 through 16-28-7)'
+        description: 'Compulsory attendance and the church school exemption'
       },
       {
-        title: 'Alabama State Department of Education Home Schooling Information',
-        url: 'https://instructional-services.alsde.edu/homeschool',
-        description: 'Official state education department homeschool information'
+        title: 'Code of Alabama Section 16-28-5 (Private Tutor)',
+        url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-5',
+        description: 'Private tutor certificate, subjects, hours, notice, and register',
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Code of Alabama Section 16-28-7 (Report of Enrollment)',
+        url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-7',
+        description: 'Church school enrollment and attendance form filed by the parent',
+        supports: ['noticeRequirement', 'recordkeepingRequirement']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement']
   },
   {
     state: 'Alaska',
@@ -56,94 +71,91 @@ const states: StateRequirement[] = [
     legalOptions: [
       {
         name: 'Home School (Independent)',
-        description: 'Operate independently without oversight from the state.',
+        description: 'A parent or legal guardian educates the child at home (Alaska Statutes 14.30.010(b)(12)).',
         noticeRequirement: 'No notice to the state is required.',
         instructionRequirement: 'No specific hour or day requirements.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No qualifications required.'
       },
       {
-        name: 'Correspondence Study Program',
-        description: 'Enroll in a state-approved correspondence program through a local school district. Students remain enrolled in the public school system.',
-        noticeRequirement: 'Enrollment through participating school district.',
-        instructionRequirement: 'Follows the correspondence program requirements.',
-        assessmentRequirement: 'Students participate in statewide assessments as public school students.',
-        teacherQualifications: 'Parents work with certified teachers provided by the program.'
+        name: 'Correspondence Program',
+        description: 'A district-supported schooling option in the home. Requirements are set by the district program.',
+        noticeRequirement: 'Enroll through the school district that runs the program.'
       }
     ],
     noticeRequirement: 'No notice required for independent homeschooling.',
     subjects: ['No specific subjects mandated for independent homeschoolers.'],
     instructionRequirement: 'No minimum hours or days required for independent homeschoolers.',
-    assessmentRequirement: 'No testing required for independent homeschoolers. Correspondence program students participate in statewide assessments.',
+    assessmentRequirement: 'No testing required for independent homeschoolers.',
     recordkeepingRequirement: 'No state-mandated recordkeeping for independent homeschoolers.',
     teacherQualifications: 'No qualifications required.',
     sources: [
       {
         title: 'Alaska Statutes Section 14.30.010',
         url: 'https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.30.010&secEnd=14.30.010',
-        description: 'Alaska compulsory education statute and homeschool exemption'
+        description: 'Compulsory attendance; exemption for a child educated at home by a parent or legal guardian',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'Alaska Department of Education and Early Development Alternative Schooling Options',
         url: 'https://education.alaska.gov/alaskan_schools/schooloptions',
-        description: 'Official state education department homeschool and correspondence options'
+        description: 'Explains correspondence programs and independent homeschooling'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Arizona',
     slug: 'arizona',
     abbreviation: 'AZ',
     regulatoryLevel: 'low',
-    summary: 'Arizona requires only a one-time affidavit of intent to homeschool filed with the county school superintendent. There are no testing, curriculum, or teacher qualification requirements.',
+    summary: 'Arizona requires a one-time affidavit of intent filed with the county school superintendent within 30 days of starting. Homeschools must teach reading, grammar, mathematics, social studies, and science. There is no testing requirement.',
     legalOptions: [
       {
-        name: 'Home Instruction',
-        description: 'Primary homeschool option in Arizona with minimal requirements.',
-        noticeRequirement: 'File an affidavit of intent with the county school superintendent within 30 days of beginning homeschool instruction.',
+        name: 'Homeschool',
+        description: 'Instruction by the parent or custodian in the child\'s home (Arizona Revised Statutes 15-802).',
+        noticeRequirement: 'File an affidavit of intent with the county school superintendent within 30 days of starting. It is not required again unless homeschooling stops and then resumes. Notify the superintendent within 30 days if the child stops homeschooling.',
+        subjects: ['Reading', 'Grammar', 'Mathematics', 'Social Studies', 'Science'],
         instructionRequirement: 'No minimum hours or days specified.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No qualifications required.'
       }
     ],
     noticeRequirement: 'File a one-time affidavit of intent with the county school superintendent within 30 days of beginning homeschool.',
-    subjects: ['No specific subjects mandated by the state.'],
+    subjects: ['Reading', 'Grammar', 'Mathematics', 'Social Studies', 'Science'],
     instructionRequirement: 'No minimum hours or days required.',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping, though keeping records is recommended.',
+    recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No qualifications required.',
     sources: [
       {
         title: 'Arizona Revised Statutes Section 15-802',
         url: 'https://www.azleg.gov/ars/15/00802.htm',
-        description: 'Arizona school attendance and homeschool exemption statute'
-      },
-      {
-        title: 'Arizona Department of Education Homeschool Information',
-        url: 'https://www.azed.gov/parents',
-        description: 'Official state education department homeschool page'
+        description: 'Compulsory attendance, homeschool definition, required subjects, and the affidavit of intent',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Arkansas',
     slug: 'arkansas',
     abbreviation: 'AR',
     regulatoryLevel: 'low',
-    summary: 'Arkansas requires parents to file a notice of intent to homeschool with the local superintendent each year. No specific curriculum, testing, or teacher qualifications are required.',
+    summary: 'Arkansas requires parents to submit a Notice of Intent to homeschool each school year. The deadline for the coming school year is August 15.',
     legalOptions: [
       {
         name: 'Home School',
-        description: 'Standard homeschool option in Arkansas.',
-        noticeRequirement: 'File a notice of intent with the local superintendent by August 15 each year (or within 30 days of withdrawing from school).',
+        description: 'Parents homeschool after filing a Notice of Intent with the Arkansas Department of Education.',
+        noticeRequirement: 'Submit a Notice of Intent online or on paper each school year by August 15. Notices filed later for a child enrolled in public school can trigger a 5 school day waiting period, which the district may waive.',
         instructionRequirement: 'No minimum hours or days specified by state law.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No qualifications required.'
       }
     ],
-    noticeRequirement: 'File annual notice of intent with the local school superintendent by August 15 or within 30 days of withdrawing from school.',
+    noticeRequirement: 'Submit a Notice of Intent each school year. The deadline for the upcoming school year is August 15; after that date, a child leaving public school may face a waiting period of 5 school days.',
     subjects: ['No specific subjects mandated by the state.'],
     instructionRequirement: 'No minimum hours or days required.',
     assessmentRequirement: 'No testing or assessment required.',
@@ -151,17 +163,20 @@ const states: StateRequirement[] = [
     teacherQualifications: 'No qualifications required.',
     sources: [
       {
-        title: 'Arkansas Code Section 6-15-503',
-        url: 'https://advance.lexis.com/documentpage/?pdmfid=1000516&crid=48f42d71-9c14-4c49-af8d-9f49a3d44f3b',
-        description: 'Arkansas home school statute'
+        title: 'Arkansas Department of Education Home School Notice of Intent',
+        url: 'https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/notice-of-intent',
+        description: 'Official Notice of Intent deadlines and filing steps',
+        primary: true,
+        supports: ['noticeRequirement']
       },
       {
-        title: 'Arkansas Department of Education Home School Information',
-        url: 'https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/notice-of-intent',
-        description: 'Official state education department homeschool page'
+        title: 'Arkansas Department of Education Home School Rules and Laws',
+        url: 'https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/home-school-rules-and-laws',
+        description: 'Official list of the Arkansas acts that govern home schools'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'California',
@@ -208,17 +223,38 @@ const states: StateRequirement[] = [
     teacherQualifications: 'Private school: capable of teaching (no credential required). Private tutor: credential required.',
     sources: [
       {
-        title: 'California Education Code Sections 48222 and 33190',
-        url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48222&lawCode=EDC',
-        description: 'California compulsory education and private school exemption statutes'
+        title: 'California Department of Education Homeschooling',
+        url: 'https://www.cde.ca.gov/sp/ps/homeschool.asp',
+        description: 'Official state education department homeschool page',
+        primary: true
       },
       {
-        title: 'California Department of Education Private Schools FAQ',
-        url: 'https://www.cde.ca.gov/sp/ps/homeschool.asp',
-        description: 'Official CDE page on homeschooling and private school affidavit'
+        title: 'California Education Code Section 33190',
+        url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=33190&lawCode=EDC',
+        description: 'Private school affidavit filed between October 1 and 15',
+        supports: ['noticeRequirement']
+      },
+      {
+        title: 'California Education Code Section 48222',
+        url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48222&lawCode=EDC',
+        description: 'Private school exemption: capable teachers, required branches of study, attendance register',
+        supports: ['recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'California Education Code Section 51210',
+        url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=51210&lawCode=EDC',
+        description: 'Course of study for grades 1 to 6 (the required branches of study)',
+        supports: ['subjects']
+      },
+      {
+        title: 'California Education Code Section 48224',
+        url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48224&lawCode=EDC',
+        description: 'Private tutor exemption: credential, 3 hours a day, 175 days',
+        supports: ['instructionRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement']
   },
   {
     state: 'Colorado',
@@ -231,10 +267,10 @@ const states: StateRequirement[] = [
         name: 'Home School',
         description: 'Standard homeschool option with notification and periodic assessment requirements.',
         noticeRequirement: 'Submit written notice of intent to the local school district 14 days before starting homeschool and annually thereafter.',
-        subjects: ['Reading', 'Writing', 'Speaking', 'Mathematics', 'History', 'Civics', 'Literature', 'Science'],
+        subjects: ['Reading', 'Writing', 'Speaking', 'Mathematics', 'History', 'Civics', 'Literature', 'Science', 'U.S. Constitution'],
         instructionRequirement: 'At least 172 days of instruction per year, averaging 4 hours per day.',
         assessmentRequirement: 'Students must be tested or evaluated at grades 3, 5, 7, 9, and 11. Scores must be submitted to the school district.',
-        recordkeepingRequirement: 'Maintain attendance records and immunization records. Keep test results and other documentation.',
+        recordkeepingRequirement: 'Keep permanent records, including attendance, test and evaluation results, and immunization records.',
         teacherQualifications: 'No specific qualifications required.'
       },
       {
@@ -247,24 +283,26 @@ const states: StateRequirement[] = [
       }
     ],
     noticeRequirement: 'Submit written notice of intent 14 days before starting and annually thereafter.',
-    subjects: ['Reading', 'Writing', 'Speaking', 'Mathematics', 'History', 'Civics', 'Literature', 'Science'],
+    subjects: ['Reading', 'Writing', 'Speaking', 'Mathematics', 'History', 'Civics', 'Literature', 'Science', 'U.S. Constitution'],
     instructionRequirement: 'At least 172 days per year, averaging 4 hours per day.',
     assessmentRequirement: 'Students must be tested or evaluated at grades 3, 5, 7, 9, and 11.',
-    recordkeepingRequirement: 'Maintain attendance records, immunization records, and test results for two years.',
+    recordkeepingRequirement: 'Keep permanent records, including attendance, test and evaluation results, and immunization records.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Colorado Revised Statutes Section 22-33-104.5',
-        url: 'https://leg.colorado.gov/sites/default/files/images/olls/crs2023-title-22.pdf',
-        description: 'Colorado home-based education statute'
-      },
-      {
         title: 'Colorado Department of Education Homeschool Information',
         url: 'https://www.cde.state.co.us/choice/homeschool',
-        description: 'Official CDE homeschool page'
+        description: 'Official state education department homeschool page',
+        primary: true
+      },
+      {
+        title: 'Colorado Revised Statutes Title 22 (section 22-33-104.5)',
+        url: 'https://leg.colorado.gov/sites/default/files/images/olls/crs2023-title-22.pdf',
+        description: 'Home-based education statute, in the 2023 Title 22 printout (search for 22-33-104.5)',
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Connecticut',
@@ -276,86 +314,81 @@ const states: StateRequirement[] = [
       {
         name: 'Home Instruction',
         description: 'Parents provide instruction equivalent to public school education.',
-        noticeRequirement: 'No notice to the state is required. Some local districts may request voluntary notice.',
+        noticeRequirement: 'No notice is required by state statute. The State Department of Education asks parents, as best practice, to notify their local school district of the intention to homeschool.',
         subjects: ['Reading', 'Writing', 'Spelling', 'English Grammar', 'Geography', 'Arithmetic', 'United States History', 'Citizenship (including a study of the town, state, and federal governments)'],
         instructionRequirement: 'Instruction must be "equivalent" to public school instruction. No minimum hours specified.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping, though maintaining records is recommended.',
+        recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No state notice required.',
+    noticeRequirement: 'No notice is required by state statute. The State Department of Education asks parents, as best practice, to notify their local school district of the intention to homeschool.',
     subjects: ['Reading', 'Writing', 'Spelling', 'English Grammar', 'Geography', 'Arithmetic', 'United States History', 'Citizenship (including study of town, state, and federal governments)'],
     instructionRequirement: 'Instruction must be equivalent to public school instruction.',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
+    recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Connecticut General Statutes Section 10-184',
-        url: 'https://www.cga.ct.gov/current/pub/chap_168.htm#sec_10-184',
-        description: 'Connecticut compulsory education and home instruction statute'
+        title: 'Connecticut State Department of Education Homeschooling in Connecticut',
+        url: 'https://portal.ct.gov/sde/homeschooling/homeschooling-in-connecticut',
+        description: 'Official homeschool page with the best practice notice and records guidance',
+        primary: true,
+        supports: ['noticeRequirement', 'recordkeepingRequirement']
       },
       {
-        title: 'Connecticut State Department of Education Homeschooling Information',
-        url: 'https://portal.ct.gov/sde/homeschooling/homeschooling-in-connecticut',
-        description: 'Official state education department homeschool page'
+        title: 'Connecticut General Statutes Section 10-184',
+        url: 'https://www.cga.ct.gov/current/pub/chap_168.htm#sec_10-184',
+        description: 'Duties of parents: required subjects and equivalent instruction',
+        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Delaware',
     slug: 'delaware',
     abbreviation: 'DE',
     regulatoryLevel: 'moderate',
-    summary: 'Delaware allows homeschooling through several options including operating as a single-family private school, joining a multi-family school association, or enrolling with the local school district. Each option has different reporting requirements.',
+    summary: 'Delaware treats homeschools as nonpublic schools. Single-family and multi-family homeschools report enrollment and attendance to the Delaware Department of Education each year.',
     legalOptions: [
       {
-        name: 'Single-Family School',
-        description: 'Operate as a private school for your family only.',
-        noticeRequirement: 'Report enrollment to the Delaware Department of Education annually by July 31.',
-        subjects: ['English Language Arts', 'Mathematics', 'Science', 'Social Studies'],
-        instructionRequirement: 'School year must be at least 180 days.',
-        recordkeepingRequirement: 'Maintain attendance records.',
-        teacherQualifications: 'No specific qualifications required.'
+        name: 'Single-Family Homeschool',
+        description: 'A parent or legal guardian educates their own child, mainly in their own residence.',
+        noticeRequirement: 'Report enrollment and attendance to the Delaware Department of Education each year through the Nonpublic School System.'
       },
       {
-        name: 'Multi-Family School Association',
-        description: 'Join a homeschool association that operates as a private school.',
-        noticeRequirement: 'The association reports enrollment to the state.',
-        subjects: ['English Language Arts', 'Mathematics', 'Science', 'Social Studies'],
-        instructionRequirement: 'School year must be at least 180 days.',
-        teacherQualifications: 'No specific qualifications required.'
+        name: 'Multi-Family Homeschool',
+        description: 'Parents educate children from more than one family; one person acts as liaison to the Department for enrollment and attendance reporting.',
+        noticeRequirement: 'Report enrollment and attendance to the Delaware Department of Education each year through the Nonpublic School System.'
       },
       {
-        name: 'Home School Through Local District',
-        description: 'Enroll with the local school district for oversight.',
-        noticeRequirement: 'File written notification with the local superintendent.',
-        subjects: ['English Language Arts', 'Mathematics', 'Science', 'Social Studies'],
-        assessmentRequirement: 'May be required to demonstrate satisfactory progress.',
-        teacherQualifications: 'No specific qualifications required.'
+        name: 'Single-Family Homeschool Coordinated With the Local School District',
+        description: 'A single-family homeschool coordinated with the local school district.'
       }
     ],
-    noticeRequirement: 'Report enrollment to the Delaware Department of Education annually by July 31 (single-family schools).',
-    subjects: ['English Language Arts', 'Mathematics', 'Science', 'Social Studies'],
-    instructionRequirement: 'At least 180 days of instruction per year.',
+    noticeRequirement: 'Register the homeschool with the Delaware Department of Education and report enrollment and attendance each year through the Nonpublic School System.',
+    subjects: ['No specific subjects listed in state law. The Department does not approve or monitor curriculum.'],
+    instructionRequirement: 'Not confirmed on a linked official page.',
     assessmentRequirement: 'No standardized testing required for single-family or multi-family schools.',
-    recordkeepingRequirement: 'Maintain attendance records.',
+    recordkeepingRequirement: 'Report enrollment and attendance each year. The Department recommends keeping an academic portfolio (grades, attendance, test scores).',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Delaware Code Title 14 Section 2703A',
-        url: 'https://delcode.delaware.gov/title14/c027/sc01/index.html',
-        description: 'Delaware home school statute'
+        title: 'Delaware Department of Education Homeschools and Private Schools',
+        url: 'https://education.delaware.gov/families/k12/homeschools-and-private-schools/',
+        description: 'Official page: homeschool types, annual enrollment and attendance reporting, curriculum, and records guidance',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'recordkeepingRequirement']
       },
       {
-        title: 'Delaware Department of Education Home School Program',
-        url: 'https://education.delaware.gov/families/k12/homeschools-and-private-schools/',
-        description: 'Official state education department homeschool page'
+        title: 'Delaware Code Title 14 Section 2703A',
+        url: 'https://delcode.delaware.gov/title14/c027/sc01/index.html',
+        description: 'Homeschool definitions (single-family, multi-family, and district coordinated)',
+        supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
     state: 'Florida',
@@ -368,7 +401,7 @@ const states: StateRequirement[] = [
         name: 'Home Education Program',
         description: 'Register with the local school superintendent and provide annual evaluation.',
         noticeRequirement: 'File a notice of intent with the county superintendent within 30 days of beginning homeschool.',
-        instructionRequirement: 'No minimum hours or days specified, but instruction must be provided sequentially and progressively.',
+        instructionRequirement: 'No minimum hours or days specified.',
         assessmentRequirement: 'Annual evaluation required. Options include: standardized test, evaluation by certified teacher, evaluation by psychologist, or other agreed method.',
         recordkeepingRequirement: 'Maintain a portfolio of records and materials (logs, writing samples, worksheets, workbooks). Portfolio must be preserved for two years.',
         teacherQualifications: 'No specific qualifications required.'
@@ -382,7 +415,7 @@ const states: StateRequirement[] = [
       }
     ],
     noticeRequirement: 'File notice of intent with county superintendent within 30 days of beginning homeschool.',
-    subjects: ['No specific subjects mandated, but instruction must be "sequentially progressive."'],
+    subjects: ['No specific subjects are listed in the home education statute.'],
     instructionRequirement: 'No minimum hours or days specified.',
     assessmentRequirement: 'Annual evaluation required through one of several approved methods.',
     recordkeepingRequirement: 'Maintain a portfolio of records for two years. Submit annual evaluation to superintendent.',
@@ -392,15 +425,17 @@ const states: StateRequirement[] = [
       {
         title: 'Florida Statutes Section 1002.41',
         url: 'http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.41.html',
-        description: 'Florida home education statute'
+        description: 'Home education programs: notice, portfolio, and annual evaluation',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'Florida Department of Education Home Education',
         url: 'https://www.fldoe.org/schools/school-choice/home-edu/',
-        description: 'Official state education department homeschool page'
+        description: 'Official home education page with district contacts'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Georgia',
@@ -416,7 +451,7 @@ const states: StateRequirement[] = [
         subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science'],
         instructionRequirement: 'At least 180 days per year, 4.5 hours per day.',
         assessmentRequirement: 'Students must take a standardized test every three years starting at the end of third grade. Parents retain results.',
-        recordkeepingRequirement: 'Maintain attendance records. Write and retain an annual progress report for each student.',
+        recordkeepingRequirement: 'Keep standardized test scores, and write an annual progress assessment report for each student in each required subject.',
         teacherQualifications: 'Parents must have at least a high school diploma or General Educational Development (GED) diploma.'
       }
     ],
@@ -424,96 +459,115 @@ const states: StateRequirement[] = [
     subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science'],
     instructionRequirement: 'At least 180 days per year, 4.5 hours per day.',
     assessmentRequirement: 'Standardized test every three years starting at end of third grade. Parents retain results.',
-    recordkeepingRequirement: 'Maintain attendance records and annual progress reports for each student.',
+    recordkeepingRequirement: 'Keep standardized test scores, and write an annual progress assessment report for each student in each required subject.',
     teacherQualifications: 'Parent must have a high school diploma or GED.',
     sources: [
       {
-        title: 'Official Code of Georgia Section 20-2-690',
-        url: 'https://www.lexisnexis.com/hottopics/gacode',
-        description: 'Free public access to the Official Code of Georgia through LexisNexis (home study programs)'
+        title: 'Georgia Department of Education Home School Overview',
+        url: 'https://url.gadoe.org/intqf',
+        description: 'Official guidance: Declaration of Intent, subjects, 180 days of 4.5 hours, testing, progress reports, and parent diploma',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'Georgia Department of Education Home School Information',
         url: 'https://gadoe.org/parent-family-resources/home-school/',
-        description: 'Official state education department homeschool page'
+        description: 'Official homeschool page and Declaration of Intent portal'
+      },
+      {
+        title: 'Official Code of Georgia Annotated (free public access)',
+        url: 'https://www.lexisnexis.com/hottopics/gacode',
+        description: 'Free public access to the Georgia Code; homeschool law is Section 20-2-690'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Hawaii',
     slug: 'hawaii',
     abbreviation: 'HI',
     regulatoryLevel: 'moderate',
-    summary: 'Hawaii requires parents to submit a notice of intent to homeschool and to maintain records. Students must participate in annual standardized testing or submit an annual progress report prepared by a certified teacher.',
+    summary: 'Hawaii requires a notice of intent to the local school principal, a record of the planned curriculum, an annual progress report, and standardized tests in grades 3, 5, 8, and 10.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Standard homeschool program with notification and reporting requirements.',
-        noticeRequirement: 'Submit a notice of intent to the principal of the local public school before starting homeschool.',
-        subjects: ['Curriculum must be "structured and based on educational objectives."'],
+        noticeRequirement: 'Submit Form 4140 (Exceptions to Compulsory Education) or a letter of intent to the principal of your local public school before starting. A new notice is needed only when you move or your child changes school level.',
+        subjects: ['No specific subjects listed. The planned curriculum must record the subject areas covered.'],
         instructionRequirement: 'No minimum hours or days specified.',
-        assessmentRequirement: 'Annual assessment required by third grade through twelfth grade. Options: standardized test, written evaluation by certified teacher, or other assessment approved by principal.',
-        recordkeepingRequirement: 'Maintain a record of the planned curriculum.',
+        assessmentRequirement: 'Submit an annual progress report. Standardized tests are required in grades 3, 5, 8, and 10; test scores may serve as the progress report for that year.',
+        recordkeepingRequirement: 'Keep a record of the planned curriculum: start and end dates, hours of instruction per week, subjects, how mastery is measured, and materials used.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'Submit notice of intent to local public school principal before starting homeschool.',
-    subjects: ['Curriculum must be "structured and based on educational objectives."'],
+    noticeRequirement: 'Submit Form 4140 (Exceptions to Compulsory Education) or a letter of intent to the principal of your local public school before starting. A new notice is needed only when you move or your child changes school level.',
+    subjects: ['No specific subjects listed. The planned curriculum must record the subject areas covered.'],
     instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'Annual assessment required for grades 3-12 through approved methods.',
-    recordkeepingRequirement: 'Maintain a record of the planned curriculum.',
+    assessmentRequirement: 'Submit an annual progress report. Standardized tests are required in grades 3, 5, 8, and 10; test scores may serve as the progress report for that year.',
+    recordkeepingRequirement: 'Keep a record of the planned curriculum: start and end dates, hours of instruction per week, subjects, how mastery is measured, and materials used.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Hawaii Revised Statutes Section 302A-1132',
-        url: 'https://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-1132.htm',
-        description: 'Hawaii compulsory attendance and home schooling statute'
+        title: 'Hawaii State Department of Education Homeschool',
+        url: 'https://hawaiipublicschools.org/enrolling-in-school/homeschool/',
+        description: 'Official homeschool page: notice, curriculum record, progress reports, and tested grades',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'assessmentRequirement', 'recordkeepingRequirement']
       },
       {
-        title: 'Hawaii Department of Education Homeschool',
-        url: 'https://hawaiipublicschools.org/enrolling-in-school/homeschool/',
-        description: 'Official state education department homeschool page'
+        title: 'Hawaii Revised Statutes Section 302A-1132',
+        url: 'https://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-1132.htm',
+        description: 'Compulsory attendance and its exceptions'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['instructionRequirement', 'teacherQualifications']
   },
   {
     state: 'Idaho',
     slug: 'idaho',
     abbreviation: 'ID',
     regulatoryLevel: 'low',
-    summary: 'Idaho has no homeschool-specific statute. Parents must provide instruction in subjects comparable to public schools, but there is no notice, approval, testing, or specific teacher qualification requirements.',
+    summary: 'Idaho requires instruction in the subjects commonly and usually taught in public schools. There is no notice, reporting, state testing, or teaching license requirement.',
     legalOptions: [
       {
         name: 'Home Instruction',
         description: 'Parents provide instruction comparable to public schools.',
         noticeRequirement: 'No notice to the state required.',
-        subjects: ['Subjects commonly taught in public schools'],
-        instructionRequirement: 'No minimum hours or days specified.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
+        subjects: ['Subjects commonly and usually taught in the public schools of Idaho (not listed individually in the statute)'],
+        instructionRequirement: 'No minimum hours or days for home instruction are set by statute.',
+        recordkeepingRequirement: 'No state records requirement. The Department recommends keeping your own attendance and work records.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
     noticeRequirement: 'No notice required.',
-    subjects: ['Subjects commonly taught in public schools (not specifically enumerated by statute)'],
-    instructionRequirement: 'Instruction must be "comparable" to public school instruction.',
+    subjects: ['Subjects commonly and usually taught in the public schools of Idaho (not listed individually in the statute)'],
+    instructionRequirement: 'No minimum hours or days for home instruction are set by statute.',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
+    recordkeepingRequirement: 'No state records requirement. The Department recommends keeping your own attendance and work records.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Idaho Code Section 33-202',
-        url: 'https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH2/SECT33-202/',
-        description: 'Idaho school attendance statute'
+        title: 'Idaho Department of Education Home School FAQ',
+        url: 'https://www.sde.idaho.gov/wp-content/uploads/2025/06/Home-School-FAQ.pdf',
+        description: 'Official FAQ: no reporting, no state testing, no teaching license, and records guidance',
+        primary: true,
+        supports: ['noticeRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
-        title: 'Idaho State Department of Education Home School',
+        title: 'Idaho Code Section 33-202',
+        url: 'https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH2/SECT33-202/',
+        description: 'Compulsory attendance: instruction in subjects commonly and usually taught in public schools',
+        supports: ['subjects']
+      },
+      {
+        title: 'Idaho Department of Education Home School',
         url: 'https://www.sde.idaho.gov/about-us/departments/school-choice/home-school/',
-        description: 'Official state education department homeschool page'
+        description: 'Official homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['instructionRequirement']
   },
   {
     state: 'Illinois',
@@ -525,241 +579,277 @@ const states: StateRequirement[] = [
       {
         name: 'Private School (Home School)',
         description: 'Homeschools are considered private schools in Illinois.',
-        noticeRequirement: 'No notice to the state required.',
-        subjects: ['Language Arts', 'Mathematics', 'Biological and Physical Sciences', 'Social Sciences', 'Fine Arts', 'Physical Development and Health'],
-        instructionRequirement: 'No minimum hours or days specified.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
+        noticeRequirement: 'No notice is required. The State Board of Education recommends notifying your child\'s current school in writing when you withdraw.',
+        subjects: ['Language Arts', 'Mathematics', 'Biological and Physical Science', 'Social Science', 'Fine Arts', 'Physical Development and Health'],
+        instructionRequirement: 'Instruction must be in English and cover the required subjects. There is no required number or length of school days.',
+        recordkeepingRequirement: 'No recordkeeping is required. The State Board strongly encourages keeping good records.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No notice required.',
-    subjects: ['Language Arts', 'Mathematics', 'Biological and Physical Sciences', 'Social Sciences', 'Fine Arts', 'Physical Development and Health'],
-    instructionRequirement: 'Instruction must be in English and cover required subjects.',
+    noticeRequirement: 'No notice is required. The State Board of Education recommends notifying your child\'s current school in writing when you withdraw.',
+    subjects: ['Language Arts', 'Mathematics', 'Biological and Physical Science', 'Social Science', 'Fine Arts', 'Physical Development and Health'],
+    instructionRequirement: 'Instruction must be in English and cover the required subjects. There is no required number or length of school days.',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
+    recordkeepingRequirement: 'No recordkeeping is required. The State Board strongly encourages keeping good records.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Illinois Compiled Statutes 105 ILCS 5/26-1',
-        url: 'https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K26-1',
-        description: 'Illinois compulsory attendance statute'
+        title: 'Illinois State Board of Education Homeschooling Guide',
+        url: 'https://www.isbe.net/Documents/Illinois-Homeschooling.pdf',
+        description: 'Official guide: required subjects, school days, testing, records, and paperwork',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
       },
       {
         title: 'Illinois State Board of Education Homeschooling',
         url: 'https://www.isbe.net/Pages/Homeschool.aspx',
-        description: 'Official state education department homeschool page'
+        description: 'Official homeschooling page'
+      },
+      {
+        title: '105 ILCS 5/26-1',
+        url: 'https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K26-1',
+        description: 'Compulsory attendance exemption: branches of education taught in public schools, in English',
+        supports: ['subjects', 'instructionRequirement']
+      },
+      {
+        title: '105 ILCS 5/27-1',
+        url: 'https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K27-1',
+        description: 'Areas of instruction in public schools, which the State Board cites for the subject list',
+        supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['teacherQualifications']
   },
   {
     state: 'Indiana',
     slug: 'indiana',
     abbreviation: 'IN',
     regulatoryLevel: 'low',
-    summary: 'Indiana treats homeschools as private schools with minimal oversight. There is no registration or approval required. Instruction must be provided in English and be equivalent in time to public schools.',
+    summary: 'Indiana treats homeschools as private schools. Reporting enrollment is optional. Instruction must be in English and equivalent to public school instruction, and parents keep daily attendance records.',
     legalOptions: [
       {
         name: 'Non-Accredited Nonpublic School (Home School)',
         description: 'Homeschools operate as non-accredited nonpublic schools.',
-        noticeRequirement: 'No notice to the state required.',
-        instructionRequirement: 'Instruction must be equivalent in time to public school instruction (typically 180 days).',
-        recordkeepingRequirement: 'Maintain attendance records.',
+        noticeRequirement: 'No notice is required. Families may optionally report enrollment to the Indiana Department of Education.',
+        instructionRequirement: 'Instruction must be in English and equivalent to that given in public schools. The Department advises 180 days of instruction each academic year.',
+        recordkeepingRequirement: 'Keep an accurate daily attendance record, provided on request of the Secretary of Education or the local superintendent.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No notice required.',
+    noticeRequirement: 'No notice is required. Families may optionally report enrollment to the Indiana Department of Education.',
     subjects: ['No specific subjects mandated by statute for non-accredited nonpublic schools.'],
-    instructionRequirement: 'Instruction must be in English and equivalent in time to public schools.',
+    instructionRequirement: 'Instruction must be in English and equivalent to that given in public schools. The Department advises 180 days of instruction each academic year.',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'Maintain attendance records.',
+    recordkeepingRequirement: 'Keep an accurate daily attendance record, provided on request of the Secretary of Education or the local superintendent.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Indiana Code Section 20-33-2-28',
-        url: 'https://iga.in.gov/laws/2024/ic/titles/20#20-33-2-28',
-        description: 'Indiana compulsory attendance statute'
+        title: 'Indiana Department of Education Homeschool Information',
+        url: 'https://www.in.gov/doe/students/homeschool-information/',
+        description: 'Official page: optional enrollment reporting and English language instruction',
+        primary: true,
+        supports: ['noticeRequirement', 'instructionRequirement']
       },
       {
-        title: 'Indiana Department of Education Nonpublic Schools',
-        url: 'https://www.in.gov/doe/students/homeschool-information/',
-        description: 'Official state education department page on nonpublic schools'
+        title: 'Indiana Department of Education Homeschool Frequently Asked Questions',
+        url: 'https://drive.google.com/file/d/1B9uAu9is8KSmxfiIRyYu-lMSA4Z2hE9t/view',
+        description: 'Official FAQ linked from the Department page: attendance records, equivalent instruction, 180 days',
+        supports: ['instructionRequirement', 'recordkeepingRequirement']
+      },
+      {
+        title: 'Indiana Code Title 20',
+        url: 'https://iga.in.gov/laws/2024/ic/titles/20#20-33-2-28',
+        description: 'Indiana Code compulsory attendance chapter (Sections 20-33-2-20 and 20-33-2-28)'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['subjects', 'assessmentRequirement', 'teacherQualifications']
   },
   {
     state: 'Iowa',
     slug: 'iowa',
     abbreviation: 'IA',
     regulatoryLevel: 'moderate',
-    summary: 'Iowa offers multiple homeschool options with varying levels of oversight. Options include independent private instruction, competent private instruction with reporting, and dual enrollment with the public school system.',
+    summary: 'Iowa offers Competent Private Instruction, with or without a licensed teacher, and Independent Private Instruction. Filing Form A and annual evaluations apply only to some options, and Independent Private Instruction must cover mathematics, reading and language arts, science, and social studies.',
     legalOptions: [
       {
-        name: 'Independent Private Instruction (IPI)',
-        description: 'Homeschool with minimal oversight. Parents must meet specific teacher qualifications.',
-        noticeRequirement: 'File Form A (CPI/IPI Reporting Form) with the school district annually by September 1.',
-        subjects: ['Mathematics', 'Reading and Language Arts', 'Science', 'Social Studies'],
-        instructionRequirement: 'At least 148 days of instruction per year.',
-        assessmentRequirement: 'No annual assessment required.',
-        recordkeepingRequirement: 'Maintain records of instruction provided.',
-        teacherQualifications: 'Instructor must be (1) licensed to teach in Iowa, (2) hold a teaching license from another state, or (3) have a bachelor\'s degree or higher.'
+        name: 'Competent Private Instruction, Option 1 (licensed teacher)',
+        description: 'Instruction provided or supervised by an Iowa licensed practitioner, including a district homeschool assistance program.',
+        noticeRequirement: 'File Form A (CPI Report) with the school district by September 1.',
+        instructionRequirement: 'At least 148 days a year, with at least 37 days each quarter.',
+        teacherQualifications: 'A licensed practitioner provides or supervises the instruction.'
       },
       {
-        name: 'Competent Private Instruction (CPI)',
-        description: 'Homeschool under a licensed teacher or with annual assessment.',
-        noticeRequirement: 'File Form A with the school district annually by September 1.',
-        subjects: ['Mathematics', 'Reading and Language Arts', 'Science', 'Social Studies'],
-        instructionRequirement: 'At least 148 days of instruction per year.',
-        assessmentRequirement: 'Annual assessment required. Options include standardized test or portfolio evaluation.',
-        recordkeepingRequirement: 'Maintain records of instruction provided.',
-        teacherQualifications: 'If instructor is not licensed: must provide annual assessment or use a licensed teacher to supervise instruction.'
+        name: 'Competent Private Instruction, Option 2 (parent, no license)',
+        description: 'Instruction by a parent, guardian, or custodian without a current Iowa teaching license.',
+        noticeRequirement: 'No Form A is required unless you choose dual enrollment or optional reporting; then Form A is due September 1.',
+        assessmentRequirement: 'An annual evaluation applies only with dual enrollment or optional reporting.',
+        teacherQualifications: 'No license required.'
       },
       {
-        name: 'Dual Enrollment',
-        description: 'Students are enrolled part-time in public school while receiving home instruction.',
-        noticeRequirement: 'Enrollment through local school district.',
-        assessmentRequirement: 'Follows public school assessment requirements for enrolled courses.',
-        teacherQualifications: 'Varies based on arrangement with school district.'
+        name: 'Independent Private Instruction',
+        description: 'Unaccredited private or religious-based instruction that is not a nonpublic school.',
+        noticeRequirement: 'No routine filing. Provide a report (instructor, location, and students) only if the superintendent or the Department asks in writing.',
+        subjects: ['Mathematics', 'Reading and Language Arts', 'Science', 'Social Studies'],
+        assessmentRequirement: 'No assessment required.'
       }
     ],
-    noticeRequirement: 'File Form A with school district annually by September 1.',
-    subjects: ['Mathematics', 'Reading and Language Arts', 'Science', 'Social Studies'],
-    instructionRequirement: 'At least 148 days of instruction per year.',
-    assessmentRequirement: 'IPI: none required. CPI: annual assessment required.',
-    recordkeepingRequirement: 'Maintain records of instruction provided.',
-    teacherQualifications: 'IPI: licensed teacher or bachelor\'s degree. CPI: licensed teacher supervision or annual assessment.',
+    noticeRequirement: 'Depends on the option. Form A is due September 1 for Competent Private Instruction with a licensed teacher, or with dual enrollment or optional reporting. Other options file nothing routinely.',
+    subjects: ['Mathematics', 'Reading and Language Arts', 'Science', 'Social Studies (required for Independent Private Instruction)'],
+    instructionRequirement: 'Competent Private Instruction: at least 148 days a year, with at least 37 days each quarter.',
+    assessmentRequirement: 'An annual evaluation applies only to Competent Private Instruction under Option 2 with dual enrollment or optional reporting.',
+    recordkeepingRequirement: 'Not confirmed on a linked official page.',
+    teacherQualifications: 'Option 1 uses a licensed practitioner. Option 2 and Independent Private Instruction require no license.',
     sources: [
       {
-        title: 'Iowa Code Section 299A',
-        url: 'https://www.legis.iowa.gov/docs/code/299A.pdf',
-        description: 'Iowa competent private instruction statute'
+        title: 'Iowa Department of Education Homeschooling (Private Instruction)',
+        url: 'https://educateiowa.gov/pk-12/educational-choice/homeschooling',
+        description: 'Official page: private instruction options, Form A, 148 days, and Independent Private Instruction subjects',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
       },
       {
-        title: 'Iowa Department of Education Competent Private Instruction',
-        url: 'https://educateiowa.gov/pk-12/educational-choice/homeschooling',
-        description: 'Official state education department homeschool page'
+        title: 'Iowa Code Chapter 299A',
+        url: 'https://www.legis.iowa.gov/docs/code/299A.pdf',
+        description: 'Private instruction statute'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['recordkeepingRequirement']
   },
   {
     state: 'Kansas',
     slug: 'kansas',
     abbreviation: 'KS',
     regulatoryLevel: 'low',
-    summary: 'Kansas treats homeschools as non-accredited private schools. Parents must register the name and address of the school with the State Board of Education, but there are no curriculum, testing, or teacher qualification requirements.',
+    summary: 'Kansas treats homeschools as nonaccredited private schools. Parents register the school name and address with the State Board of Education, courses must be taught by competent instructors, and instruction time must be substantially equivalent to public school.',
     legalOptions: [
       {
         name: 'Non-Accredited Private School',
         description: 'Homeschools operate as non-accredited private schools.',
         noticeRequirement: 'Register the school name and address with the State Board of Education.',
-        instructionRequirement: 'Instruction must be "substantially equivalent" to public school instruction. No minimum hours specified.',
+        instructionRequirement: 'Classes must be held for a period substantially equivalent to the public school term (public schools: 186 days of at least 6 hours, or 1,116 hours a year for grades 1 to 11).',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
-        teacherQualifications: 'Teachers must be "competent." No specific credentials required.'
+        teacherQualifications: 'No state license required, but courses must be taught by competent instructors.'
       }
     ],
     noticeRequirement: 'Register school name and address with the State Board of Education.',
     subjects: ['No specific subjects mandated.'],
-    instructionRequirement: 'Instruction must be "substantially equivalent" to public school instruction.',
+    instructionRequirement: 'Classes must be held for a period substantially equivalent to the public school term (public schools: 186 days of at least 6 hours, or 1,116 hours a year for grades 1 to 11).',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
-    teacherQualifications: 'Teachers must be "competent" (not defined by statute).',
+    teacherQualifications: 'No state license required, but courses must be taught by competent instructors.',
     sources: [
-      {
-        title: 'Kansas Statutes Section 72-4345',
-        url: 'https://www.ksrevisor.org/statutes/chapters/ch72/072_043_0045.html',
-        description: 'Kansas compulsory attendance and private school statute'
-      },
       {
         title: 'Kansas State Department of Education Nonaccredited Private Schools',
         url: 'https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools',
-        description: 'Official state education department page on private schools'
+        description: 'Official homeschool page: registration, competent instructors, hours of instruction, and curriculum',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Kansas Statutes Section 72-3120',
+        url: 'https://www.ksrevisor.org/statutes/chapters/ch72/072_031_0020.html',
+        description: 'Compulsory attendance: competent instructor and substantially equivalent period of time',
+        supports: ['instructionRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Kansas Statutes Section 72-4345',
+        url: 'https://www.ksrevisor.org/statutes/chapters/ch72/072_043_0045.html',
+        description: 'Definition of a nonaccredited private elementary or secondary school'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement']
   },
   {
     state: 'Kentucky',
     slug: 'kentucky',
     abbreviation: 'KY',
     regulatoryLevel: 'low',
-    summary: 'Kentucky requires parents to notify the local board of education of their homeschool. Instruction must include required subjects, and parents must maintain attendance records, but there are no testing or teacher qualification requirements.',
+    summary: 'Kentucky requires parents to notify the local superintendent every year, within the first two weeks of the school year, and to keep attendance records and scholarship reports. The Department recommends, but the law does not set, subjects and a school term for non-certified homeschools.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Parents operate a home school with minimal oversight.',
-        noticeRequirement: 'Notify the local board of education annually with student name, age, address, and that instruction will be provided.',
-        subjects: ['Reading', 'Writing', 'Spelling', 'Grammar', 'History', 'Mathematics', 'Civics'],
-        instructionRequirement: 'At least 1,062 hours of instruction per year.',
-        recordkeepingRequirement: 'Maintain attendance records and scholarship reports. Must submit names and ages of students to board of education annually.',
+        noticeRequirement: 'Notify the local superintendent of your intent to homeschool within the first two weeks of the school year, or within two weeks of withdrawal, and again every year. Include each child\'s name, age, and address.',
+        subjects: ['Reading, writing, spelling, grammar, history, mathematics, and civics (recommended by the Kentucky Department of Education; required by statute only for certified private schools)'],
+        instructionRequirement: 'No minimum term for non-certified homeschools. The Department recommends at least 1,062 hours over at least 170 days.',
+        recordkeepingRequirement: 'Keep attendance records and scholarship reports (courses completed and grades), open to inspection by the local Director of Pupil Personnel.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'Notify local board of education annually.',
-    subjects: ['Reading', 'Writing', 'Spelling', 'Grammar', 'History', 'Mathematics', 'Civics'],
-    instructionRequirement: 'At least 1,062 hours of instruction per year.',
+    noticeRequirement: 'Notify the local superintendent of your intent to homeschool within the first two weeks of the school year, or within two weeks of withdrawal, and again every year. Include each child\'s name, age, and address.',
+    subjects: ['Reading, writing, spelling, grammar, history, mathematics, and civics (recommended by the Kentucky Department of Education; required by statute only for certified private schools)'],
+    instructionRequirement: 'No minimum term for non-certified homeschools. The Department recommends at least 1,062 hours over at least 170 days.',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'Maintain attendance records and scholarship reports.',
+    recordkeepingRequirement: 'Keep attendance records and scholarship reports (courses completed and grades), open to inspection by the local Director of Pupil Personnel.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Kentucky Revised Statutes Section 159.030',
-        url: 'https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=52929',
-        description: 'Kentucky compulsory attendance statute'
+        title: 'Kentucky Department of Education Homeschool Information Packet',
+        url: 'https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf',
+        description: 'Official packet: notification, school term, records, and curriculum',
+        primary: true,
+        supports: ['noticeRequirement', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
-        title: 'Kentucky Department of Education Home School',
-        url: 'https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf',
-        description: 'Official state education department homeschool page'
+        title: 'Kentucky Department of Education Nonpublic Information Packet',
+        url: 'https://www.education.ky.gov/federal/Documents/Kentucky%20Nonpublic%20Information%20Packet.pdf',
+        description: 'Lists reading, writing, spelling, grammar, history, mathematics, and civics, recommended for noncertified schools',
+        supports: ['subjects']
+      },
+      {
+        title: 'Kentucky Revised Statutes Section 158.080',
+        url: 'https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56395',
+        description: 'Courses and school calendar for certified private and parochial schools'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement']
   },
   {
     state: 'Louisiana',
     slug: 'louisiana',
     abbreviation: 'LA',
     regulatoryLevel: 'moderate',
-    summary: 'Louisiana offers home study as an option that requires initial application and annual renewal. Parents must provide sustained curriculum of quality at least equal to public schools, and the state may require proof of a quality education.',
+    summary: 'Louisiana families usually homeschool through a BESE (Board of Elementary and Secondary Education) approved home study program, which needs an application within 15 days of starting and a renewal each year with evidence of progress, or through a nonpublic school not seeking state approval.',
     legalOptions: [
       {
-        name: 'Home Study Program',
-        description: 'State-approved home study program with application process.',
-        noticeRequirement: 'Submit an application for home study approval to the Louisiana Department of Education within 15 days of beginning homeschool. Renew annually.',
-        subjects: ['Study of the Declaration of Independence and the United States Constitution', 'As for other subjects, curriculum must be of "quality at least equal to that offered by public schools"'],
-        instructionRequirement: 'At least 180 days per year.',
-        assessmentRequirement: 'State may request documentation of education quality.',
-        recordkeepingRequirement: 'Maintain records sufficient to demonstrate quality of education.',
-        teacherQualifications: 'No specific qualifications required.'
+        name: 'BESE Approved Home Study Program',
+        description: 'A home study program approved each year by the Board of Elementary and Secondary Education (BESE).',
+        noticeRequirement: 'Initial application within 15 days of starting; renewal by October 1 or within 12 months of approval.',
+        instructionRequirement: 'At least 180 days in the school year.',
+        assessmentRequirement: 'Renewal evidence: curriculum packet, standardized test scores, or a certified teacher statement.',
+        teacherQualifications: 'No teaching certification required.'
       },
       {
-        name: 'Louisiana Board of Elementary and Secondary Education (BESE) Approved Home Study',
-        description: 'Home study approved by the state board.',
-        noticeRequirement: 'Submit application to BESE.',
-        instructionRequirement: 'At least 180 days per year.',
-        teacherQualifications: 'No specific qualifications required.'
+        name: 'Nonpublic School Not Seeking State Approval',
+        description: 'A home-based private school that does not seek state approval. The Department publishes separate guidelines for this option.'
       }
     ],
-    noticeRequirement: 'Submit application within 15 days of beginning homeschool. Renew annually.',
-    subjects: ['Study of the Declaration of Independence and United States Constitution required. Other subjects must be of quality equal to public schools.'],
-    instructionRequirement: 'At least 180 days per year.',
-    assessmentRequirement: 'State may request documentation to verify quality of education.',
-    recordkeepingRequirement: 'Maintain records sufficient to demonstrate educational quality.',
-    teacherQualifications: 'No specific qualifications required.',
+    noticeRequirement: 'Approved home study: submit an initial application to the Louisiana Department of Education no later than 15 days after starting, then a renewal by October 1 (or within 12 months of approval, whichever is later).',
+    subjects: ['No list of subjects. Parents must use a sustained curriculum of quality at least equal to that offered by public schools at the same grade level.'],
+    instructionRequirement: 'At least 180 days in the school year.',
+    assessmentRequirement: 'No state testing required. Each renewal needs one form of evidence: a curriculum packet, standardized test scores, or a statement from a certified teacher.',
+    recordkeepingRequirement: 'Keep enough of the year\'s work (subjects outline, materials list, work samples, or test scores) to provide the renewal documentation.',
+    teacherQualifications: 'No teaching certification required; a parent or tutor may teach.',
     sources: [
       {
-        title: 'Louisiana Revised Statutes Section 17:236',
-        url: 'https://legis.la.gov/Legis/Law.aspx?d=80313',
-        description: 'Louisiana compulsory school attendance statute'
+        title: 'Louisiana Department of Education BESE Approved Home Study Guidelines',
+        url: 'https://doe.louisiana.gov/docs/default-source/nonpublic-schools/bese-approved-home-study-guidelines-and-instructions.pdf?sfvrsn=6ce0b233_5',
+        description: 'Official guidelines: application deadlines, curriculum standard, 180 days, renewal evidence, and teaching',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'Louisiana Department of Education Home Study',
         url: 'https://www.louisianabelieves.com/schools/home-study',
-        description: 'Official state education department homeschool page'
+        description: 'Official home study page with both options'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Maine',
@@ -771,11 +861,11 @@ const states: StateRequirement[] = [
       {
         name: 'Home Instruction',
         description: 'Standard home instruction option with notification and assessment requirements.',
-        noticeRequirement: 'File written notice of intent with the local superintendent within 10 days of beginning homeschool. Submit updated notice annually.',
+        noticeRequirement: 'File a written notice of intent with the local school officials and the Commissioner of Education within 10 calendar days of starting. Each following year, file a letter of intent to continue by September 1 with a copy of an annual assessment.',
         subjects: ['English and Language Arts', 'Math', 'Science and Technology', 'Social Studies', 'Physical Education', 'Health Education', 'Library Skills', 'Fine Arts', 'Maine Studies (in one grade from grades 6-12)'],
         instructionRequirement: 'At least 175 days per year.',
-        assessmentRequirement: 'Annual assessment required. Options include standardized testing, review by certified teacher, or other methods approved by commissioner.',
-        recordkeepingRequirement: 'Maintain records of instruction and assessment results.',
+        assessmentRequirement: 'An annual assessment of academic progress, using one of the forms listed in the statute (such as a standardized achievement test), filed with the September 1 letter.',
+        recordkeepingRequirement: 'Keep the information you file until the home instruction program ends, and make it available to the Commissioner on request.',
         teacherQualifications: 'No specific qualifications required.'
       },
       {
@@ -786,25 +876,27 @@ const states: StateRequirement[] = [
         teacherQualifications: 'Follows program requirements.'
       }
     ],
-    noticeRequirement: 'File written notice with superintendent within 10 days of starting and annually thereafter.',
+    noticeRequirement: 'File a written notice of intent with the local school officials and the Commissioner of Education within 10 calendar days of starting. Each following year, file a letter of intent to continue by September 1 with a copy of an annual assessment.',
     subjects: ['English and Language Arts', 'Math', 'Science and Technology', 'Social Studies', 'Physical Education', 'Health', 'Library Skills', 'Fine Arts', 'Maine Studies (grades 6-12)'],
     instructionRequirement: 'At least 175 days per year.',
-    assessmentRequirement: 'Annual assessment required through approved methods.',
-    recordkeepingRequirement: 'Maintain records of instruction and assessment results.',
+    assessmentRequirement: 'An annual assessment of academic progress, using one of the forms listed in the statute (such as a standardized achievement test), filed with the September 1 letter.',
+    recordkeepingRequirement: 'Keep the information you file until the home instruction program ends, and make it available to the Commissioner on request.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
         title: 'Maine Revised Statutes Title 20-A Section 5001-A',
         url: 'https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html',
-        description: 'Maine home instruction statute'
+        description: 'Home instruction law: notice, 175 days, subjects, annual assessment, and records',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'Maine Department of Education Home Instruction',
         url: 'https://www.maine.gov/doe/schools/schoolops/homeinstruction',
-        description: 'Official state education department homeschool page'
+        description: 'Official home instruction page and forms'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Maryland',
@@ -839,22 +931,25 @@ const states: StateRequirement[] = [
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'COMAR 13A.10.01.01 Home Instruction Program',
+        title: 'Code of Maryland Regulations (COMAR) 13A.10.01.01 Home Instruction Program',
         url: 'https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01',
-        description: 'Maryland home instruction regulation: notice, subjects, portfolio, and reviews'
+        description: 'Home instruction regulation: notice, subjects, regular and thorough instruction, and portfolio review',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
-        title: 'COMAR 13A.10.01.05 Home Instruction Under Supervision',
+        title: 'Code of Maryland Regulations (COMAR) 13A.10.01.05 Home Instruction Under Supervision',
         url: 'https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05',
-        description: 'Maryland regulation for church school and approved nonpublic school supervision'
+        description: 'Home instruction supervised by a church school or approved nonpublic school',
+        supports: ['noticeRequirement', 'assessmentRequirement']
       },
       {
         title: 'Maryland State Department of Education Homeschooling',
         url: 'https://msde.maryland.gov/academics-0/home-instruction',
-        description: 'Official state education department homeschool page'
+        description: 'Official home instruction page and forms'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Massachusetts',
@@ -866,35 +961,44 @@ const states: StateRequirement[] = [
       {
         name: 'Home Education',
         description: 'Home education program approved by the local school committee or superintendent.',
-        noticeRequirement: 'Submit an education plan to the local school committee or superintendent for approval before beginning homeschool.',
-        subjects: ['Reading', 'Writing', 'English Language and Grammar', 'Geography', 'Arithmetic', 'Drawing', 'Music', 'History and Constitution of the United States', 'Duties of Citizenship', 'Health (including CPR)', 'Physical Education', 'Good Behavior'],
-        instructionRequirement: 'At least 180 days per year. Instruction during times similar to public school hours.',
-        assessmentRequirement: 'Periodic evaluation as required by the local school committee. Methods may include standardized testing, progress reports, or portfolio review.',
-        recordkeepingRequirement: 'Maintain records as required by the local school committee.',
-        teacherQualifications: 'Parents must be competent to teach. Some districts may evaluate qualifications.'
+        noticeRequirement: 'Notify the school district (preferably in writing) and get the district\'s advance approval of a home schooling plan before starting. Notification alone does not authorize home schooling.',
+        subjects: ['Orthography (spelling)', 'Reading', 'Writing', 'English Language and Grammar', 'Geography', 'Arithmetic', 'Drawing', 'Music', 'History and Constitution of the United States', 'Duties of Citizenship', 'Health Education', 'Physical Education', 'Good Behavior'],
+        instructionRequirement: 'Instruction in all required studies must equal, in thoroughness and efficiency and in the progress made, that of the local public schools. Districts may consider the length and frequency of instruction.',
+        assessmentRequirement: 'The district reviews the plan, including its method of evaluation; evaluation terms are set by each district\'s approval.',
+        recordkeepingRequirement: 'Not confirmed on a linked official page; set by each district\'s approval terms.',
+        teacherQualifications: 'Districts may consider the competency of the parent when approving the plan.'
       }
     ],
-    noticeRequirement: 'Submit education plan for approval before beginning homeschool.',
-    subjects: ['Reading', 'Writing', 'English Grammar', 'Geography', 'Arithmetic', 'Drawing', 'Music', 'U.S. History and Constitution', 'Citizenship', 'Health (including CPR)', 'Physical Education', 'Good Behavior'],
-    instructionRequirement: 'At least 180 days per year during similar times as public schools.',
-    assessmentRequirement: 'Periodic evaluation as determined by local school committee.',
-    recordkeepingRequirement: 'Maintain records as required by local school committee.',
-    teacherQualifications: 'Parent must be "competent" to teach. Local evaluation may apply.',
+    noticeRequirement: 'Notify the school district (preferably in writing) and get the district\'s advance approval of a home schooling plan before starting. Notification alone does not authorize home schooling.',
+    subjects: ['Orthography (spelling)', 'Reading', 'Writing', 'English Language and Grammar', 'Geography', 'Arithmetic', 'Drawing', 'Music', 'History and Constitution of the United States', 'Duties of Citizenship', 'Health Education', 'Physical Education', 'Good Behavior'],
+    instructionRequirement: 'Instruction in all required studies must equal, in thoroughness and efficiency and in the progress made, that of the local public schools. Districts may consider the length and frequency of instruction.',
+    assessmentRequirement: 'The district reviews the plan, including its method of evaluation; evaluation terms are set by each district\'s approval.',
+    recordkeepingRequirement: 'Not confirmed on a linked official page; set by each district\'s approval terms.',
+    teacherQualifications: 'Districts may consider the competency of the parent when approving the plan.',
     additionalNotes: 'Massachusetts requires advance approval by the local school district. Requirements vary by district per the Charles case ruling. Contact local superintendent for specific requirements.',
     sources: [
       {
-        title: 'Massachusetts General Laws Chapter 76 Section 1',
-        url: 'https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter76/Section1',
-        description: 'Massachusetts compulsory attendance statute'
-      },
-      {
         title: 'Massachusetts Department of Elementary and Secondary Education Home Schooling',
         url: 'https://www.doe.mass.edu/homeschool/',
-        description: 'Official state education department homeschool page'
+        description: 'Official page: advance district approval, the thoroughness standard, and what districts consider',
+        primary: true,
+        supports: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Massachusetts General Laws Chapter 76 Section 1',
+        url: 'https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter76/Section1',
+        description: 'Compulsory attendance: instruction approved in advance by the superintendent or school committee',
+        supports: ['noticeRequirement', 'instructionRequirement']
+      },
+      {
+        title: 'Massachusetts General Laws Chapter 71 Section 1',
+        url: 'https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter71/Section1',
+        description: 'Subjects required in public schools, which home instruction must cover',
+        supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['recordkeepingRequirement']
   },
   {
     state: 'Michigan',
@@ -904,190 +1008,219 @@ const states: StateRequirement[] = [
     summary: 'Michigan allows homeschooling without registration or notification to the state. Parents must provide instruction in required subjects, but there are no testing, approval, or teacher qualification requirements.',
     legalOptions: [
       {
-        name: 'Home Education',
-        description: 'Parents provide home education without state oversight.',
+        name: 'Home Education (exemption f)',
+        description: 'A parent or legal guardian educates the child at home in an organized educational program.',
         noticeRequirement: 'No notice to the state required.',
-        subjects: ['Mathematics', 'Reading', 'English', 'Science', 'Social Studies', 'U.S. Constitution', 'Michigan Constitution', 'Michigan History and Geography'],
-        instructionRequirement: 'No minimum hours or days specified.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
-        teacherQualifications: 'No specific qualifications required.'
+        subjects: ['Reading', 'Spelling', 'Mathematics', 'Science', 'History', 'Civics', 'Literature', 'Writing', 'English Grammar'],
+        teacherQualifications: 'Must be the parent or legal guardian.'
       },
       {
         name: 'Nonpublic School',
-        description: 'Operate as a nonpublic school.',
-        noticeRequirement: 'No state approval or notification required.',
-        subjects: ['Mathematics', 'Reading', 'English', 'Science', 'Social Studies', 'U.S. Constitution', 'Michigan Constitution', 'Michigan History and Geography'],
-        teacherQualifications: 'Teachers must be certified or meet other qualifications (some exemptions apply).'
+        description: 'A home school operating as a state approved nonpublic school, which must teach subjects comparable to those taught in the local public schools.',
+        subjects: ['Subjects comparable to those taught in the public schools of the district']
       }
     ],
-    noticeRequirement: 'No notice required.',
-    subjects: ['Mathematics', 'Reading', 'English', 'Science', 'Social Studies', 'U.S. Constitution', 'Michigan Constitution', 'Michigan History and Geography'],
+    noticeRequirement: 'No notice is required for a home school under exemption (f); the family does not report to the Michigan Department of Education.',
+    subjects: ['Reading', 'Spelling', 'Mathematics', 'Science', 'History', 'Civics', 'Literature', 'Writing', 'English Grammar'],
     instructionRequirement: 'No minimum hours or days specified.',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
-    teacherQualifications: 'No qualifications required for home education.',
+    teacherQualifications: 'No minimum qualifications, except that the teacher must be the child\'s parent or legal guardian.',
     sources: [
+      {
+        title: 'Michigan Department of Education Home School Exemption (f)',
+        url: 'https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school',
+        description: 'Official page: required subjects, no reporting, and teacher rule for exemption (f)',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'teacherQualifications']
+      },
       {
         title: 'Michigan Compiled Laws Section 380.1561',
         url: 'https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-380-1561',
-        description: 'Michigan compulsory education statute'
-      },
-      {
-        title: 'Michigan Department of Education Home Schooling',
-        url: 'https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school',
-        description: 'Official state education department homeschool page'
+        description: 'Compulsory attendance and its exemptions, including home education',
+        supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
   },
   {
     state: 'Minnesota',
     slug: 'minnesota',
     abbreviation: 'MN',
     regulatoryLevel: 'moderate',
-    summary: 'Minnesota requires parents to file an annual report with the local superintendent and provide instruction in required subjects. If the parent does not hold a baccalaureate degree, students must be tested annually.',
+    summary: 'Minnesota requires an initial report to the superintendent and a letter of intent by October 1 each year, instruction in required subjects, and an annual standardized test for every child. Instructors must meet one of five qualification options.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Standard home school option with reporting and testing requirements.',
-        noticeRequirement: 'File initial written notice with the superintendent by October 1 or within 15 days of withdrawing from school. File annual report by October 1 of each subsequent year.',
-        subjects: ['Reading', 'Writing', 'Literature', 'Fine Arts', 'Math', 'Science', 'History', 'Geography', 'Government', 'Health', 'Physical Education'],
+        noticeRequirement: 'Report to the superintendent by October 1 of the first school year after age 7 (or within 15 days of withdrawing from public school or moving), with each child\'s name, birth date, and address, the tests to be used, each instructor\'s name, and evidence of instructor qualification. Then file a letter of intent to continue by October 1 each year.',
+        subjects: ['Reading and Writing', 'Literature', 'Fine Arts', 'Mathematics', 'Science', 'History', 'Geography', 'Economics', 'Government and Citizenship', 'Health', 'Physical Education'],
         instructionRequirement: 'No minimum hours or days specified by state law.',
-        assessmentRequirement: 'Annual standardized testing required unless parent holds a baccalaureate degree (or higher). Results reported to superintendent.',
-        recordkeepingRequirement: 'Maintain immunization records. Keep quarterly report cards if the parent does not hold a baccalaureate degree.',
-        teacherQualifications: 'If parent holds a baccalaureate degree: no testing required. Otherwise: annual testing required.'
+        assessmentRequirement: 'Every child ages 7 through 16 must take a nationally norm-referenced standardized achievement test each year, agreed with the superintendent.',
+        recordkeepingRequirement: 'Not confirmed on a linked official page.',
+        teacherQualifications: 'Each instructor must meet one of five requirements: a Minnesota teaching license, supervision by a licensed teacher, an accredited or recognized school, a bachelor\'s degree, or being the parent of a child who is assessed each year.'
       }
     ],
-    noticeRequirement: 'File written notice with superintendent by October 1 initially and annually thereafter.',
-    subjects: ['Reading', 'Writing', 'Literature', 'Fine Arts', 'Math', 'Science', 'History', 'Geography', 'Government', 'Health', 'Physical Education'],
+    noticeRequirement: 'Report to the superintendent by October 1 of the first school year after age 7 (or within 15 days of withdrawing from public school or moving), with each child\'s name, birth date, and address, the tests to be used, each instructor\'s name, and evidence of instructor qualification. Then file a letter of intent to continue by October 1 each year.',
+    subjects: ['Reading and Writing', 'Literature', 'Fine Arts', 'Mathematics', 'Science', 'History', 'Geography', 'Economics', 'Government and Citizenship', 'Health', 'Physical Education'],
     instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'Annual testing required unless parent has a baccalaureate degree or higher.',
-    recordkeepingRequirement: 'Maintain immunization records. Keep quarterly report cards if parent lacks bachelor\'s degree.',
-    teacherQualifications: 'No specific qualifications required, but testing exemption applies if parent holds a bachelor\'s degree.',
+    assessmentRequirement: 'Every child ages 7 through 16 must take a nationally norm-referenced standardized achievement test each year, agreed with the superintendent.',
+    recordkeepingRequirement: 'Not confirmed on a linked official page.',
+    teacherQualifications: 'Each instructor must meet one of five requirements: a Minnesota teaching license, supervision by a licensed teacher, an accredited or recognized school, a bachelor\'s degree, or being the parent of a child who is assessed each year.',
     sources: [
       {
         title: 'Minnesota Statutes Section 120A.22',
         url: 'https://www.revisor.mn.gov/statutes/cite/120A.22',
-        description: 'Minnesota compulsory instruction statute'
+        description: 'Compulsory instruction: subjects, instructor requirements, and annual assessment',
+        primary: true,
+        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Minnesota Statutes Section 120A.24',
+        url: 'https://www.revisor.mn.gov/statutes/cite/120A.24',
+        description: 'Reports to the superintendent: initial report and annual letter of intent',
+        supports: ['noticeRequirement']
       },
       {
         title: 'Minnesota Department of Education Homeschool',
         url: 'https://education.mn.gov/MDE/fam/nphs/index.htm',
-        description: 'Official state education department homeschool page'
+        description: 'Official nonpublic and home school page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['recordkeepingRequirement']
   },
   {
     state: 'Mississippi',
     slug: 'mississippi',
     abbreviation: 'MS',
     regulatoryLevel: 'low',
-    summary: 'Mississippi requires parents to file a certificate of enrollment with the local school attendance officer. There are no specific curriculum, testing, or teacher qualification requirements.',
+    summary: 'Mississippi requires parents to return a Certificate of Enrollment to the local school attendance officer each year.',
     legalOptions: [
       {
         name: 'Home Instruction',
         description: 'Parents provide home instruction with minimal state oversight.',
-        noticeRequirement: 'File a certificate of enrollment with the local school attendance officer by September 15 each year.',
+        noticeRequirement: 'Return a Certificate of Enrollment to the local school attendance officer every year, on or before August 15 under the current State Board of Education rule. (The statute copy the Department posts still says September 15.)',
         instructionRequirement: 'No minimum hours or days specified.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
+        recordkeepingRequirement: 'No records are required. The Department advises keeping a copy of the enrollment form.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'File certificate of enrollment with school attendance officer by September 15 annually.',
+    noticeRequirement: 'Return a Certificate of Enrollment to the local school attendance officer every year, on or before August 15 under the current State Board of Education rule. (The statute copy the Department posts still says September 15.)',
     subjects: ['No specific subjects mandated by statute.'],
     instructionRequirement: 'No minimum hours or days specified.',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
+    recordkeepingRequirement: 'No records are required. The Department advises keeping a copy of the enrollment form.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Mississippi Code Section 37-13-91',
-        url: 'https://www.lexisnexis.com/hottopics/mscode/',
-        description: 'Free public access to the Mississippi Code through LexisNexis (compulsory attendance and home instruction)'
+        title: 'Mississippi Department of Education Home School',
+        url: 'https://mdek12.org/ocsa/home-school/',
+        description: 'Official page: yearly enrollment form due August 15, and recommendations',
+        primary: true,
+        supports: ['noticeRequirement', 'recordkeepingRequirement']
       },
       {
-        title: 'Mississippi Department of Education Home Schooling',
-        url: 'https://mdek12.org/ocsa/home-school/',
-        description: 'Official state education department homeschool page'
+        title: 'Mississippi State Board of Education Rule 30.7 Home School Guidelines',
+        url: 'https://mdek12.org/wp-content/uploads/sites/29/2026/10/Rule-30.7-Final-10.19.26.pdf',
+        description: 'Board rule: certificate of enrollment contents and August 15 deadline',
+        supports: ['noticeRequirement']
+      },
+      {
+        title: 'Mississippi Code Section 37-13-91 (PDF posted by the Department)',
+        url: 'https://mdek12.org/sites/default/files/documents/OAE/OCSA/Docs/home-school---ms-code-37-13-91%20(1).pdf',
+        description: 'Compulsory attendance statute text',
+        supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
     state: 'Missouri',
     slug: 'missouri',
     abbreviation: 'MO',
     regulatoryLevel: 'low',
-    summary: 'Missouri requires parents to maintain certain records but has minimal oversight. There is no requirement to notify the state, and no testing or approval is required.',
+    summary: 'Missouri requires 1,000 hours of instruction a year, including 600 hours in core subjects, and records such as a plan book, work samples, and evaluations of progress.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Parents operate a home school with minimal state oversight.',
         noticeRequirement: 'No notice to the state required.',
         subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science'],
-        instructionRequirement: 'At least 1,000 hours of instruction per year, with at least 600 hours in the five core subjects. At least 400 of the 600 hours must be at the regular home school location.',
-        recordkeepingRequirement: 'Maintain records including a plan book, diary, or log of subjects and activities; a portfolio of samples or records of evaluations; and standardized test scores (if administered).',
+        instructionRequirement: 'At least 1,000 hours of instruction a year, with at least 600 hours in reading, language arts, mathematics, social studies, and science (or related academic courses). At least 400 of those 600 hours must be at the regular home school location.',
+        recordkeepingRequirement: 'Keep a plan book, diary, or other written record of subjects taught and activities; a portfolio of work samples; and a record of evaluations of academic progress (or equivalent evidence). These requirements do not apply to students 16 or older.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
     noticeRequirement: 'No notice required.',
     subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science'],
-    instructionRequirement: '1,000 hours per year with 600 hours in core subjects (400 at regular location).',
+    instructionRequirement: 'At least 1,000 hours of instruction a year, with at least 600 hours in reading, language arts, mathematics, social studies, and science (or related academic courses). At least 400 of those 600 hours must be at the regular home school location.',
     assessmentRequirement: 'No testing required.',
-    recordkeepingRequirement: 'Maintain plan book or log, portfolio of samples, and records of evaluations. Keep records until student reaches age 16.',
+    recordkeepingRequirement: 'Keep a plan book, diary, or other written record of subjects taught and activities; a portfolio of work samples; and a record of evaluations of academic progress (or equivalent evidence). These requirements do not apply to students 16 or older.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Missouri Revised Statutes Section 167.031',
-        url: 'https://revisor.mo.gov/main/OneSection.aspx?section=167.031',
-        description: 'Missouri compulsory attendance statute'
+        title: 'Missouri Revised Statutes Section 167.012',
+        url: 'https://revisor.mo.gov/main/OneSection.aspx?section=167.012',
+        description: 'Home school definition, 1,000 hours, subjects, and records',
+        primary: true,
+        supports: ['subjects', 'instructionRequirement', 'recordkeepingRequirement']
       },
       {
-        title: 'Missouri Department of Elementary and Secondary Education Home Schools',
+        title: 'Missouri Revised Statutes Section 167.031',
+        url: 'https://revisor.mo.gov/main/OneSection.aspx?section=167.031',
+        description: 'Compulsory attendance law'
+      },
+      {
+        title: 'Missouri Department of Elementary and Secondary Education Homeschooling',
         url: 'https://dese.mo.gov/transcripts-diplomas/homeschooling',
-        description: 'Official state education department homeschool page'
+        description: 'Official homeschooling page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['noticeRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
     state: 'Montana',
     slug: 'montana',
     abbreviation: 'MT',
     regulatoryLevel: 'low',
-    summary: 'Montana requires parents to file an annual notification with the county superintendent. There are no curriculum, testing, or teacher qualification requirements.',
+    summary: 'Montana requires a yearly notice to the county superintendent, attendance records, the minimum instruction hours set for public schools, and an organized course of study in the subjects required of public schools.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Parents provide home instruction with annual notification.',
-        noticeRequirement: 'File annual notification with the county superintendent of schools.',
-        instructionRequirement: 'At least 180 days per year, 4 hours per day for grades 1-3 and 6 hours per day for grades 4-12.',
-        recordkeepingRequirement: 'Maintain attendance and immunization records.',
+        noticeRequirement: 'Notify the county superintendent of schools each school fiscal year that your child attends the home school.',
+        instructionRequirement: 'At least the minimum aggregate hours of pupil instruction set for public schools (Sections 20-1-301 and 20-1-302).',
+        recordkeepingRequirement: 'Keep pupil attendance records and make them available to the county superintendent on request.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'File annual notification with county superintendent.',
-    subjects: ['No specific subjects mandated by statute.'],
-    instructionRequirement: '180 days per year. 4 hours per day for grades 1-3; 6 hours per day for grades 4-12.',
+    noticeRequirement: 'Notify the county superintendent of schools each school fiscal year that your child attends the home school.',
+    subjects: ['The subjects required of public schools as a basic instructional program (Section 20-7-111)'],
+    instructionRequirement: 'At least the minimum aggregate hours of pupil instruction set for public schools (Sections 20-1-301 and 20-1-302).',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'Maintain attendance and immunization records.',
+    recordkeepingRequirement: 'Keep pupil attendance records and make them available to the county superintendent on request.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
         title: 'Montana Code Annotated Section 20-5-109',
         url: 'https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html',
-        description: 'Montana home school statute'
+        description: 'Home school requirements: notice, attendance records, instruction hours, and course of study',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement']
       },
       {
         title: 'Montana Code Annotated Section 20-5-111',
         url: 'https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0110/0200-0050-0010-0110.html',
-        description: 'Montana nonpublic and home school requirements'
+        description: 'Parent responsibilities: curriculum, time, method, and evaluation',
+        supports: ['assessmentRequirement']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['teacherQualifications']
   },
   {
     state: 'Nebraska',
@@ -1115,54 +1248,66 @@ const states: StateRequirement[] = [
     additionalNotes: 'The Department of Education no longer collects curriculum information (LB 1027, 2024). Rule 13 governing exempt schools took effect June 28, 2026.',
     sources: [
       {
-        title: 'Nebraska Revised Statute 79-1601',
-        url: 'https://nebraskalegislature.gov/laws/statutes.php?statute=79-1601',
-        description: 'Nebraska exempt school statute'
-      },
-      {
         title: 'Nebraska Department of Education Exempt School (Home School) Program',
         url: 'https://www.education.ne.gov/fos/exempt-schools/',
-        description: 'Official filing instructions, forms, Rule 13, and frequently asked questions'
+        description: 'Official exempt school page and forms',
+        primary: true,
+        supports: ['noticeRequirement']
+      },
+      {
+        title: 'Nebraska Department of Education Exempt School Frequently Asked Questions',
+        url: 'https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf',
+        description: 'Official FAQ: July 15 deadline, hours, subjects, testing, and records',
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+      },
+      {
+        title: 'Nebraska Revised Statute 79-1601',
+        url: 'https://nebraskalegislature.gov/laws/statutes.php?statute=79-1601',
+        description: 'Exempt school statute: basic skills in language arts, mathematics, science, social studies, and health',
+        supports: ['subjects', 'noticeRequirement', 'instructionRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Nevada',
     slug: 'nevada',
     abbreviation: 'NV',
     regulatoryLevel: 'moderate',
-    summary: 'Nevada requires parents to file a notice of intent to homeschool with the local school district. Parents must provide instruction in required subjects and either file an educational plan or provide evidence of equivalent instruction.',
+    summary: 'Nevada requires a notice of intent to the local superintendent that includes an educational plan in English language arts, mathematics, science, and social studies.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Standard home school option with notification requirements.',
-        noticeRequirement: 'File a notice of intent with the local school district within 10 days of beginning homeschool or withdrawing from school.',
-        subjects: ['English (including Reading, Composition, and Writing)', 'Mathematics', 'Science', 'Social Studies (including History, Geography, Economics, and Government)'],
-        instructionRequirement: 'At least 180 days per year. Time equivalent to public schools in required subjects.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping, but maintaining records is recommended.',
+        noticeRequirement: 'File a notice of intent to homeschool with the local superintendent before starting, or within 10 days of formally withdrawing from public school, or within 30 days of moving to Nevada. The notice includes an educational plan.',
+        subjects: ['English Language Arts', 'Mathematics', 'Science', 'Social Studies (including History, Geography, Economics, and Government)'],
+        instructionRequirement: 'No minimum days or hours in the homeschool law. Subjects are taught as appropriate for the child\'s age and skill, and each subject need not be taught every year.',
+        recordkeepingRequirement: 'No records are required beyond the educational plan, which the parent must be ready to present to a court if required.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'File notice of intent with local school district within 10 days of beginning or withdrawing.',
-    subjects: ['English (Reading, Composition, Writing)', 'Mathematics', 'Science', 'Social Studies (History, Geography, Economics, Government)'],
-    instructionRequirement: '180 days per year with time equivalent to public schools in required subjects.',
+    noticeRequirement: 'File a notice of intent to homeschool with the local superintendent before starting, or within 10 days of formally withdrawing from public school, or within 30 days of moving to Nevada. The notice includes an educational plan.',
+    subjects: ['English Language Arts', 'Mathematics', 'Science', 'Social Studies (including History, Geography, Economics, and Government)'],
+    instructionRequirement: 'No minimum days or hours in the homeschool law. Subjects are taught as appropriate for the child\'s age and skill, and each subject need not be taught every year.',
     assessmentRequirement: 'No standardized testing required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
+    recordkeepingRequirement: 'No records are required beyond the educational plan, which the parent must be ready to present to a court if required.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Nevada Revised Statutes Section 392.070',
-        url: 'https://www.leg.state.nv.us/nrs/NRS-392.html#NRS392Sec070',
-        description: 'Nevada homeschool statute'
+        title: 'Nevada Revised Statutes Chapter 388D',
+        url: 'https://www.leg.state.nv.us/nrs/NRS-388D.html',
+        description: 'Homeschool law: notice of intent (388D.020) and educational plan subjects (388D.050)',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement']
       },
       {
         title: 'Nevada Department of Education Homeschool Information',
         url: 'https://doe.nv.gov/family/homeschool/',
-        description: 'Official state education department homeschool page'
+        description: 'Official homeschool page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement', 'teacherQualifications']
   },
   {
     state: 'New Hampshire',
@@ -1191,17 +1336,19 @@ const states: StateRequirement[] = [
     additionalNotes: 'HB 1268 (2026) repealed the notice, subject, record, and annual evaluation requirements effective July 1, 2026. Parents may file an optional certificate of completion with the Department of Education.',
     sources: [
       {
-        title: 'New Hampshire RSA 193-A',
+        title: 'New Hampshire Revised Statutes Annotated (RSA) Chapter 193-A',
         url: 'https://www.gencourt.state.nh.us/rsa/html/xv/193-a/193-a-mrg.htm',
-        description: 'New Hampshire home education statute'
+        description: 'Home education law: optional declaration and no evaluation requirement',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'New Hampshire Department of Education Home Education',
         url: 'https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education',
-        description: 'Official state education department home education page'
+        description: 'Official home education page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'New Jersey',
@@ -1213,33 +1360,30 @@ const states: StateRequirement[] = [
       {
         name: 'Home Instruction',
         description: 'Parents provide instruction equivalent to public school education.',
-        noticeRequirement: 'No notice to the state required.',
+        noticeRequirement: 'No notice is required. The New Jersey Department of Education encourages parents to notify the local board of education.',
         subjects: ['Equivalent instruction to public schools. No specific subjects enumerated.'],
         instructionRequirement: 'No minimum hours or days specified.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
-        teacherQualifications: 'No specific qualifications required.'
+        teacherQualifications: 'No teaching certification required.'
       }
     ],
-    noticeRequirement: 'No notice required.',
+    noticeRequirement: 'No notice is required. The New Jersey Department of Education encourages parents to notify the local board of education.',
     subjects: ['Instruction must be "equivalent" to public school education (not specifically enumerated)'],
     instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'No testing or assessment required.',
+    assessmentRequirement: 'No state or district standardized test is required, and the local board does not review the program.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
-    teacherQualifications: 'No specific qualifications required.',
+    teacherQualifications: 'No teaching certification required.',
     sources: [
       {
-        title: 'New Jersey Statutes 18A:38-25',
-        url: 'https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu',
-        description: 'New Jersey compulsory education statute'
-      },
-      {
-        title: 'New Jersey Department of Education Homeschooling',
+        title: 'New Jersey Department of Education Homeschooling Questions and Answers',
         url: 'https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml',
-        description: 'Official state education department homeschool FAQ'
+        description: 'Official Q and A: equivalent instruction (quoting N.J.S.A. 18A:38-25), notice, curriculum, testing, and teachers',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['recordkeepingRequirement']
   },
   {
     state: 'New Mexico',
@@ -1266,17 +1410,20 @@ const states: StateRequirement[] = [
     teacherQualifications: 'High school diploma or equivalent required for the instructor.',
     sources: [
       {
-        title: 'New Mexico Statutes Sections 22-1-2 and 22-1-2.1',
-        url: 'https://nmonesource.com/nmos/nmsa/en/item/4368/index.do#!fragment/zoupio-_Toc140503526/BQCwhgziBcwMYgK4DsDWszIQewE4BUBTADwBdoAvbRABwEtsBaAfX2zgEYAWABgFYATABoA2YQEoANMmylCEAIqJCuAJ7QA5BskQARtmzYluAIZQmSMsCik5PAOTYExOvT2uARuoBy7K1r5EEMhShAAKCMYIOsbmVhB2jkJunt6+AUHBoQQJWqIQ4QjRJuaWCLYOTvH5fsquGjmxCeQAyqgA1kQANgDCgfEAsmShxJHRsQIywfnuhZklWiOBSqgAssgAIjAA4qtQSBubAHRa+5T2cCBgpBR02HcQAArGOMjGEISkEERaKABmYlOqAAHtRCNREN4oAtEv5AuJWME-g5KABHOAAVyw-mEzzmEEQ7AYCGYRBgTGQYMQiOhsOwGPmzjJiL0LHRADkMBhUNQsCh+EiAFqomAYxlgRnE5nIEDOcDw7DSTRaWJnXxYfEOJjojFY-xqLQ0rmUPH8gVIFjE0mIclUvQ82Aa9Gc4Wi8U6kVS-jStQAGT+a0AJsrIMoQNT0dU5XhFfiIAA',
-        description: 'New Mexico home school definition and requirements'
-      },
-      {
         title: 'New Mexico Public Education Department Home Schooling',
         url: 'https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/',
-        description: 'Official state education department homeschool page and registration'
+        description: 'Official page quoting Sections 22-1-2 and 22-1-2.1: notification, subjects, immunization records, and instructor diploma',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'New Mexico Statutes Sections 22-1-2 and 22-1-2.1',
+        url: 'https://nmonesource.com/nmos/nmsa/en/item/4368/index.do#!fragment/zoupio-_Toc140503526/BQCwhgziBcwMYgK4DsDWszIQewE4BUBTADwBdoAvbRABwEtsBaAfX2zgEYAWABgFYATABoA2YQEoANMmylCEAIqJCuAJ7QA5BskQARtmzYluAIZQmSMsCik5PAOTYExOvT2uARuoBy7K1r5EEMhShAAKCMYIOsbmVhB2jkJunt6+AUHBoQQJWqIQ4QjRJuaWCLYOTvH5fsquGjmxCeQAyqgA1kQANgDCgfEAsmShxJHRsQIywfnuhZklWiOBSqgAssgAIjAA4qtQSBubAHRa+5T2cCBgpBR02HcQAArGOMjGEISkEERaKABmYlOqAAHtRCNREN4oAtEv5AuJWME-g5KABHOAAVyw-mEzzmEEQ7AYCGYRBgTGQYMQiOhsOwGPmzjJiL0LHRADkMBhUNQsCh+EiAFqomAYxlgRnE5nIEDOcDw7DSTRaWJnXxYfEOJjojFY-xqLQ0rmUPH8gVIFjE0mIclUvQ82Aa9Gc4Wi8U6kVS-jStQAGT+a0AJsrIMoQNT0dU5XhFfiIAA',
+        description: 'Official New Mexico statutes (opens in the state\'s statute viewer)'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['instructionRequirement', 'assessmentRequirement']
   },
   {
     state: 'New York',
@@ -1288,33 +1435,47 @@ const states: StateRequirement[] = [
       {
         name: 'Home Instruction',
         description: 'Parents provide home instruction under state regulations with detailed reporting.',
-        noticeRequirement: 'File written notice of intent with the local superintendent by July 1 (or within 14 days of starting mid-year). Submit an Individualized Home Instruction Plan (IHIP) within 4 weeks of receipt of the district\'s response.',
-        subjects: ['Patriotism and Citizenship', 'U.S. and NY History', 'Health (including alcohol, drug abuse, and traffic safety)', 'Fire and arson prevention', 'Highway Safety and Traffic Regulation', 'English Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Music', 'Visual Arts', 'Physical Education', 'Health', 'Bilingual education and English as a second language (where applicable)', 'Career Development', 'Technology', 'Library skills', 'Consumer and family sciences', 'Second language (grades 7-12)'],
+        noticeRequirement: 'File a written notice of intent with the local superintendent by July 1 each school year (or within 14 days of starting mid-year). Submit an Individualized Home Instruction Plan (IHIP) within 4 weeks of receiving the district\'s materials, or by August 15, whichever is later.',
+        subjects: ['Patriotism and Citizenship', 'United States and New York History', 'Health (including alcohol, drug abuse, and traffic safety)', 'Fire and arson prevention', 'Highway Safety and Traffic Regulation', 'English Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Music', 'Visual Arts', 'Physical Education', 'Health', 'Bilingual education and English as a second language (where applicable)', 'Career Development', 'Technology', 'Library skills', 'Consumer and family sciences', 'Second language (grades 7-12)'],
         instructionRequirement: '900 hours per year for grades 1-6; 990 hours per year for grades 7-12.',
         assessmentRequirement: 'Annual assessment required. Options: standardized test (every other year for grades 4-8, every year for grades 9-12) or alternative evaluation. File quarterly reports and annual assessment with the district.',
-        recordkeepingRequirement: 'Maintain attendance records. File quarterly reports with the school district. Retain all records for the period of the IHIP.',
-        teacherQualifications: 'Parents must be "competent" to provide instruction. No specific credentials required.'
+        recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
+        teacherQualifications: 'Instruction must be given by a competent teacher; no specific credential is required.'
       }
     ],
-    noticeRequirement: 'File notice of intent by July 1 or within 14 days of starting. Submit IHIP within 4 weeks.',
-    subjects: ['Patriotism and Citizenship', 'U.S. and NY History', 'Health', 'Fire Safety', 'Highway Safety', 'English Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Music', 'Visual Arts', 'Physical Education', 'Technology', 'Library Skills', 'Second Language (grades 7-12)'],
+    noticeRequirement: 'File a written notice of intent with the local superintendent by July 1 each school year (or within 14 days of starting mid-year). Submit an Individualized Home Instruction Plan (IHIP) within 4 weeks of receiving the district\'s materials, or by August 15, whichever is later.',
+    subjects: ['Patriotism and Citizenship', 'United States and New York History', 'Health', 'Fire Safety', 'Highway Safety', 'English Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Music', 'Visual Arts', 'Physical Education', 'Technology', 'Library Skills', 'Second Language (grades 7-12)'],
     instructionRequirement: '900 hours for grades 1-6; 990 hours for grades 7-12 per year.',
     assessmentRequirement: 'Annual assessment required. File quarterly reports with school district.',
-    recordkeepingRequirement: 'Maintain attendance records and file quarterly reports with district.',
-    teacherQualifications: 'Parent must be "competent" (no specific credentials required).',
+    recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
+    teacherQualifications: 'Instruction must be given by a competent teacher; no specific credential is required.',
     sources: [
       {
-        title: 'New York Education Law Section 3204',
-        url: 'https://www.nysenate.gov/legislation/laws/EDN/3204',
-        description: 'New York compulsory education law'
+        title: 'New York Codes, Rules and Regulations (NYCRR) Title 8 Section 100.10 Home Instruction',
+        url: 'https://govt.westlaw.com/nycrr/Document/I3652de29c22211ddb29d8bee567fca9f?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)',
+        description: 'Home instruction regulation: notice, IHIP, subjects, hours, quarterly reports, annual assessment, and attendance records',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+      },
+      {
+        title: 'New York State Education Department Home Instruction Questions and Answers',
+        url: 'https://www.nysed.gov/nonpublic-schools/home-instruction-questions-and-answers',
+        description: 'Official Q and A: timelines, IHIP, quarterly reports, attendance records',
+        supports: ['noticeRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
       },
       {
         title: 'New York State Education Department Home Instruction',
         url: 'https://www.nysed.gov/nonpublic-schools/home-instruction',
-        description: 'Official state education department homeschool page'
+        description: 'Official home instruction page'
+      },
+      {
+        title: 'New York Education Law Section 3204',
+        url: 'https://www.nysenate.gov/legislation/laws/EDN/3204',
+        description: 'Compulsory education: instruction by a competent teacher',
+        supports: ['teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'North Carolina',
@@ -1326,193 +1487,213 @@ const states: StateRequirement[] = [
       {
         name: 'Home School',
         description: 'Parents operate a home school with notification and testing requirements.',
-        noticeRequirement: 'File a Notice of Intent with the North Carolina Division of Non-Public Education (DNPE) before beginning homeschool.',
-        subjects: ['No specific subjects mandated by statute.'],
-        instructionRequirement: 'At least 9 consecutive calendar months per year. No minimum hours specified.',
-        assessmentRequirement: 'Students must take a nationally standardized test annually. Parents maintain test records.',
+        noticeRequirement: 'Submit a Notice of Intent to Operate a Home School to the Division of Non-Public Education before you begin, with documentation of the teacher\'s high school diploma.',
+        subjects: ['No required subjects. The annual test must measure English grammar, reading, spelling, and mathematics.'],
+        instructionRequirement: 'Instruction on a regular schedule for at least nine calendar months of the year, excluding holidays and vacations.',
+        assessmentRequirement: 'Each student takes a nationally standardized achievement test every academic year. Keep results for at least one year and provide them to the Division if requested.',
         recordkeepingRequirement: 'Maintain attendance and immunization records. Keep standardized test results for at least one year.',
         teacherQualifications: 'Parents must have at least a high school diploma or its equivalent.'
       }
     ],
-    noticeRequirement: 'File Notice of Intent with DNPE before beginning homeschool.',
-    subjects: ['No specific subjects mandated (standardized testing implicitly covers core subjects).'],
-    instructionRequirement: 'At least 9 consecutive calendar months per year.',
-    assessmentRequirement: 'Annual standardized testing required. Keep records for one year.',
+    noticeRequirement: 'Submit a Notice of Intent to Operate a Home School to the Division of Non-Public Education before you begin, with documentation of the teacher\'s high school diploma.',
+    subjects: ['No required subjects. The annual test must measure English grammar, reading, spelling, and mathematics.'],
+    instructionRequirement: 'Instruction on a regular schedule for at least nine calendar months of the year, excluding holidays and vacations.',
+    assessmentRequirement: 'Each student takes a nationally standardized achievement test every academic year. Keep results for at least one year and provide them to the Division if requested.',
     recordkeepingRequirement: 'Maintain attendance and immunization records. Keep test records for at least one year.',
     teacherQualifications: 'Parent must have a high school diploma or equivalent.',
     sources: [
       {
+        title: 'North Carolina Division of Non-Public Education Home School Requirements',
+        url: 'https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations',
+        description: 'Official page: Notice of Intent, nine months, immunization and attendance records, annual testing, and teacher diploma',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
         title: 'North Carolina General Statute 115C-564',
         url: 'https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_115C/GS_115C-564.pdf',
-        description: 'North Carolina home school statute'
+        description: 'Home school qualifications: annual testing and the instructor\'s high school diploma',
+        supports: ['assessmentRequirement', 'teacherQualifications']
       },
       {
         title: 'North Carolina Division of Non-Public Education',
         url: 'https://www.doa.nc.gov/about-doa/divisions/division-non-public-education',
-        description: 'Official state office overseeing non-public and homeschools'
+        description: 'Division home page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'North Dakota',
     slug: 'north-dakota',
     abbreviation: 'ND',
     regulatoryLevel: 'moderate',
-    summary: 'North Dakota requires parents to file an annual notification and provide instruction in required subjects. If the parent does not hold a teaching certificate or baccalaureate degree, students must be tested in certain grades.',
+    summary: 'North Dakota requires a yearly statement of intent, instruction in the subjects taught in public schools for 4 hours a day and 175 days a year, and standardized tests in grades 4, 6, 8, and 10 unless the parent qualifies for an exemption.',
     legalOptions: [
       {
         name: 'Home Education',
         description: 'Parents provide home education with notification and potential testing requirements.',
-        noticeRequirement: 'File a statement of intent with the local superintendent within 14 days of beginning homeschool or by September 1 of each year.',
-        subjects: ['English Language Arts', 'Mathematics', 'Social Studies', 'Science', 'Health', 'Physical Education', 'Music', 'Art'],
-        instructionRequirement: 'At least 175 days per year, 4 hours per day.',
-        assessmentRequirement: 'If parent does not hold a teaching certificate, baccalaureate degree, or meet other criteria: standardized testing required in grades 4, 6, 8, and 10.',
-        recordkeepingRequirement: 'Maintain records of courses, test results, and an annual progress assessment.',
-        teacherQualifications: 'No specific qualifications required, but qualifications affect testing requirements.'
+        noticeRequirement: 'File a statement of intent with the local superintendent at least five days before starting (or within 14 days of moving into the district), and once each year after that.',
+        subjects: ['The subjects required by law to be taught to public school students'],
+        instructionRequirement: 'At least 4 hours a day for at least 175 days a year.',
+        assessmentRequirement: 'Standardized achievement test in grades 4, 6, 8, and 10, unless the parent is licensed or approved to teach, holds a bachelor\'s degree, passed a national teacher exam, or files a philosophical, moral, or religious objection.',
+        recordkeepingRequirement: 'Keep an annual record of courses taken and academic progress assessments, including any test results.',
+        teacherQualifications: 'The parent must hold a high school diploma or GED (General Educational Development) diploma, or be monitored by a licensed teacher for the first two years.'
       },
       {
         name: 'Monitored Home Education',
-        description: 'Home education monitored by a certified teacher. No testing required.',
-        noticeRequirement: 'File annual notification with local superintendent.',
-        assessmentRequirement: 'No standardized testing required (monitored by certified teacher).',
-        teacherQualifications: 'Monitored by a certified teacher.'
+        description: 'A parent without a high school diploma or GED may home educate if monitored by a licensed teacher for the first two years (Section 15.1-23-06). Monitoring also applies when a child scores below the 50th percentile on a required test.'
       }
     ],
-    noticeRequirement: 'File statement of intent within 14 days of starting or by September 1 annually.',
-    subjects: ['English Language Arts', 'Mathematics', 'Social Studies', 'Science', 'Health', 'Physical Education', 'Music', 'Art'],
-    instructionRequirement: '175 days per year, 4 hours per day.',
-    assessmentRequirement: 'Testing in grades 4, 6, 8, and 10 unless parent is a certified teacher, holds a baccalaureate degree, or meets other criteria.',
-    recordkeepingRequirement: 'Maintain course records, test results, and annual progress assessment.',
-    teacherQualifications: 'No specific qualifications required, but qualifications affect testing requirements.',
+    noticeRequirement: 'File a statement of intent with the local superintendent at least five days before starting (or within 14 days of moving into the district), and once each year after that.',
+    subjects: ['The subjects required by law to be taught to public school students'],
+    instructionRequirement: 'At least 4 hours a day for at least 175 days a year.',
+    assessmentRequirement: 'Standardized achievement test in grades 4, 6, 8, and 10, unless the parent is licensed or approved to teach, holds a bachelor\'s degree, passed a national teacher exam, or files a philosophical, moral, or religious objection.',
+    recordkeepingRequirement: 'Keep an annual record of courses taken and academic progress assessments, including any test results.',
+    teacherQualifications: 'The parent must hold a high school diploma or GED (General Educational Development) diploma, or be monitored by a licensed teacher for the first two years.',
     sources: [
       {
-        title: 'North Dakota Century Code Section 15.1-23',
+        title: 'North Dakota Century Code Chapter 15.1-23',
         url: 'https://www.ndlegis.gov/cencode/t15-1c23.pdf',
-        description: 'North Dakota home education statute'
+        description: 'Home education law: statement of intent, subjects, hours, records, testing, and parent qualifications',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'North Dakota Department of Public Instruction Home Education',
         url: 'https://www.nd.gov/dpi/familiescommunity/families/home-education',
-        description: 'Official state education department homeschool page'
+        description: 'Official home education page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Ohio',
     slug: 'ohio',
     abbreviation: 'OH',
-    regulatoryLevel: 'moderate',
-    summary: 'Ohio requires parents to submit an annual notification to the local superintendent. Parents must provide instruction in required subjects and submit annual academic assessment results.',
+    regulatoryLevel: 'low',
+    summary: 'Since October 2023, Ohio requires only a notice to the local superintendent with an assurance of instruction in English language arts, mathematics, science, history, government, and social studies. There are no hour, testing, or teacher requirements in the home education law.',
     legalOptions: [
       {
         name: 'Home Education',
-        description: 'Standard home education option with notification and assessment requirements.',
-        noticeRequirement: 'Submit annual notification to the local superintendent. Initial notification due before the first day of instruction.',
-        subjects: ['Language Arts', 'Geography', 'U.S. and Ohio History', 'Government', 'Mathematics', 'Health', 'Physical Education', 'Fine Arts', 'First Aid, Safety, and Fire Prevention', 'Science'],
-        instructionRequirement: 'At least 900 hours per year.',
-        assessmentRequirement: 'Annual academic assessment required. Options include standardized testing, written narrative by certified teacher, or other approved methods.',
-        recordkeepingRequirement: 'Maintain records of curriculum and academic assessment results.',
-        teacherQualifications: 'Parents must have at least a high school diploma or GED.'
+        description: 'Parent-directed education exempt from compulsory attendance under Section 3321.042.',
+        noticeRequirement: 'Notice within 5 calendar days of starting (or moving or withdrawing), then by August 30 each year.',
+        subjects: ['English Language Arts', 'Mathematics', 'Science', 'History', 'Government', 'Social Studies'],
+        instructionRequirement: 'No minimum hours or days.',
+        assessmentRequirement: 'None required.',
+        recordkeepingRequirement: 'None required.',
+        teacherQualifications: 'None required.'
       }
     ],
-    noticeRequirement: 'Submit annual notification to local superintendent before the first day of instruction.',
-    subjects: ['Language Arts', 'Geography', 'U.S. and Ohio History', 'Government', 'Mathematics', 'Health', 'Physical Education', 'Fine Arts', 'First Aid, Safety, Fire Prevention', 'Science'],
-    instructionRequirement: 'At least 900 hours per year.',
-    assessmentRequirement: 'Annual academic assessment required through approved methods.',
-    recordkeepingRequirement: 'Maintain curriculum records and assessment results.',
-    teacherQualifications: 'Parent must have a high school diploma or GED.',
+    noticeRequirement: 'Send a notice to the superintendent within 5 calendar days of starting home education, moving into a new district, or withdrawing from school, and by August 30 each year after. Include your name and address, the child\'s name, and an assurance that the required subjects will be taught.',
+    subjects: ['English Language Arts', 'Mathematics', 'Science', 'History', 'Government', 'Social Studies'],
+    instructionRequirement: 'No minimum hours or days in the home education law.',
+    assessmentRequirement: 'No assessment required by the home education law.',
+    recordkeepingRequirement: 'No records required by the home education law.',
+    teacherQualifications: 'No qualifications required by the home education law.',
     sources: [
+      {
+        title: 'Ohio Revised Code Section 3321.042',
+        url: 'https://codes.ohio.gov/ohio-revised-code/section-3321.042',
+        description: 'Home education law (House Bill 33, 2023): notice, subjects, and exemption from rules',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Ohio Department of Education and Workforce Home Schooling',
+        url: 'https://education.ohio.gov/topics/ohio-education-options/home-schooling',
+        description: 'Official home schooling page'
+      },
       {
         title: 'Ohio Revised Code Section 3321.04',
         url: 'https://codes.ohio.gov/ohio-revised-code/section-3321.04',
-        description: 'Ohio home education statute'
-      },
-      {
-        title: 'Ohio Department of Education Home Schooling',
-        url: 'https://education.ohio.gov/topics/ohio-education-options/home-schooling',
-        description: 'Official state education department homeschool page'
+        description: 'Compulsory attendance excuses (home education is exempt under 3321.042)'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Oklahoma',
     slug: 'oklahoma',
     abbreviation: 'OK',
     regulatoryLevel: 'low',
-    summary: 'Oklahoma has minimal homeschool regulations. There is no registration, notification, or approval required. Parents must provide instruction in required subjects for at least 180 days per year.',
+    summary: 'Oklahoma has minimal homeschool regulations. There is no registration, notification, or approval required. Parents must provide instruction in required subjects for the full term the public schools are in session.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Parents provide home instruction with minimal state oversight.',
-        noticeRequirement: 'No notice to the state required.',
-        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Citizenship', 'U.S. Constitution', 'Oklahoma Constitution', 'Health', 'Safety', 'Physical Education', 'Conservation of natural resources'],
-        instructionRequirement: 'At least 180 days per year.',
+        noticeRequirement: 'No notice is required by law. The State Department of Education suggests telling your local school principal that you plan to homeschool.',
+        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Citizenship', 'U.S. Constitution', 'Health', 'Safety', 'Physical Education', 'Conservation'],
+        instructionRequirement: 'Education must be provided for the full term the local schools are in session. The Department describes this as the equivalent of 180 days a year.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No notice required.',
-    subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Citizenship', 'U.S. Constitution', 'Oklahoma Constitution', 'Health', 'Safety', 'Physical Education', 'Conservation'],
-    instructionRequirement: 'At least 180 days per year.',
+    noticeRequirement: 'No notice is required by law. The State Department of Education suggests telling your local school principal that you plan to homeschool.',
+    subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Citizenship', 'U.S. Constitution', 'Health', 'Safety', 'Physical Education', 'Conservation'],
+    instructionRequirement: 'Education must be provided for the full term the local schools are in session. The Department describes this as the equivalent of 180 days a year.',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
+    additionalNotes: 'Oklahoma has no registration, approval, or testing requirements.',
     sources: [
-      {
-        title: 'Oklahoma Statutes Title 70 Section 10-105',
-        url: 'https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=90120',
-        description: 'Oklahoma compulsory education statute'
-      },
       {
         title: 'Oklahoma State Department of Education Home School',
         url: 'https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html',
-        description: 'Official state education department homeschool page'
+        description: 'Official page: required subjects, 180 day equivalent, and notification suggestions',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement']
+      },
+      {
+        title: 'Oklahoma Statutes Title 70 Section 10-105',
+        url: 'https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=90120',
+        description: 'Compulsory attendance: other means of education for the full term',
+        supports: ['instructionRequirement']
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['subjects', 'instructionRequirement'],
-    additionalNotes: 'Oklahoma has no registration, approval, or testing requirements. Subject and day requirements are recommendations based on AG opinions, not legal mandates.'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'Oregon',
     slug: 'oregon',
     abbreviation: 'OR',
     regulatoryLevel: 'moderate',
-    summary: 'Oregon requires parents to notify the local Education Service District (ESD) and to have students tested in certain grades. There is no required curriculum, but testing is mandatory at grades 3, 5, 8, and 10.',
+    summary: 'Oregon requires parents to notify the local education service district (ESD) in writing and to have students tested at grades 3, 5, 8, and 10.',
     legalOptions: [
       {
         name: 'Home Schooling',
         description: 'Parents provide home instruction with notification and testing requirements.',
-        noticeRequirement: 'Notify the local Education Service District (ESD) within 10 days of withdrawing from school or beginning homeschool.',
+        noticeRequirement: 'Notify your education service district (ESD) in writing when you begin homeschooling or withdraw your child from public school, and notify the new ESD if you move.',
         subjects: ['No specific curriculum required.'],
         instructionRequirement: 'No minimum hours or days specified.',
-        assessmentRequirement: 'Students must be tested by an approved method in grades 3, 5, 8, and 10. If scores fall below the 15th percentile, the ESD may require additional testing.',
+        assessmentRequirement: 'Your child must take an approved comprehensive exam in grades 3, 5, 8, and 10, given by a qualified neutral person.',
         recordkeepingRequirement: 'No state-mandated recordkeeping, but records are recommended.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'Notify local ESD within 10 days of withdrawing or starting homeschool.',
+    noticeRequirement: 'Notify your education service district (ESD) in writing when you begin homeschooling or withdraw your child from public school, and notify the new ESD if you move.',
     subjects: ['No specific curriculum required.'],
     instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'Testing required in grades 3, 5, 8, and 10.',
+    assessmentRequirement: 'Your child must take an approved comprehensive exam in grades 3, 5, 8, and 10, given by a qualified neutral person.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Oregon Revised Statutes 339.035',
+        title: 'Oregon Revised Statutes Chapter 339 (Section 339.035)',
         url: 'https://www.oregonlegislature.gov/bills_laws/ors/ors339.html',
-        description: 'Oregon home schooling statute'
+        description: 'Section 339.035: written notice to the ESD and testing in grades 3, 5, 8, and 10',
+        primary: true,
+        supports: ['noticeRequirement', 'assessmentRequirement']
       },
       {
         title: 'Oregon Department of Education Home Schooling',
         url: 'https://www.oregon.gov/ode/learning-options/homeschool/pages/default.aspx',
-        description: 'Official state education department homeschool page'
+        description: 'Official home schooling page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'Pennsylvania',
@@ -1524,12 +1705,12 @@ const states: StateRequirement[] = [
       {
         name: 'Home Education Program',
         description: 'Parents operate a home education program with detailed documentation requirements.',
-        noticeRequirement: 'Submit a notarized affidavit to the local superintendent by August 1 (or when beginning homeschool) listing children, educational objectives, and proposed education program.',
-        subjects: ['Elementary: English (spelling, reading, and writing), Arithmetic, Geography, History (U.S. and Pennsylvania), Civics, Health and Physiology, Physical Education, Music, Art, Safety (fire prevention and traffic safety)', 'Secondary: adds Science, Literature, Algebra and Geometry, World History, Language'],
-        instructionRequirement: '900 hours per year for elementary; 990 hours per year for secondary.',
-        assessmentRequirement: 'Portfolio review by certified teacher or licensed psychologist with written evaluation. Standardized testing in grades 3, 5, and 8.',
-        recordkeepingRequirement: 'Maintain a portfolio including log of instruction, samples of student work, and standardized test results. Submit annual evaluation to superintendent.',
-        teacherQualifications: 'Parent must have a high school diploma or equivalent.'
+        noticeRequirement: 'Before starting, and every year by August 1, file a notarized affidavit or unsworn declaration with the superintendent, with an outline of educational objectives by subject and immunization and health records.',
+        subjects: ['Elementary (grades K to 6): English (spelling, reading, writing), arithmetic, geography, U.S. and Pennsylvania history, science, civics, safety and fire prevention, health and physical education, music, and art', 'Secondary (grades 7 to 12): art, English, health, mathematics, music, physical education, science, and social studies (civics, world history, U.S. and Pennsylvania history)'],
+        instructionRequirement: 'Either 180 days of instruction, or 900 hours (elementary) or 990 hours (secondary) each year.',
+        assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
+        recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
+        teacherQualifications: 'The supervising parent must have a high school diploma or its equivalent.'
       },
       {
         name: 'Private Tutoring',
@@ -1538,222 +1719,219 @@ const states: StateRequirement[] = [
         teacherQualifications: 'Tutor must be a certified teacher in Pennsylvania.'
       }
     ],
-    noticeRequirement: 'Submit notarized affidavit to superintendent by August 1 or when beginning.',
-    subjects: ['Elementary: English, Arithmetic, Geography, History, Civics, Health, Physical Education, Music, Art, Safety. Secondary: adds Science, Literature, Algebra, Geometry, World History, Language'],
-    instructionRequirement: '900 hours for elementary; 990 hours for secondary per year.',
-    assessmentRequirement: 'Annual portfolio review. Standardized testing in grades 3, 5, and 8.',
-    recordkeepingRequirement: 'Maintain portfolio including log, work samples, and test results. Submit evaluation to superintendent annually.',
-    teacherQualifications: 'Parent must have a high school diploma or equivalent.',
+    noticeRequirement: 'Before starting, and every year by August 1, file a notarized affidavit or unsworn declaration with the superintendent, with an outline of educational objectives by subject and immunization and health records.',
+    subjects: ['Elementary (grades K to 6): English (spelling, reading, writing), arithmetic, geography, U.S. and Pennsylvania history, science, civics, safety and fire prevention, health and physical education, music, and art', 'Secondary (grades 7 to 12): art, English, health, mathematics, music, physical education, science, and social studies (civics, world history, U.S. and Pennsylvania history)'],
+    instructionRequirement: 'Either 180 days of instruction, or 900 hours (elementary) or 990 hours (secondary) each year.',
+    assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
+    recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
+    teacherQualifications: 'The supervising parent must have a high school diploma or its equivalent.',
     sources: [
+      {
+        title: 'Pennsylvania Department of Education Home Education and Private Tutoring Guide',
+        url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/home-education-and-private-tutoring/home%20education%20and%20private%20tutoring%20guide.pdf',
+        description: 'Official guide: affidavit, subjects, 180 days or 900 and 990 hours, evaluation, testing, portfolio, and supervisor diploma',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Pennsylvania Department of Education Basic Education Circular: Home Education Program',
+        url: 'https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program',
+        description: 'Department circular: August 1 affidavit, June 30 evaluation, and grade 3, 5, and 8 tests',
+        supports: ['noticeRequirement', 'assessmentRequirement']
+      },
       {
         title: 'Pennsylvania Statutes Title 24 Section 13-1327.1',
         url: 'https://www.legis.state.pa.us/cfdocs/legis/LI/uconsCheck.cfm?txtType=HTM&yr=1949&sessInd=0&smthLwInd=0&act=14&chpt=13&sctn=27&subsctn=1',
-        description: 'Pennsylvania home education statute'
-      },
-      {
-        title: 'Pennsylvania Department of Education Home Education',
-        url: 'https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program',
-        description: 'Official state education department homeschool page'
+        description: 'Home education program statute'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Rhode Island',
     slug: 'rhode-island',
     abbreviation: 'RI',
     regulatoryLevel: 'moderate',
-    summary: 'Rhode Island requires parents to seek approval from the local school committee and to have students take standardized tests at certain intervals. The local committee may review instructional materials and student progress.',
+    summary: 'Rhode Island requires approval of an at-home instruction plan by the local school committee. The parent and committee agree on how progress will be evaluated.',
     legalOptions: [
       {
         name: 'Home Instruction',
         description: 'Parents provide home instruction with local school committee approval.',
-        noticeRequirement: 'Obtain approval from the local school committee before beginning homeschool.',
+        noticeRequirement: 'Get your at-home instruction plan approved by the local school committee before you begin.',
         subjects: ['Reading', 'Writing', 'Geography', 'Arithmetic', 'U.S. History', 'Rhode Island History', 'Principles of government (U.S. and Rhode Island Constitutions)'],
-        instructionRequirement: 'Instruction must be "substantially equal" to that provided in public schools.',
-        assessmentRequirement: 'Students must take standardized tests at intervals prescribed by law. Provide evidence of satisfactory academic progress.',
-        recordkeepingRequirement: 'Maintain attendance records and evidence of student progress.',
-        teacherQualifications: 'No specific qualifications required, but school committee may evaluate.'
+        instructionRequirement: 'The period of attendance must be substantially equal to public school, and instruction must be thorough and efficient.',
+        assessmentRequirement: 'The parent and school committee agree on how progress will be evaluated, which may include testing at regular intervals.',
+        recordkeepingRequirement: 'Keep attendance registers like those of public schools and return them as required.',
+        teacherQualifications: 'No minimum education requirement for parents.'
       }
     ],
-    noticeRequirement: 'Obtain approval from local school committee before beginning homeschool.',
-    subjects: ['Reading', 'Writing', 'Geography', 'Arithmetic', 'U.S. History', 'Rhode Island History', 'Government (U.S. and RI Constitutions)'],
-    instructionRequirement: 'Instruction must be "substantially equal" to public school instruction.',
-    assessmentRequirement: 'Standardized testing at prescribed intervals. Evidence of satisfactory progress.',
-    recordkeepingRequirement: 'Maintain attendance records and evidence of progress.',
-    teacherQualifications: 'No specific qualifications required, but subject to committee evaluation.',
+    noticeRequirement: 'Get your at-home instruction plan approved by the local school committee before you begin.',
+    subjects: ['Reading', 'Writing', 'Geography', 'Arithmetic', 'U.S. History', 'Rhode Island History', 'Government (United States and Rhode Island Constitutions)'],
+    instructionRequirement: 'The period of attendance must be substantially equal to public school, and instruction must be thorough and efficient.',
+    assessmentRequirement: 'The parent and school committee agree on how progress will be evaluated, which may include testing at regular intervals.',
+    recordkeepingRequirement: 'Keep attendance registers like those of public schools and return them as required.',
+    teacherQualifications: 'No minimum education requirement for parents.',
     additionalNotes: 'Requirements may vary by school district. Contact the local school committee for specific procedures.',
     sources: [
       {
-        title: 'Rhode Island General Laws Section 16-19-2',
-        url: 'https://webserver.rilegislature.gov/statutes/TITLE16/16-19/16-19-2.htm',
-        description: 'Rhode Island compulsory education and home instruction statute'
-      },
-      {
         title: 'Rhode Island Department of Education Homeschooling',
         url: 'https://ride.ri.gov/students-families/education-programs/home-schooling',
-        description: 'Official state education department homeschool page'
+        description: 'Official page: local approval, requirements, evaluation, and parent qualifications',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Rhode Island General Laws Section 16-19-2',
+        url: 'https://webserver.rilegislature.gov/statutes/TITLE16/16-19/16-19-2.htm',
+        description: 'Approval requirements: attendance period, registers, and required subjects',
+        supports: ['subjects', 'instructionRequirement', 'recordkeepingRequirement']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'South Carolina',
     slug: 'south-carolina',
     abbreviation: 'SC',
     regulatoryLevel: 'moderate',
-    summary: 'South Carolina offers three homeschool options with varying levels of oversight. Parents can operate under the local school district, join an association approved by the Board of Education, or join an association maintaining SCAPES membership.',
+    summary: 'South Carolina offers three home schooling options: approval by the local school district, membership in the South Carolina Association of Independent Home Schools, or membership in another home school association with at least 50 members.',
     legalOptions: [
       {
         name: 'Option 1: School District Approval',
-        description: 'Homeschool under the supervision of the local school district.',
-        noticeRequirement: 'Apply to and receive approval from the local school district.',
-        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies (including U.S. and South Carolina history and the Constitution)', 'Composition'],
-        instructionRequirement: 'At least 180 days per year, 4.5 hours per day.',
-        assessmentRequirement: 'Students must participate in annual statewide testing or take approved standardized tests. HSAP (high school) testing or approved equivalent.',
-        recordkeepingRequirement: 'Maintain records including curriculum, instruction, attendance records, and test scores. Submit to district for review.',
-        teacherQualifications: 'Parents must have at least a high school diploma or GED.'
+        description: 'Home schooling approved by the district board of trustees (Section 59-65-40).',
+        noticeRequirement: 'Apply to and receive approval from the district board of trustees.',
+        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies', 'Composition and Literature (grades 7 to 12)'],
+        instructionRequirement: 'At least 180 days a year and 4.5 hours a day.',
+        assessmentRequirement: 'Annual statewide testing, given by a certified school district employee.',
+        recordkeepingRequirement: 'Plan book, portfolio, and evaluation records; semiannual progress report with attendance to the district.',
+        teacherQualifications: 'High school diploma or GED, or a bachelor\'s degree.'
       },
       {
-        name: 'Option 2: Homeschool Association (Board Approved)',
-        description: 'Join an association approved by the Board of Education.',
-        noticeRequirement: 'File notice with the association, which reports to the Board of Education.',
-        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies', 'Composition'],
-        instructionRequirement: 'At least 180 days per year, 4.5 hours per day.',
-        assessmentRequirement: 'Annual testing or assessment required. Association maintains records.',
-        recordkeepingRequirement: 'Maintain records including curriculum, instruction, and assessment. Submit to association.',
-        teacherQualifications: 'Parents must have at least a high school diploma or GED.'
+        name: 'Option 2: South Carolina Association of Independent Home Schools',
+        description: 'Home schooling under the South Carolina Association of Independent Home Schools (Section 59-65-45).',
+        noticeRequirement: 'Join the association; it reports enrollment to districts by January 30.',
+        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies', 'Composition and Literature (grades 7 to 12)'],
+        instructionRequirement: 'At least 180 days a year.',
+        teacherQualifications: 'High school diploma or GED.'
       },
       {
-        name: 'Option 3: Homeschool Association (SCAPES Member)',
-        description: 'Join an association that maintains membership in the South Carolina Association of Independent Home Schools (SCAIHS) or similar.',
-        noticeRequirement: 'File notice with the association.',
-        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies', 'Composition'],
-        instructionRequirement: 'At least 180 days per year, 4.5 hours per day.',
-        assessmentRequirement: 'Annual assessment required. Options determined by association.',
-        recordkeepingRequirement: 'Maintain records. Association requirements vary.',
-        teacherQualifications: 'At least a high school diploma or GED.'
+        name: 'Option 3: Home School Association (50 or more members)',
+        description: 'Home schooling under an association with at least 50 members (Section 59-65-47).',
+        noticeRequirement: 'Join the association; it reports enrollment to districts by January 30.',
+        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies', 'Composition and Literature (grades 7 to 12)'],
+        instructionRequirement: 'At least 180 days a year.',
+        recordkeepingRequirement: 'Plan book, portfolio, and semiannual progress report with attendance.',
+        teacherQualifications: 'High school diploma or GED.'
       }
     ],
-    noticeRequirement: 'Apply to school district (Option 1) or file with homeschool association (Options 2 and 3).',
-    subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies (including U.S. and SC history and Constitution)', 'Composition'],
-    instructionRequirement: 'At least 180 days per year, 4.5 hours per day.',
-    assessmentRequirement: 'Annual testing or assessment required (methods vary by option).',
-    recordkeepingRequirement: 'Maintain curriculum, instruction, attendance, and test records.',
-    teacherQualifications: 'Parent must have a high school diploma or GED.',
+    noticeRequirement: 'Depends on the option: get approval from the local school district board of trustees (Option 1), or join the South Carolina Association of Independent Home Schools (Option 2) or another home school association with at least 50 members (Option 3).',
+    subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Social Studies', 'Composition and Literature (grades 7 to 12)'],
+    instructionRequirement: 'At least 180 days a year under every option. Option 1 also requires at least 4.5 hours a day.',
+    assessmentRequirement: 'Option 1: students take the annual statewide tests. Options 2 and 3: no state testing in the statute; the association sets its own academic standards.',
+    recordkeepingRequirement: 'Options 1 and 3: keep a plan book or diary, a portfolio of work samples, and progress records, with a semiannual progress report (submitted to the district under Option 1).',
+    teacherQualifications: 'The parent must hold at least a high school diploma or GED (General Educational Development) certificate. Option 1 also accepts a bachelor\'s degree.',
     sources: [
       {
-        title: 'South Carolina Code Section 59-65-40, 59-65-45, 59-65-47',
+        title: 'South Carolina Code Sections 59-65-40, 59-65-45, and 59-65-47',
         url: 'https://www.scstatehouse.gov/code/t59c065.php',
-        description: 'South Carolina homeschool statutes'
+        description: 'The three home schooling options and their requirements',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
-        title: 'South Carolina Department of Education Homeschooling',
+        title: 'South Carolina Department of Education Home Schooling',
         url: 'https://ed.sc.gov/districts-schools/state-accountability/home-schooling/',
-        description: 'Official state education department homeschool page'
+        description: 'Official home schooling page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'South Dakota',
     slug: 'south-dakota',
     abbreviation: 'SD',
     regulatoryLevel: 'low',
-    summary: 'South Dakota requires parents to notify the local school superintendent and provide instruction in required subjects. Standardized testing is required at certain grades, but parents keep the results.',
+    summary: 'South Dakota requires a one-time Alternative Instruction Notification for each child. Instruction must cover the basic skills of language arts and mathematics, and the instructor does not need to be certified.',
     legalOptions: [
       {
-        name: 'Home School',
-        description: 'Parents provide home instruction with notification and testing requirements.',
-        noticeRequirement: 'Notify the local school superintendent of intent to homeschool. Submit annually.',
-        subjects: ['Language Arts', 'Mathematics', 'Social Studies', 'Science'],
-        instructionRequirement: 'Equivalent instruction to public schools. No minimum hours specified.',
-        assessmentRequirement: 'Students must take a standardized achievement test in grades 2, 4, 8, and 11. Parents keep the results (no submission required).',
-        recordkeepingRequirement: 'Maintain test results and other records. No submission required.',
-        teacherQualifications: 'No specific qualifications required.'
+        name: 'Alternative Instruction',
+        description: 'Home instruction after filing an Alternative Instruction Notification.',
+        noticeRequirement: 'One-time notification for each child, updated within 30 days of a change.',
+        subjects: ['Language Arts', 'Mathematics'],
+        instructionRequirement: 'Instruction must lead to mastery of the English language.',
+        assessmentRequirement: 'No testing required.',
+        recordkeepingRequirement: 'No records required.',
+        teacherQualifications: 'No certification required.'
       }
     ],
-    noticeRequirement: 'Submit annual notification to local superintendent.',
-    subjects: ['Language Arts', 'Mathematics', 'Social Studies', 'Science'],
-    instructionRequirement: 'Equivalent instruction to public schools.',
-    assessmentRequirement: 'Standardized testing in grades 2, 4, 8, and 11. Parents retain results.',
-    recordkeepingRequirement: 'Maintain test results and records.',
-    teacherQualifications: 'No specific qualifications required.',
+    noticeRequirement: 'File an Alternative Instruction Notification with the Department of Education once for each child, and update it within 30 days of a change (such as moving districts or stopping home schooling).',
+    subjects: ['Language Arts', 'Mathematics'],
+    instructionRequirement: 'Instruction must lead to mastery of the English language. No person may instruct more than 22 children.',
+    assessmentRequirement: 'No testing is required by Section 13-27-3.',
+    recordkeepingRequirement: 'No records are required by Section 13-27-3.',
+    teacherQualifications: 'The instructor is not required to be certified.',
     sources: [
       {
         title: 'South Dakota Codified Laws Section 13-27-3',
-        url: 'https://sdlegislature.gov/Statutes/Codified_Laws/2080892',
-        description: 'South Dakota home education statute'
+        url: 'https://sdlegislature.gov/Statutes/13-27-3',
+        description: 'Alternative instruction: notification, basic skills, and instructor rules',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
-        title: 'South Dakota Department of Education Home School',
+        title: 'South Dakota Department of Education Home Schooling',
         url: 'https://doe.sd.gov/oatq/homeschooling.aspx',
-        description: 'Official state education department alternative instruction (homeschool) page'
+        description: 'Official page: Alternative Instruction Notification and updates',
+        supports: ['noticeRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Tennessee',
     slug: 'tennessee',
     abbreviation: 'TN',
     regulatoryLevel: 'moderate',
-    summary: 'Tennessee offers multiple homeschool options with varying requirements. Options include independent homeschool, church-related school, online public school enrollment, or registration with the local school district.',
+    summary: 'Tennessee offers independent home schooling, with a notice of intent to the local district before each school year, and church-related umbrella schools. Families can also choose an accredited online school.',
     legalOptions: [
       {
-        name: 'Independent Home School (Grades K-8)',
-        description: 'Parents operate independently for grades K-8 with annual notice.',
-        noticeRequirement: 'Send notice of intent to the local superintendent by August 1 or when beginning homeschool.',
-        subjects: ['No specific subjects required by state law.'],
-        instructionRequirement: 'At least 4 hours per day for 180 days per year.',
-        assessmentRequirement: 'Students in grades 5, 7, and 9 must take a standardized test. Submit results to superintendent.',
-        recordkeepingRequirement: 'Maintain attendance records.',
-        teacherQualifications: 'Parents must have at least a high school diploma or GED.'
+        name: 'Independent Home School',
+        description: 'The parent is the teacher of record and files with the local school district.',
+        noticeRequirement: 'Notice of intent before the start of each school year.',
+        assessmentRequirement: 'Standardized test in grades 5, 7, and 9.',
+        teacherQualifications: 'High school diploma or approved equivalency credential.'
       },
       {
-        name: 'Independent Home School (Grades 9-12)',
-        description: 'High school students homeschooled independently have additional requirements.',
-        noticeRequirement: 'Send notice of intent to local superintendent annually.',
-        subjects: ['No specific subjects required by state law.'],
-        instructionRequirement: 'At least 4 hours per day for 180 days per year.',
-        assessmentRequirement: 'Annual standardized testing required. Submit results to superintendent.',
-        recordkeepingRequirement: 'Maintain attendance records.',
-        teacherQualifications: 'Parents must have at least a high school diploma or GED.'
-      },
-      {
-        name: 'Church-Related School',
-        description: 'Enroll in a church-related school that may offer a home study program.',
-        noticeRequirement: 'No notice to the state required (school files with the state).',
-        assessmentRequirement: 'Follows school requirements.',
-        teacherQualifications: 'Follows school requirements.'
-      },
-      {
-        name: 'Umbrella School (Category IV)',
-        description: 'Register with an accredited umbrella school that provides oversight.',
-        noticeRequirement: 'Registration through the umbrella school.',
-        assessmentRequirement: 'Follows umbrella school requirements.',
-        teacherQualifications: 'Follows umbrella school requirements.'
+        name: 'Church-Related Umbrella School (Category IV)',
+        description: 'Enrollment in an approved church-related school that offers a home school program.',
+        noticeRequirement: 'No Intent to Home School form; proof of enrollment may be requested.',
+        assessmentRequirement: 'Set by the church-related school.',
+        recordkeepingRequirement: 'The church-related school keeps records.',
+        teacherQualifications: 'Set by the church-related school; a diploma may be required for grades 9 to 12.'
       }
     ],
-    noticeRequirement: 'File notice of intent with local superintendent by August 1 (independent option).',
+    noticeRequirement: 'Independent home school: submit a notice of intent to the local school district before the start of each school year. Church-related umbrella schools need no Intent to Home School form.',
     subjects: ['No specific subjects required by state law.'],
-    instructionRequirement: 'At least 4 hours per day for 180 days per year.',
-    assessmentRequirement: 'Testing in grades 5, 7, and 9 (K-8) or annually (grades 9-12) for independent option.',
-    recordkeepingRequirement: 'Maintain attendance records.',
-    teacherQualifications: 'Parent must have a high school diploma or GED (independent option).',
+    instructionRequirement: 'Not confirmed on a linked official page.',
+    assessmentRequirement: 'Independent home school students in grades 5, 7, and 9 take a nationally normed standardized test or the state assessment.',
+    recordkeepingRequirement: 'Not confirmed on a linked official page. For umbrella schools, the church-related school keeps records.',
+    teacherQualifications: 'Independent home school: the parent must hold a high school diploma or an approved equivalency credential.',
     sources: [
       {
-        title: 'Tennessee Department of Education Home School',
+        title: 'Tennessee Department of Education Home Schooling in Tennessee',
         url: 'https://www.tn.gov/education/families/school-options/home-schooling-in-tn.html',
-        description: 'Tennessee home school information and requirements (Tenn. Code Ann. § 49-6-3050)'
+        description: 'Official page: options, notice of intent, testing grades, and parent credential',
+        primary: true,
+        supports: ['noticeRequirement', 'assessmentRequirement', 'teacherQualifications']
       },
       {
-        title: 'Tennessee Code Section 49-6-3050',
+        title: 'Tennessee Code Annotated (free public access)',
         url: 'https://www.lexisnexis.com/hottopics/tncode',
-        description: 'Free public access to the Tennessee Code through LexisNexis (home school requirements)'
+        description: 'Free public access to the Tennessee Code; home school law is Section 49-6-3050'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['subjects', 'instructionRequirement', 'recordkeepingRequirement']
   },
   {
     state: 'Texas',
@@ -1764,35 +1942,48 @@ const states: StateRequirement[] = [
     legalOptions: [
       {
         name: 'Home School (Private School)',
-        description: 'Homeschools are legally classified as private schools in Texas.',
-        noticeRequirement: 'No notice to the state required.',
+        description: 'Under Texas Education Agency v. Leeper (Texas Supreme Court, 1994), a bona fide home school is treated as a private school for the compulsory attendance exemption.',
+        noticeRequirement: 'No notice to the state required. A district may request one written letter of assurance.',
         subjects: ['Reading', 'Spelling', 'Grammar', 'Mathematics', 'Good Citizenship'],
-        instructionRequirement: 'Curriculum must be in visual form (books, workbooks, etc.). No minimum hours or days specified.',
+        instructionRequirement: 'A written or visual curriculum pursued in a bona fide manner. No minimum hours or days specified.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No notice required.',
+    noticeRequirement: 'No notice to the state is required. When withdrawing from public school, a signed letter of withdrawal is enough. A district may ask once, in writing, for a letter of assurance that the child is being homeschooled.',
     subjects: ['Reading', 'Spelling', 'Grammar', 'Mathematics', 'Good Citizenship'],
-    instructionRequirement: 'Curriculum must be in visual form (books, workbooks). No minimum hours or days.',
+    instructionRequirement: 'Instruction must follow a written or visual curriculum (books, workbooks, other written materials, or materials on a screen) pursued in a bona fide manner. No minimum hours or days.',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
+    additionalNotes: 'Texas homeschool law rests on the 1994 Texas Supreme Court decision in Texas Education Agency v. Leeper, which recognized bona fide home schools as private schools. The Texas Education Agency does not regulate, monitor, approve, or register homeschools.',
     sources: [
       {
-        title: 'Texas Education Code Section 25.086',
-        url: 'https://statutes.capitol.texas.gov/Docs/ED/htm/ED.25.htm#25.086',
-        description: 'Texas compulsory attendance exemptions statute'
+        title: 'Texas Education Agency: Home Schools (letter to school districts)',
+        url: 'https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools',
+        description: 'Official Texas Education Agency guidance: withdrawal, letter of assurance, and the curriculum goals of reading, spelling, grammar, mathematics, and good citizenship',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects']
       },
       {
         title: 'Texas Education Agency Home Schooling',
         url: 'https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling',
-        description: 'Official state education agency homeschool page'
+        description: 'Official Texas Education Agency homeschool overview, including the Leeper ruling and good citizenship'
+      },
+      {
+        title: 'Texas Education Agency v. Leeper, 893 S.W.2d 432 (Tex. 1994)',
+        url: 'https://www.courtlistener.com/opinion/1528595/texas-education-agency-v-leeper/',
+        description: 'Texas Supreme Court decision recognizing bona fide home schools as private schools (free copy on CourtListener)',
+        supports: ['subjects', 'instructionRequirement']
+      },
+      {
+        title: 'Texas Education Code Section 25.086 (private school exemption)',
+        url: 'https://statutes.capitol.texas.gov/Docs/ED/htm/ED.25.htm#25.086',
+        description: 'Compulsory attendance exemption for private or parochial schools that teach good citizenship. It does not list the other subjects.'
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications'],
-    additionalNotes: 'Texas homeschool law is based on the 1994 Leeper v. Arlington ISD court case. TEA does not regulate homeschools.'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'Utah',
@@ -1822,48 +2013,53 @@ const states: StateRequirement[] = [
       {
         title: 'Utah Code Section 53G-6-204',
         url: 'https://le.utah.gov/xcode/Title53G/Chapter6/53G-6-S204.html',
-        description: 'Utah home school statute (effective May 7, 2025)'
+        description: 'Home school exemption: notification and limits on district requirements',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Vermont',
     slug: 'vermont',
     abbreviation: 'VT',
     regulatoryLevel: 'moderate',
-    summary: 'Vermont requires parents to file an enrollment notice annually and provide instruction in required subjects. Parents must submit an annual assessment and keep records of instruction.',
+    summary: 'Vermont requires a Notice of Intent or Annual Notice to the Agency of Education, the equivalent of 175 days of instruction, and an end-of-year assessment that families keep on file.',
     legalOptions: [
       {
         name: 'Home Study Program',
         description: 'Parents provide home instruction with annual reporting requirements.',
-        noticeRequirement: 'File written enrollment notice with the Vermont Agency of Education by the first day of school or upon withdrawing. File annually.',
-        subjects: ['Reading', 'Writing', 'Mathematics', 'Citizenship', 'History', 'Geography (United States and Vermont)', 'Literature', 'Sciences', 'Fine Arts', 'Physical Education', 'Health Education'],
-        instructionRequirement: 'At least 175 days per year (or equivalent hours).',
-        assessmentRequirement: 'Annual assessment required. Options include standardized testing, teacher assessment, or portfolio review.',
-        recordkeepingRequirement: 'Maintain records of instruction and assessment results.',
+        noticeRequirement: 'File a Notice of Intent (first year) or Annual Notice with the Vermont Agency of Education, ideally before school starts in your district. First-time enrollments also send a Vermont public school record or an Independent Professional Evidence form. Notify the Agency within 10 business days if you withdraw from home study.',
+        subjects: ['A Minimum Course of Study that you attest to on the notice (the subject list is set by statute and is not on the linked pages)'],
+        instructionRequirement: 'The equivalent of 175 days of instruction a year.',
+        assessmentRequirement: 'Assess each student at the end of the school year and keep the result. It is no longer sent to the Agency unless you want it reviewed.',
+        recordkeepingRequirement: 'Keep your Minimum Course of Study and documentation of each student\'s progress.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'File annual enrollment notice with Vermont Agency of Education.',
-    subjects: ['Reading', 'Writing', 'Mathematics', 'Citizenship', 'History', 'Geography (U.S. and Vermont)', 'Literature', 'Sciences', 'Fine Arts', 'Physical Education', 'Health'],
-    instructionRequirement: 'At least 175 days per year (or equivalent hours).',
-    assessmentRequirement: 'Annual assessment required through approved methods.',
-    recordkeepingRequirement: 'Maintain records of instruction and assessment results.',
+    noticeRequirement: 'File a Notice of Intent (first year) or Annual Notice with the Vermont Agency of Education, ideally before school starts in your district. First-time enrollments also send a Vermont public school record or an Independent Professional Evidence form. Notify the Agency within 10 business days if you withdraw from home study.',
+    subjects: ['A Minimum Course of Study that you attest to on the notice (the subject list is set by statute and is not on the linked pages)'],
+    instructionRequirement: 'The equivalent of 175 days of instruction a year.',
+    assessmentRequirement: 'Assess each student at the end of the school year and keep the result. It is no longer sent to the Agency unless you want it reviewed.',
+    recordkeepingRequirement: 'Keep your Minimum Course of Study and documentation of each student\'s progress.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Vermont Statutes Title 16 Section 166b',
-        url: 'https://legislature.vermont.gov/statutes/section/16/025/00166b',
-        description: 'Vermont home study program statute'
-      },
-      {
         title: 'Vermont Agency of Education Home Study',
         url: 'https://education.vermont.gov/vermont-schools/school-operations/home-study',
-        description: 'Official state education department homeschool page'
+        description: 'Official page: Notice of Intent, 175 days, end-of-year assessment, and records after the July 2023 changes',
+        primary: true,
+        supports: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+      },
+      {
+        title: 'Vermont Statutes Title 16 Section 166b',
+        url: 'https://legislature.vermont.gov/statutes/section/16/025/00166b',
+        description: 'Home study statute'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['subjects', 'teacherQualifications']
   },
   {
     state: 'Virginia',
@@ -1874,41 +2070,40 @@ const states: StateRequirement[] = [
     legalOptions: [
       {
         name: 'Home Instruction',
-        description: 'Standard homeschool option with notification and assessment requirements.',
-        noticeRequirement: 'Submit notice of intent to the local superintendent by August 15 or when beginning homeschool. Submit annually thereafter.',
-        subjects: ['No specific subjects mandated, but instruction must include the Standards of Learning objectives or equivalent.'],
+        description: 'Home instruction under Section 22.1-254.1.',
+        noticeRequirement: 'Annual notice by August 15 with a subject list and evidence of qualification.',
+        subjects: ['No required subjects; list the subjects to be studied.'],
         instructionRequirement: 'No minimum hours or days specified.',
-        assessmentRequirement: 'Students must be assessed annually. Options include standardized testing (at or above the 4th stanine), evaluation by certified teacher, or other approved methods.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
-        teacherQualifications: 'The instructing parent must hold a baccalaureate degree, be a certified teacher, use an approved curriculum, provide a program of study, or demonstrate ability to teach.'
+        assessmentRequirement: 'By August 1: a test at or above the fourth stanine, or an evaluation showing adequate progress.',
+        teacherQualifications: 'High school diploma, qualified teacher, program of study or curriculum, or evidence of ability.'
       },
       {
         name: 'Religious Exemption',
-        description: 'Exemption based on religious training or belief.',
-        noticeRequirement: 'File for religious exemption with the local school board.',
-        assessmentRequirement: 'No annual assessment required.',
-        teacherQualifications: 'No specific qualifications required.'
+        description: 'An excuse from school attendance for bona fide religious training or belief under Section 22.1-254.'
       }
     ],
-    noticeRequirement: 'File notice of intent with local superintendent by August 15 annually.',
-    subjects: ['No specific subjects mandated (Standards of Learning or equivalent recommended).'],
+    noticeRequirement: 'Notify the division superintendent each August, no later than August 15, with a list of subjects for the coming year and evidence of meeting one of the four parent qualifications. Families who start mid-year notify as soon as practicable.',
+    subjects: ['No required subjects. The annual notice lists the subjects to be studied.'],
     instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'Annual assessment required (standardized test at or above 4th stanine, or approved alternative).',
+    assessmentRequirement: 'By August 1 after each school year, give the superintendent a standardized test composite at or above the fourth stanine (or equivalent ACT, SAT, or PSAT score), or an evaluation showing adequate progress.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
-    teacherQualifications: 'Parent must meet one of several qualification options: bachelor\'s degree, teaching certification, approved curriculum, program of study, or demonstrated ability.',
+    teacherQualifications: 'The parent must meet one of four options: hold a high school diploma, be a teacher with Board-prescribed qualifications, provide a program of study or curriculum, or show the ability to provide an adequate education.',
     sources: [
       {
         title: 'Code of Virginia Section 22.1-254.1',
         url: 'https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/',
-        description: 'Virginia home instruction statute'
+        description: 'Home instruction law: notice, qualifications, and annual evidence of progress',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
       },
       {
         title: 'Virginia Department of Education Home Instruction',
         url: 'https://www.doe.virginia.gov/parents-students/for-parents/home-instruction',
-        description: 'Official state education department homeschool page'
+        description: 'Official home instruction page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['recordkeepingRequirement']
   },
   {
     state: 'Washington',
@@ -1922,74 +2117,79 @@ const states: StateRequirement[] = [
         description: 'Parents provide home-based instruction with annual declaration and assessment.',
         noticeRequirement: 'File a declaration of intent with the local superintendent by September 15 or within two weeks of starting homeschool. File annually.',
         subjects: ['Occupational Education', 'Science', 'Mathematics', 'Language', 'Social Studies', 'History', 'Health', 'Reading', 'Writing', 'Spelling', 'Art', 'Music (appreciation included)'],
-        instructionRequirement: 'At least 180 days per year. Average of at least 1,000 hours per year.',
-        assessmentRequirement: 'Annual assessment required. Options include standardized testing or evaluation by certified teacher.',
-        recordkeepingRequirement: 'Maintain records including declaration of intent and assessment results.',
-        teacherQualifications: 'The parent must meet one of several qualifications: (1) be supervised by a certified teacher, (2) have 45 college quarter credits, (3) complete a home-based instruction course, or (4) be deemed qualified by the superintendent.'
+        instructionRequirement: 'Hours equal to the total annual program hours per grade level set for approved private schools.',
+        assessmentRequirement: 'Each year, a standardized achievement test approved by the State Board of Education, or an assessment by a certificated person.',
+        recordkeepingRequirement: 'Keep test scores or annual assessments and immunization records, and forward them (with any other instructional records) if your child transfers to a school.',
+        teacherQualifications: 'The parent must be supervised by a certificated person, have 45 college quarter credit hours (or the semester equivalent), complete a course in home-based instruction, or be deemed qualified by the local superintendent.'
       }
     ],
     noticeRequirement: 'File declaration of intent by September 15 or within two weeks of starting. File annually.',
     subjects: ['Occupational Education', 'Science', 'Mathematics', 'Language', 'Social Studies', 'History', 'Health', 'Reading', 'Writing', 'Spelling', 'Art', 'Music'],
-    instructionRequirement: '180 days per year with average of 1,000 hours.',
-    assessmentRequirement: 'Annual assessment required (standardized test or certified teacher evaluation).',
-    recordkeepingRequirement: 'Maintain declaration of intent and assessment results.',
-    teacherQualifications: 'Parent must be supervised by certified teacher, have 45 college credits, complete a course, or be deemed qualified.',
+    instructionRequirement: 'Hours equal to the total annual program hours per grade level set for approved private schools.',
+    assessmentRequirement: 'Each year, a standardized achievement test approved by the State Board of Education, or an assessment by a certificated person.',
+    recordkeepingRequirement: 'Keep test scores or annual assessments and immunization records, and forward them (with any other instructional records) if your child transfers to a school.',
+    teacherQualifications: 'The parent must be supervised by a certificated person, have 45 college quarter credit hours (or the semester equivalent), complete a course in home-based instruction, or be deemed qualified by the local superintendent.',
     sources: [
       {
         title: 'Revised Code of Washington 28A.200.010',
         url: 'https://app.leg.wa.gov/rcw/default.aspx?cite=28A.200.010',
-        description: 'Washington home-based instruction statute'
+        description: 'Parent duties: annual declaration by September 15, records, and annual testing',
+        primary: true,
+        supports: ['noticeRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+      },
+      {
+        title: 'Revised Code of Washington 28A.225.010',
+        url: 'https://app.leg.wa.gov/rcw/default.aspx?cite=28A.225.010',
+        description: 'Home-based instruction: required subjects, hours, and parent qualifications',
+        supports: ['subjects', 'instructionRequirement', 'teacherQualifications']
       },
       {
         title: 'Washington Office of Superintendent of Public Instruction Home-Based Instruction',
         url: 'https://ospi.k12.wa.us/student-success/learning-alternatives/home-based-instruction',
-        description: 'Official state education department homeschool page'
+        description: 'Official home-based instruction page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'West Virginia',
     slug: 'west-virginia',
     abbreviation: 'WV',
     regulatoryLevel: 'moderate',
-    summary: 'West Virginia requires parents to file a notice of intent and to have students assessed annually. Parents must meet certain qualification requirements, though these requirements can be waived.',
+    summary: 'West Virginia requires a one-time notice of intent, instruction in five core subjects, an annual academic assessment, and an instructor with a high school diploma or equivalent.',
     legalOptions: [
       {
         name: 'Home Instruction',
-        description: 'Parents provide home instruction with notification and assessment requirements.',
-        noticeRequirement: 'File a notice of intent with the local superintendent at the beginning of each school year or two weeks before starting homeschool.',
-        subjects: ['Reading', 'Language', 'Mathematics', 'Science', 'Social Studies'],
-        instructionRequirement: 'No minimum hours or days specified.',
-        assessmentRequirement: 'Annual assessment required. Options include standardized testing (at or above 50th percentile), portfolio review, or other approved methods.',
-        recordkeepingRequirement: 'No specific state-mandated recordkeeping, but maintaining records is recommended.',
-        teacherQualifications: 'The parent must have a high school diploma or equivalent, or be granted a waiver by the superintendent.'
-      },
-      {
-        name: 'Approval Exemption',
-        description: 'Parents with certain qualifications may operate with less oversight.',
-        teacherQualifications: 'Parents with at least 4 years of formal education beyond high school may request reduced oversight.'
+        description: 'Home instruction after a one-time notice to the county superintendent (Section 18-8-1).',
+        noticeRequirement: 'One-time notice of intent.',
+        subjects: ['Reading', 'Language Arts', 'Mathematics', 'Science', 'Social Studies'],
+        instructionRequirement: 'No set instructional year.',
+        assessmentRequirement: 'Annual assessment; submit results for grades 3, 5, 8, and 11 by June 30.',
+        teacherQualifications: 'High school diploma or equivalent, or a post-secondary degree or certificate.'
       }
     ],
-    noticeRequirement: 'File notice of intent with superintendent at beginning of school year or two weeks before starting.',
-    subjects: ['Reading', 'Language', 'Mathematics', 'Science', 'Social Studies'],
-    instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'Annual assessment required (standardized test at 50th percentile or approved alternative).',
+    noticeRequirement: 'Give the county superintendent a one-time notice of intent with each child\'s name, address, and age and an assurance of instruction in the required subjects. If the child is enrolled in public school, file on or before the day home instruction begins.',
+    subjects: ['Reading', 'Language Arts', 'Mathematics', 'Science', 'Social Studies'],
+    instructionRequirement: 'No set instructional year.',
+    assessmentRequirement: 'Obtain an academic assessment every year (standardized test, public school testing, portfolio review by a certified teacher, or an agreed alternative). Submit results for grades 3, 5, 8, and 11 to the county superintendent by June 30.',
     recordkeepingRequirement: 'No specific state requirements, but records are recommended.',
-    teacherQualifications: 'Parent must have high school diploma or equivalent (or waiver).',
+    teacherQualifications: 'The instructor must submit evidence of a high school diploma or equivalent, or a post-secondary degree or certificate.',
     sources: [
+      {
+        title: 'West Virginia Department of Education Homeschool State Code',
+        url: 'https://wvde.us/academics/school-choice/homeschool-state-code',
+        description: 'Official page summarizing Section 18-8-1: notice, subjects, credentials, and assessment',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+      },
       {
         title: 'West Virginia Code Section 18-8-1',
         url: 'https://code.wvlegislature.gov/18-8-1/',
-        description: 'West Virginia compulsory school attendance statute'
-      },
-      {
-        title: 'West Virginia Department of Education Home School',
-        url: 'https://wvde.us/academics/school-choice/homeschool-state-code',
-        description: 'Official state education department homeschool page'
+        description: 'Compulsory school attendance and home instruction'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['recordkeepingRequirement']
   },
   {
     state: 'Wisconsin',
@@ -2001,14 +2201,14 @@ const states: StateRequirement[] = [
       {
         name: 'Home-Based Private Educational Program',
         description: 'Parents operate a home-based private educational program.',
-        noticeRequirement: 'File a Statement of Enrollment (PI-1206) with the Wisconsin Department of Public Instruction by October 15 each year.',
+        noticeRequirement: 'File the PI-1206 Homeschool Enrollment Report with the Wisconsin Department of Public Instruction every school year.',
         subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science', 'Health'],
         instructionRequirement: 'At least 875 hours per year.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'File annual Statement of Enrollment (PI-1206) with DPI by October 15.',
+    noticeRequirement: 'File the PI-1206 Homeschool Enrollment Report with the Wisconsin Department of Public Instruction every school year.',
     subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science', 'Health'],
     instructionRequirement: 'At least 875 hours per year.',
     assessmentRequirement: 'No testing or assessment required.',
@@ -2016,91 +2216,101 @@ const states: StateRequirement[] = [
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Wisconsin Statutes Section 118.165',
-        url: 'https://docs.legis.wisconsin.gov/statutes/statutes/118/165',
-        description: 'Wisconsin home-based private educational program statute'
-      },
-      {
         title: 'Wisconsin Department of Public Instruction Home-Based Private Educational Programs',
         url: 'https://dpi.wi.gov/parental-education-options/home-based',
-        description: 'Official state education department home-based private education page'
+        description: 'Official page: PI-1206 each year, 875 hours, and six subject areas',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement']
+      },
+      {
+        title: 'Wisconsin Statutes Section 118.165',
+        url: 'https://docs.legis.wisconsin.gov/statutes/statutes/118/165',
+        description: 'Private school criteria: 875 hours and sequentially progressive curriculum',
+        supports: ['subjects', 'instructionRequirement']
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'Wyoming',
     slug: 'wyoming',
     abbreviation: 'WY',
     regulatoryLevel: 'low',
-    summary: 'Wyoming requires parents to submit a curriculum to the local board of trustees annually. Curriculum must include required subjects, but there are no testing or teacher qualification requirements.',
+    summary: 'Wyoming requires a home-based educational program to teach a basic academic program of reading, writing, mathematics, civics, history, literature, and science. No yearly curriculum filing is required.',
     legalOptions: [
       {
         name: 'Home-Based Educational Program',
         description: 'Parents provide home-based education with annual curriculum submission.',
-        noticeRequirement: 'Submit a curriculum to the local board of trustees annually.',
+        noticeRequirement: 'No annual filing is required by Section 21-4-102. If you withdraw a child under 18 without notifying the district of a home-based program, you must meet in person with a district counselor or administrator to consent to the withdrawal.',
         subjects: ['Reading', 'Writing', 'Mathematics', 'Civics', 'History', 'Literature', 'Science'],
-        instructionRequirement: 'At least 175 days per year.',
+        instructionRequirement: 'Attendance each year during the entire time the local public schools are in session.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'Submit curriculum to local board of trustees annually.',
+    noticeRequirement: 'No annual filing is required by Section 21-4-102. If you withdraw a child under 18 without notifying the district of a home-based program, you must meet in person with a district counselor or administrator to consent to the withdrawal.',
     subjects: ['Reading', 'Writing', 'Mathematics', 'Civics', 'History', 'Literature', 'Science'],
-    instructionRequirement: 'At least 175 days per year.',
+    instructionRequirement: 'Attendance each year during the entire time the local public schools are in session.',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Wyoming Statutes Section 21-4-102',
+        title: 'Wyoming Statutes Title 21',
         url: 'https://wyoleg.gov/statutes/compress/title21.pdf',
-        description: 'Wyoming compulsory attendance statute'
+        description: 'Sections 21-4-101 and 21-4-102: basic academic program subjects, attendance period, and withdrawal',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement']
       },
       {
-        title: 'Wyoming Department of Education Home-Based Educational Programs',
+        title: 'Wyoming Department of Education Homeschooling',
         url: 'https://edu.wyoming.gov/for-parents-students/home-school/',
-        description: 'Official state education department homeschool page'
+        description: 'Official homeschooling page'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30',
+    unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
     state: 'District of Columbia',
     slug: 'district-of-columbia',
     abbreviation: 'DC',
-    regulatoryLevel: 'low',
-    summary: 'The District of Columbia does not require registration, notification, or approval to homeschool. There are no testing, curriculum, or teacher qualification requirements.',
+    regulatoryLevel: 'moderate',
+    summary: 'The District of Columbia requires a Notification of Intent to Homeschool at least 15 business days before starting and a continuation notice by August 15 each year. Instruction must cover eight subject areas, parents keep a portfolio for at least one year, and the instructing parent needs a high school diploma or equivalent, or a waiver.',
     legalOptions: [
       {
         name: 'Home Instruction',
-        description: 'Parents provide home instruction without state oversight.',
-        noticeRequirement: 'No notice to the District required.',
-        subjects: ['No specific subjects mandated.'],
-        instructionRequirement: 'Instruction must be provided "regularly and thoroughly." No minimum hours specified.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
-        teacherQualifications: 'No specific qualifications required.'
+        description: 'Parents homeschool after notifying the Office of the State Superintendent of Education.',
+        noticeRequirement: 'Notification of Intent at least 15 business days before starting; continuation notice by August 15 each year.',
+        subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Art', 'Music', 'Health', 'Physical Education'],
+        instructionRequirement: 'Thorough and regular instruction of sufficient duration.',
+        assessmentRequirement: 'Portfolio available for review on request.',
+        recordkeepingRequirement: 'Keep a portfolio for at least one year.',
+        teacherQualifications: 'High school diploma or equivalent, or a waiver.'
       }
     ],
-    noticeRequirement: 'No notice required.',
-    subjects: ['No specific subjects mandated.'],
-    instructionRequirement: 'Instruction must be provided "regularly and thoroughly."',
-    assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
-    teacherQualifications: 'No specific qualifications required.',
+    noticeRequirement: 'File a Notification of Intent to Homeschool with the Office of the State Superintendent of Education at least 15 business days before starting, and a Notification of Homeschool Continuation by August 15 each following year.',
+    subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Art', 'Music', 'Health', 'Physical Education'],
+    instructionRequirement: 'Thorough and regular instruction of sufficient duration. No minimum hours or days.',
+    assessmentRequirement: 'No testing required. The Office of the State Superintendent of Education may review the portfolio on request.',
+    recordkeepingRequirement: 'Keep a portfolio of the student\'s work and materials for at least one year and make it available for review on request.',
+    teacherQualifications: 'The parent must have a high school diploma or its equivalent, or petition for a waiver.',
     sources: [
+      {
+        title: 'Office of the State Superintendent of Education Homeschooling',
+        url: 'https://osse.dc.gov/page/homeschooling-district-local-requirements',
+        description: 'Official homeschool page: notification, subjects, portfolio, and parent requirements',
+        primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
       {
         title: 'DC Code Section 38-202',
         url: 'https://code.dccouncil.gov/us/dc/council/code/sections/38-202',
-        description: 'District of Columbia compulsory attendance statute'
-      },
-      {
-        title: 'Office of the State Superintendent of Education (OSSE) Homeschooling',
-        url: 'https://osse.dc.gov/page/homeschooling-district-local-requirements',
-        description: 'Official District education department homeschool page'
+        description: 'District of Columbia compulsory attendance law'
       }
     ],
-    lastReviewed: '2026-11-29'
+    lastReviewed: '2026-11-30'
   }
 ]
 

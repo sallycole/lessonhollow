@@ -1200,3 +1200,518 @@ Every URL in `data.ts` returns HTTP 200 except these, which are known script-onl
 - West Virginia (code.wvlegislature.gov): the code site did not respond from any network tested on 2026-11-29; kept as the official source. The wvde.us homeschool state code page is a working backup.
 
 *Last updated: 2026-11-29*
+
+## Source Audit, Every Requirement Backed by a Linked Source (2026-11-30)
+
+This pass started from a question about Texas: the statute we had labeled as the authoritative source (Texas Education Code Section 25.086) does not list the required subjects. That was right, so every state was rechecked the same way. For each of the six requirement fields (notice, subjects, instruction, assessment, recordkeeping, and teacher qualifications), the wording on the page must appear in at least one linked official source. When no source supported a field, the wording was corrected to match a source, a better source was added, or the field was flagged on the page as not yet confirmed.
+
+### How the pages show sources now
+
+- Each state page lists its official sources once, numbered, near the top of the page. The main source is marked "Primary source" and listed first.
+- Each requirement row ends with a short note such as "Sources: 1, 2" that links to the numbered source. A row with no backing source says "Not confirmed by a linked source", and the page also lists those fields under "Not yet confirmed".
+- Each column of the compare view lists that state's sources at the top of the column, with the same per row notes.
+- The old "Official sources" section at the bottom of state pages was removed so each source appears only once.
+- Acronyms are spelled out on first use on each page, and separately in each compare column, for example "Individualized Home Instruction Plan (IHIP)" and "private school satellite program (PSP)".
+- Links to Discover and the curriculum cards were removed from the index, state, compare, and common ground pages. The common ground analysis itself stays.
+- The footer link now reads "Homeschool Laws". The address is still /homeschool-requirements.
+
+### Texas
+
+- Primary source: Texas Education Agency, Home Schools letter to school districts (https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools). It lists reading, spelling, grammar, mathematics, and good citizenship, and covers withdrawal and the letter of assurance.
+- Texas Education Agency, Home Schooling page, which summarizes the Leeper ruling.
+- Texas Education Agency v. Leeper, 893 S.W.2d 432 (Texas Supreme Court, 1994), free copy on CourtListener.
+- Texas Education Code Section 25.086, now labeled as the private school exemption. It mentions good citizenship only.
+- Still not confirmed by a linked source: assessment, recordkeeping, and teacher qualifications. The agency says it does not regulate homeschools, but none of these sources says in plain words that there is no testing, recordkeeping, or teacher requirement.
+
+### Changes by state
+
+#### Alabama
+
+- Changed: summary, notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: Removed unsupported claims that church schools follow public school days and hours, must keep records for two years, and that private tutors file no notice. The specific subject list was not in any official source; the statute says private tutors teach the branches of study required in public schools.
+- Sources:
+  1. Alabama State Department of Education Homeschool Information (primary): https://instructional-services.alsde.edu/homeschool (backs: notice)
+  2. Code of Alabama Section 16-28-3: https://alison.legislature.state.al.us/code-of-alabama?section=16-28-3 (backs: background only)
+  3. Code of Alabama Section 16-28-5 (Private Tutor): https://alison.legislature.state.al.us/code-of-alabama?section=16-28-5 (backs: notice, subjects, instruction, recordkeeping, teacher qualifications)
+  4. Code of Alabama Section 16-28-7 (Report of Enrollment): https://alison.legislature.state.al.us/code-of-alabama?section=16-28-7 (backs: notice, recordkeeping)
+- Not confirmed by a linked source: assessment
+
+#### Alaska
+
+- Changed: assessment
+- Why: Removed the unsupported claims that correspondence students take statewide assessments and work with certified teachers.
+- Sources:
+  1. Alaska Statutes Section 14.30.010 (primary): https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.30.010&secEnd=14.30.010 (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Alaska Department of Education and Early Development Alternative Schooling Options: https://education.alaska.gov/alaskan_schools/schooloptions (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Arizona
+
+- Changed: summary, subjects, recordkeeping
+- Why: Subjects were wrong (said none). Statute 15-802(A) requires reading, grammar, mathematics, social studies, and science. Dropped the general Arizona Department of Education parents page, which has no homeschool information.
+- Sources:
+  1. Arizona Revised Statutes Section 15-802 (primary): https://www.azleg.gov/ars/15/00802.htm (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+- Not confirmed by a linked source: none
+
+#### Arkansas
+
+- Changed: notice, summary
+- Why: The LexisNexis statute link returned an error page and was replaced. The notice deadline was corrected (the 30-day window is not on the official page). The "none required" fields could not be confirmed on a linked page because the statute text is only on LexisNexis, so they are flagged.
+- Sources:
+  1. Arkansas Department of Education Home School Notice of Intent (primary): https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/notice-of-intent (backs: notice)
+  2. Arkansas Department of Education Home School Rules and Laws: https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/home-school-rules-and-laws (backs: background only)
+- Not confirmed by a linked source: subjects, instruction, assessment, recordkeeping, teacher qualifications
+
+#### California
+
+- Changed: no field changes
+- Why: Subjects now cite Education Code 51210, which lists them; 48222 only says "branches of study required in the public schools." Added 48224 for the tutor rules. The Department page blocks automated checks, so it supports no specific field here.
+- Sources:
+  1. California Department of Education Homeschooling (primary): https://www.cde.ca.gov/sp/ps/homeschool.asp (backs: background only)
+  2. California Education Code Section 33190: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=33190&lawCode=EDC (backs: notice)
+  3. California Education Code Section 48222: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48222&lawCode=EDC (backs: recordkeeping, teacher qualifications)
+  4. California Education Code Section 51210: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=51210&lawCode=EDC (backs: subjects)
+  5. California Education Code Section 48224: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48224&lawCode=EDC (backs: instruction, teacher qualifications)
+- Not confirmed by a linked source: assessment
+
+#### Colorado
+
+- Changed: subjects, recordkeeping
+- Why: Records must be kept permanently, not for two years. Added the required U.S. Constitution course.
+- Sources:
+  1. Colorado Department of Education Homeschool Information (primary): https://www.cde.state.co.us/choice/homeschool (backs: background only)
+  2. Colorado Revised Statutes Title 22 (section 22-33-104.5): https://leg.colorado.gov/sites/default/files/images/olls/crs2023-title-22.pdf (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+- Not confirmed by a linked source: none
+
+#### Connecticut
+
+- Changed: notice, recordkeeping
+- Why: Notice and records now say they are best practice recommendations, as the Department page does.
+- Sources:
+  1. Connecticut State Department of Education Homeschooling in Connecticut (primary): https://portal.ct.gov/sde/homeschooling/homeschooling-in-connecticut (backs: notice, recordkeeping)
+  2. Connecticut General Statutes Section 10-184: https://www.cga.ct.gov/current/pub/chap_168.htm#sec_10-184 (backs: subjects, instruction, assessment, teacher qualifications)
+- Not confirmed by a linked source: none
+
+#### Delaware
+
+- Changed: notice, subjects, instruction, recordkeeping, summary
+- Why: The four-subject list and the July 31 and 180 day claims were not on any official page. Subjects and notice were rewritten to match the Department page; instruction days, testing, and teacher fields are flagged.
+- Sources:
+  1. Delaware Department of Education Homeschools and Private Schools (primary): https://education.delaware.gov/families/k12/homeschools-and-private-schools/ (backs: notice, subjects, recordkeeping)
+  2. Delaware Code Title 14 Section 2703A: https://delcode.delaware.gov/title14/c027/sc01/index.html (backs: notice)
+- Not confirmed by a linked source: instruction, assessment, teacher qualifications
+
+#### Florida
+
+- Changed: subjects
+- Why: The "sequentially progressive" wording comes from a definition section that is not linked, so the subjects line now says only what Section 1002.41 says.
+- Sources:
+  1. Florida Statutes Section 1002.41 (primary): http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.41.html (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Florida Department of Education Home Education: https://www.fldoe.org/schools/school-choice/home-edu/ (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Georgia
+
+- Changed: recordkeeping
+- Why: Added the Department's Home School Overview, which lists every requirement. Records no longer claim attendance records, which the overview does not require.
+- Sources:
+  1. Georgia Department of Education Home School Overview (primary): https://url.gadoe.org/intqf (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Georgia Department of Education Home School Information: https://gadoe.org/parent-family-resources/home-school/ (backs: background only)
+  3. Official Code of Georgia Annotated (free public access): https://www.lexisnexis.com/hottopics/gacode (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Hawaii
+
+- Changed: notice, subjects, assessment, recordkeeping, summary
+- Why: Testing was described as annual for grades 3 to 12; the Department page says annual progress reports with tests in grades 3, 5, 8, and 10. Notice and records now match the page.
+- Sources:
+  1. Hawaii State Department of Education Homeschool (primary): https://hawaiipublicschools.org/enrolling-in-school/homeschool/ (backs: notice, subjects, assessment, recordkeeping)
+  2. Hawaii Revised Statutes Section 302A-1132: https://www.capitol.hawaii.gov/hrscurrent/Vol05_Ch0261-0319/HRS0302A/HRS_0302A-1132.htm (backs: background only)
+- Not confirmed by a linked source: instruction, teacher qualifications
+
+#### Idaho
+
+- Changed: subjects, instruction, recordkeeping, summary
+- Why: The word "comparable" is not in Section 33-202, so instruction now reflects only the statute; the Department FAQ was added for notice, testing, records, and teacher fields.
+- Sources:
+  1. Idaho Department of Education Home School FAQ (primary): https://www.sde.idaho.gov/wp-content/uploads/2025/06/Home-School-FAQ.pdf (backs: notice, assessment, recordkeeping, teacher qualifications)
+  2. Idaho Code Section 33-202: https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH2/SECT33-202/ (backs: subjects)
+  3. Idaho Department of Education Home School: https://www.sde.idaho.gov/about-us/departments/school-choice/home-school/ (backs: background only)
+- Not confirmed by a linked source: instruction
+
+#### Illinois
+
+- Changed: notice, subjects, instruction, recordkeeping
+- Why: Added the State Board guide and Section 27-1, where the subject list actually comes from.
+- Sources:
+  1. Illinois State Board of Education Homeschooling Guide (primary): https://www.isbe.net/Documents/Illinois-Homeschooling.pdf (backs: notice, subjects, instruction, assessment, recordkeeping)
+  2. Illinois State Board of Education Homeschooling: https://www.isbe.net/Pages/Homeschool.aspx (backs: background only)
+  3. 105 ILCS 5/26-1: https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K26-1 (backs: subjects, instruction)
+  4. 105 ILCS 5/27-1: https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K27-1 (backs: subjects)
+- Not confirmed by a linked source: teacher qualifications
+
+#### Indiana
+
+- Changed: instruction, notice, recordkeeping, summary
+- Why: The statute viewer renders no text without scripts, so the Department FAQ was added to back instruction and records.
+- Sources:
+  1. Indiana Department of Education Homeschool Information (primary): https://www.in.gov/doe/students/homeschool-information/ (backs: notice, instruction)
+  2. Indiana Department of Education Homeschool Frequently Asked Questions: https://drive.google.com/file/d/1B9uAu9is8KSmxfiIRyYu-lMSA4Z2hE9t/view (backs: instruction, recordkeeping)
+  3. Indiana Code Title 20: https://iga.in.gov/laws/2024/ic/titles/20#20-33-2-28 (backs: background only)
+- Not confirmed by a linked source: subjects, assessment, teacher qualifications
+
+#### Iowa
+
+- Changed: summary, notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: The entry said every option files Form A by September 1, Independent Private Instruction needs 148 days and a degreed teacher, and records are required. The Department page contradicts these, so the entry and its options were rewritten.
+- Sources:
+  1. Iowa Department of Education Homeschooling (Private Instruction) (primary): https://educateiowa.gov/pk-12/educational-choice/homeschooling (backs: notice, subjects, instruction, assessment, teacher qualifications)
+  2. Iowa Code Chapter 299A: https://www.legis.iowa.gov/docs/code/299A.pdf (backs: background only)
+- Not confirmed by a linked source: recordkeeping
+
+#### Kansas
+
+- Changed: instruction, teacher qualifications, summary
+- Why: Instruction said "substantially equivalent instruction"; the law and the Department page say a substantially equivalent period of time. Added Section 72-3120, where that rule and the competent instructor rule live.
+- Sources:
+  1. Kansas State Department of Education Nonaccredited Private Schools (primary): https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools (backs: notice, subjects, instruction, teacher qualifications)
+  2. Kansas Statutes Section 72-3120: https://www.ksrevisor.org/statutes/chapters/ch72/072_031_0020.html (backs: instruction, teacher qualifications)
+  3. Kansas Statutes Section 72-4345: https://www.ksrevisor.org/statutes/chapters/ch72/072_043_0045.html (backs: background only)
+- Not confirmed by a linked source: assessment, recordkeeping
+
+#### Kentucky
+
+- Changed: notice, subjects, instruction, recordkeeping, summary
+- Why: The old statute link opened an unrelated statute (KRS 519.010). Replaced with KRS 158.080 and the Department's nonpublic packet. The 1,062 hour figure is a recommendation for non-certified homeschools, not a requirement, and the subjects are recommended rather than required.
+- Sources:
+  1. Kentucky Department of Education Homeschool Information Packet (primary): https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf (backs: notice, instruction, recordkeeping, teacher qualifications)
+  2. Kentucky Department of Education Nonpublic Information Packet: https://www.education.ky.gov/federal/Documents/Kentucky%20Nonpublic%20Information%20Packet.pdf (backs: subjects)
+  3. Kentucky Revised Statutes Section 158.080: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56395 (backs: background only)
+- Not confirmed by a linked source: assessment
+
+#### Louisiana
+
+- Changed: summary, notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: The statute link opened the wrong section (17:2275), so it was replaced with the Department guidelines. The claim that the Declaration of Independence and Constitution are required subjects is not in the guidelines and was removed. Options were rewritten to the two the Department describes.
+- Sources:
+  1. Louisiana Department of Education BESE Approved Home Study Guidelines (primary): https://doe.louisiana.gov/docs/default-source/nonpublic-schools/bese-approved-home-study-guidelines-and-instructions.pdf?sfvrsn=6ce0b233_5 (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Louisiana Department of Education Home Study: https://www.louisianabelieves.com/schools/home-study (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Maine
+
+- Changed: notice, assessment, recordkeeping
+- Why: Notice, assessment, and records were made to match the statute text (notice also goes to the Commissioner, and the annual letter carries the assessment).
+- Sources:
+  1. Maine Revised Statutes Title 20-A Section 5001-A (primary): https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Maine Department of Education Home Instruction: https://www.maine.gov/doe/schools/schoolops/homeinstruction (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Maryland
+
+- Changed: no field changes
+- Why: Fields were rechecked in the previous pass; this pass added per-field source links.
+- Sources:
+  1. Code of Maryland Regulations (COMAR) 13A.10.01.01 Home Instruction Program (primary): https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01 (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Code of Maryland Regulations (COMAR) 13A.10.01.05 Home Instruction Under Supervision: https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05 (backs: notice, assessment)
+  3. Maryland State Department of Education Homeschooling: https://msde.maryland.gov/academics-0/home-instruction (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Massachusetts
+
+- Changed: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: Added Chapter 71 Section 1, the actual source of the subject list (orthography was missing). The 180 day claim is not in either linked source and was replaced with the thoroughness standard.
+- Sources:
+  1. Massachusetts Department of Elementary and Secondary Education Home Schooling (primary): https://www.doe.mass.edu/homeschool/ (backs: notice, instruction, assessment, teacher qualifications)
+  2. Massachusetts General Laws Chapter 76 Section 1: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter76/Section1 (backs: notice, instruction)
+  3. Massachusetts General Laws Chapter 71 Section 1: https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXII/Chapter71/Section1 (backs: subjects)
+- Not confirmed by a linked source: recordkeeping
+
+#### Michigan
+
+- Changed: subjects, notice, teacher qualifications
+- Why: The subject list was wrong. Section 380.1561 lists reading, spelling, mathematics, science, history, civics, literature, writing, and English grammar; it does not list the Constitutions or Michigan history. The nonpublic school option now states only what the statute says.
+- Sources:
+  1. Michigan Department of Education Home School Exemption (f) (primary): https://www.michigan.gov/mde/services/flexible-learning/options/nonpub-home/home-school-information/exemption-f-home-school (backs: notice, subjects, teacher qualifications)
+  2. Michigan Compiled Laws Section 380.1561: https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-380-1561 (backs: subjects)
+- Not confirmed by a linked source: instruction, assessment, recordkeeping
+
+#### Minnesota
+
+- Changed: notice, subjects, assessment, recordkeeping, teacher qualifications, summary
+- Why: Testing was described as waived for parents with a bachelor's degree; the statute requires annual testing for every child, and the degree is only one instructor option. Economics was added to subjects. Added Section 120A.24 for notice. The immunization and quarterly report card claims were not in any linked source and were removed.
+- Sources:
+  1. Minnesota Statutes Section 120A.22 (primary): https://www.revisor.mn.gov/statutes/cite/120A.22 (backs: subjects, instruction, assessment, teacher qualifications)
+  2. Minnesota Statutes Section 120A.24: https://www.revisor.mn.gov/statutes/cite/120A.24 (backs: notice)
+  3. Minnesota Department of Education Homeschool: https://education.mn.gov/MDE/fam/nphs/index.htm (backs: background only)
+- Not confirmed by a linked source: recordkeeping
+
+#### Mississippi
+
+- Changed: notice, recordkeeping, summary
+- Why: The deadline was September 15; the current Board rule and Department page say August 15. The LexisNexis gateway link was replaced with the statute PDF the Department posts.
+- Sources:
+  1. Mississippi Department of Education Home School (primary): https://mdek12.org/ocsa/home-school/ (backs: notice, recordkeeping)
+  2. Mississippi State Board of Education Rule 30.7 Home School Guidelines: https://mdek12.org/wp-content/uploads/sites/29/2026/10/Rule-30.7-Final-10.19.26.pdf (backs: notice)
+  3. Mississippi Code Section 37-13-91 (PDF posted by the Department): https://mdek12.org/sites/default/files/documents/OAE/OCSA/Docs/home-school---ms-code-37-13-91%20(1).pdf (backs: notice)
+- Not confirmed by a linked source: subjects, instruction, assessment, teacher qualifications
+
+#### Missouri
+
+- Changed: instruction, recordkeeping, summary
+- Why: The home school requirements moved from Section 167.031 to Section 167.012 in 2025, so the linked 167.031 no longer contained them. Added 167.012.
+- Sources:
+  1. Missouri Revised Statutes Section 167.012 (primary): https://revisor.mo.gov/main/OneSection.aspx?section=167.012 (backs: subjects, instruction, recordkeeping)
+  2. Missouri Revised Statutes Section 167.031: https://revisor.mo.gov/main/OneSection.aspx?section=167.031 (backs: background only)
+  3. Missouri Department of Elementary and Secondary Education Homeschooling: https://dese.mo.gov/transcripts-diplomas/homeschooling (backs: background only)
+- Not confirmed by a linked source: notice, assessment, teacher qualifications
+
+#### Montana
+
+- Changed: notice, subjects, instruction, recordkeeping, summary
+- Why: The entry said no subjects were required, but Section 20-5-109 requires the public school basic instructional program subjects. Immunization records apply to nonpublic schools, not home schools, and the 180 day and hours-per-day figures were not in the linked law, so instruction now cites the statute's rule.
+- Sources:
+  1. Montana Code Annotated Section 20-5-109 (primary): https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html (backs: notice, subjects, instruction, recordkeeping)
+  2. Montana Code Annotated Section 20-5-111: https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0110/0200-0050-0010-0110.html (backs: assessment)
+- Not confirmed by a linked source: teacher qualifications
+
+#### Nebraska
+
+- Changed: no field changes
+- Why: Fields were rechecked in the previous pass; this pass added the Department FAQ and per-field source links.
+- Sources:
+  1. Nebraska Department of Education Exempt School (Home School) Program (primary): https://www.education.ne.gov/fos/exempt-schools/ (backs: notice)
+  2. Nebraska Department of Education Exempt School Frequently Asked Questions: https://www.education.ne.gov/wp-content/uploads/2026/06/2627ESP_FAQs.pdf (backs: notice, subjects, instruction, assessment, recordkeeping)
+  3. Nebraska Revised Statute 79-1601: https://nebraskalegislature.gov/laws/statutes.php?statute=79-1601 (backs: subjects, notice, instruction, teacher qualifications)
+- Not confirmed by a linked source: none
+
+#### Nevada
+
+- Changed: notice, subjects, instruction, recordkeeping, summary
+- Why: Nevada's homeschool law is in Chapter 388D, not Section 392.070, so the link was replaced. The 180 day figure is not in the homeschool law and was removed.
+- Sources:
+  1. Nevada Revised Statutes Chapter 388D (primary): https://www.leg.state.nv.us/nrs/NRS-388D.html (backs: notice, subjects, instruction, recordkeeping)
+  2. Nevada Department of Education Homeschool Information: https://doe.nv.gov/family/homeschool/ (backs: background only)
+- Not confirmed by a linked source: assessment, teacher qualifications
+
+#### New Hampshire
+
+- Changed: no field changes
+- Why: Fields were rechecked in the previous pass; this pass added per-field source links.
+- Sources:
+  1. New Hampshire Revised Statutes Annotated (RSA) Chapter 193-A (primary): https://www.gencourt.state.nh.us/rsa/html/xv/193-a/193-a-mrg.htm (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. New Hampshire Department of Education Home Education: https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education (backs: background only)
+- Not confirmed by a linked source: none
+
+#### New Jersey
+
+- Changed: notice, assessment, teacher qualifications
+- Why: The statute link opened a generic legislature gateway with no statute text, so it was removed; the Department Q and A quotes the statute. Notice now notes the Department's encouragement to notify.
+- Sources:
+  1. New Jersey Department of Education Homeschooling Questions and Answers (primary): https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml (backs: notice, subjects, instruction, assessment, teacher qualifications)
+- Not confirmed by a linked source: recordkeeping
+
+#### New Mexico
+
+- Changed: no field changes
+- Why: Fields were rechecked in the previous pass. The statute viewer needs scripts, so field links point to the Department page, which quotes the statutes.
+- Sources:
+  1. New Mexico Public Education Department Home Schooling (primary): https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/ (backs: notice, subjects, recordkeeping, teacher qualifications)
+  2. New Mexico Statutes Sections 22-1-2 and 22-1-2.1: https://nmonesource.com/nmos/nmsa/en/item/4368/index.do#!fragment/zoupio-_Toc140503526/BQCwhgziBcwMYgK4DsDWszIQewE4BUBTADwBdoAvbRABwEtsBaAfX2zgEYAWABgFYATABoA2YQEoANMmylCEAIqJCuAJ7QA5BskQARtmzYluAIZQmSMsCik5PAOTYExOvT2uARuoBy7K1r5EEMhShAAKCMYIOsbmVhB2jkJunt6+AUHBoQQJWqIQ4QjRJuaWCLYOTvH5fsquGjmxCeQAyqgA1kQANgDCgfEAsmShxJHRsQIywfnuhZklWiOBSqgAssgAIjAA4qtQSBubAHRa+5T2cCBgpBR02HcQAArGOMjGEISkEERaKABmYlOqAAHtRCNREN4oAtEv5AuJWME-g5KABHOAAVyw-mEzzmEEQ7AYCGYRBgTGQYMQiOhsOwGPmzjJiL0LHRADkMBhUNQsCh+EiAFqomAYxlgRnE5nIEDOcDw7DSTRaWJnXxYfEOJjojFY-xqLQ0rmUPH8gVIFjE0mIclUvQ82Aa9Gc4Wi8U6kVS-jStQAGT+a0AJsrIMoQNT0dU5XhFfiIAA (backs: background only)
+- Not confirmed by a linked source: instruction, assessment
+
+#### New York
+
+- Changed: notice, recordkeeping, teacher qualifications
+- Why: Added the home instruction regulation (8 NYCRR 100.10), which contains the subjects, hours, and reporting rules that Section 3204 does not, plus the Department Q and A.
+- Sources:
+  1. New York Codes, Rules and Regulations (NYCRR) Title 8 Section 100.10 Home Instruction (primary): https://govt.westlaw.com/nycrr/Document/I3652de29c22211ddb29d8bee567fca9f?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default) (backs: notice, subjects, instruction, assessment, recordkeeping)
+  2. New York State Education Department Home Instruction Questions and Answers: https://www.nysed.gov/nonpublic-schools/home-instruction-questions-and-answers (backs: notice, assessment, recordkeeping)
+  3. New York State Education Department Home Instruction: https://www.nysed.gov/nonpublic-schools/home-instruction (backs: background only)
+  4. New York Education Law Section 3204: https://www.nysenate.gov/legislation/laws/EDN/3204 (backs: teacher qualifications)
+- Not confirmed by a linked source: none
+
+#### North Carolina
+
+- Changed: notice, subjects, instruction, assessment
+- Why: Added the Division's requirements page, which lists every requirement. Subjects now name what the test must cover instead of an "implicit" claim.
+- Sources:
+  1. North Carolina Division of Non-Public Education Home School Requirements (primary): https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. North Carolina General Statute 115C-564: https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_115C/GS_115C-564.pdf (backs: assessment, teacher qualifications)
+  3. North Carolina Division of Non-Public Education: https://www.doa.nc.gov/about-doa/divisions/division-non-public-education (backs: background only)
+- Not confirmed by a linked source: none
+
+#### North Dakota
+
+- Changed: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications, summary
+- Why: Notice timing, the subject list, and the teacher field did not match Chapter 15.1-23. The statute requires the public school subjects without listing them, and requires a diploma or GED, or monitoring.
+- Sources:
+  1. North Dakota Century Code Chapter 15.1-23 (primary): https://www.ndlegis.gov/cencode/t15-1c23.pdf (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. North Dakota Department of Public Instruction Home Education: https://www.nd.gov/dpi/familiescommunity/families/home-education (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Ohio
+
+- Changed: regulation level, summary, notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: The entry described the rules repealed in 2023 (900 hours, annual assessment, diploma, ten subjects). Ohio Revised Code 3321.042, enacted by House Bill 33, replaced them, so the entry was rewritten and its level lowered from moderate to low.
+- Sources:
+  1. Ohio Revised Code Section 3321.042 (primary): https://codes.ohio.gov/ohio-revised-code/section-3321.042 (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Ohio Department of Education and Workforce Home Schooling: https://education.ohio.gov/topics/ohio-education-options/home-schooling (backs: background only)
+  3. Ohio Revised Code Section 3321.04: https://codes.ohio.gov/ohio-revised-code/section-3321.04 (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Oklahoma
+
+- Changed: notice, subjects, instruction, summary
+- Why: "Oklahoma Constitution" is not in the Department's subject list and was removed. Notice now reflects the Department's suggestion.
+- Sources:
+  1. Oklahoma State Department of Education Home School (primary): https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html (backs: notice, subjects, instruction, assessment)
+  2. Oklahoma Statutes Title 70 Section 10-105: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=90120 (backs: instruction)
+- Not confirmed by a linked source: recordkeeping, teacher qualifications
+
+#### Oregon
+
+- Changed: notice, assessment, summary
+- Why: The 10 day deadline is not in Section 339.035 (it comes from an administrative rule that is not linked), so notice now states only what the statute says.
+- Sources:
+  1. Oregon Revised Statutes Chapter 339 (Section 339.035) (primary): https://www.oregonlegislature.gov/bills_laws/ors/ors339.html (backs: notice, assessment)
+  2. Oregon Department of Education Home Schooling: https://www.oregon.gov/ode/learning-options/homeschool/pages/default.aspx (backs: background only)
+- Not confirmed by a linked source: subjects, instruction, recordkeeping, teacher qualifications
+
+#### Pennsylvania
+
+- Changed: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: Added the Department guide because the statute viewer shows no statute text to readers without scripts. Instruction now includes the 180 day alternative, and the subject lists were made to match the guide.
+- Sources:
+  1. Pennsylvania Department of Education Home Education and Private Tutoring Guide (primary): https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/home-education-and-private-tutoring/home%20education%20and%20private%20tutoring%20guide.pdf (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Pennsylvania Department of Education Basic Education Circular: Home Education Program: https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program (backs: notice, assessment)
+  3. Pennsylvania Statutes Title 24 Section 13-1327.1: https://www.legis.state.pa.us/cfdocs/legis/LI/uconsCheck.cfm?txtType=HTM&yr=1949&sessInd=0&smthLwInd=0&act=14&chpt=13&sctn=27&subsctn=1 (backs: background only)
+- Not confirmed by a linked source: none
+
+#### Rhode Island
+
+- Changed: notice, instruction, assessment, recordkeeping, teacher qualifications, summary
+- Why: Testing was described as required at prescribed intervals; the Department says evaluation is agreed with the school committee and may include testing.
+- Sources:
+  1. Rhode Island Department of Education Homeschooling (primary): https://ride.ri.gov/students-families/education-programs/home-schooling (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Rhode Island General Laws Section 16-19-2: https://webserver.rilegislature.gov/statutes/TITLE16/16-19/16-19-2.htm (backs: subjects, instruction, recordkeeping)
+- Not confirmed by a linked source: none
+
+#### South Carolina
+
+- Changed: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications, summary
+- Why: The subject list added U.S. and South Carolina history and the Constitution, which the statute does not list. The 4.5 hour day and annual testing apply only to Option 1, so the options were corrected.
+- Sources:
+  1. South Carolina Code Sections 59-65-40, 59-65-45, and 59-65-47 (primary): https://www.scstatehouse.gov/code/t59c065.php (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. South Carolina Department of Education Home Schooling: https://ed.sc.gov/districts-schools/state-accountability/home-schooling/ (backs: background only)
+- Not confirmed by a linked source: none
+
+#### South Dakota
+
+- Changed: summary, notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: The statute link was a "Page not found" page, so it was replaced. The entry described the pre-2021 rules (annual notice, four subjects, testing in grades 2, 4, 8, and 11). The current law requires a one-time notification and language arts and mathematics.
+- Sources:
+  1. South Dakota Codified Laws Section 13-27-3 (primary): https://sdlegislature.gov/Statutes/13-27-3 (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. South Dakota Department of Education Home Schooling: https://doe.sd.gov/oatq/homeschooling.aspx (backs: notice, teacher qualifications)
+- Not confirmed by a linked source: none
+
+#### Tennessee
+
+- Changed: notice, instruction, assessment, recordkeeping, teacher qualifications, summary
+- Why: The August 1 deadline, annual testing in grades 9 to 12, and the 4 hour, 180 day and attendance claims are not on the Department page and were removed or flagged. The two grade-band options were merged into one independent option.
+- Sources:
+  1. Tennessee Department of Education Home Schooling in Tennessee (primary): https://www.tn.gov/education/families/school-options/home-schooling-in-tn.html (backs: notice, assessment, teacher qualifications)
+  2. Tennessee Code Annotated (free public access): https://www.lexisnexis.com/hottopics/tncode (backs: background only)
+- Not confirmed by a linked source: subjects, instruction, recordkeeping
+
+#### Texas
+
+- Changed: notice, instruction
+- Why: The subject list comes from Leeper and the Texas Education Agency letter, not from Education Code 25.086.
+- Sources:
+  1. Texas Education Agency: Home Schools (letter to school districts) (primary): https://tea.texas.gov/administrator-addressed-taa/taa-letters/home-schools (backs: notice, subjects)
+  2. Texas Education Agency Home Schooling: https://tea.texas.gov/families-and-students/finding-school-your-child/home-schooling (backs: background only)
+  3. Texas Education Agency v. Leeper, 893 S.W.2d 432 (Tex. 1994): https://www.courtlistener.com/opinion/1528595/texas-education-agency-v-leeper/ (backs: subjects, instruction)
+  4. Texas Education Code Section 25.086 (private school exemption): https://statutes.capitol.texas.gov/Docs/ED/htm/ED.25.htm#25.086 (backs: background only)
+- Not confirmed by a linked source: assessment, recordkeeping, teacher qualifications
+
+#### Utah
+
+- Changed: no field changes
+- Why: Fields were rechecked in the previous pass; this pass added per-field source links.
+- Sources:
+  1. Utah Code Section 53G-6-204 (primary): https://le.utah.gov/xcode/Title53G/Chapter6/53G-6-S204.html (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+- Not confirmed by a linked source: none
+
+#### Vermont
+
+- Changed: notice, subjects, instruction, assessment, recordkeeping, summary
+- Why: Since July 2023 families no longer send a curriculum or end-of-year assessment to the Agency. The subject list could not be confirmed on a linked page that renders for readers, so subjects are flagged.
+- Sources:
+  1. Vermont Agency of Education Home Study (primary): https://education.vermont.gov/vermont-schools/school-operations/home-study (backs: notice, instruction, assessment, recordkeeping)
+  2. Vermont Statutes Title 16 Section 166b: https://legislature.vermont.gov/statutes/section/16/025/00166b (backs: background only)
+- Not confirmed by a linked source: subjects, teacher qualifications
+
+#### Virginia
+
+- Changed: notice, subjects, assessment, teacher qualifications
+- Why: The teacher field listed a bachelor's degree; the statute's first option is a high school diploma. The Standards of Learning are not required. Assessment now gives the August 1 deadline.
+- Sources:
+  1. Code of Virginia Section 22.1-254.1 (primary): https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/ (backs: notice, subjects, instruction, assessment, teacher qualifications)
+  2. Virginia Department of Education Home Instruction: https://www.doe.virginia.gov/parents-students/for-parents/home-instruction (backs: background only)
+- Not confirmed by a linked source: recordkeeping
+
+#### Washington
+
+- Changed: instruction, assessment, recordkeeping, teacher qualifications
+- Why: Added RCW 28A.225.010, which holds the subject list, hours rule, and parent qualifications. The 180 day and 1,000 hour figures are not in the linked law and were replaced with its wording.
+- Sources:
+  1. Revised Code of Washington 28A.200.010 (primary): https://app.leg.wa.gov/rcw/default.aspx?cite=28A.200.010 (backs: notice, assessment, recordkeeping)
+  2. Revised Code of Washington 28A.225.010: https://app.leg.wa.gov/rcw/default.aspx?cite=28A.225.010 (backs: subjects, instruction, teacher qualifications)
+  3. Washington Office of Superintendent of Public Instruction Home-Based Instruction: https://ospi.k12.wa.us/student-success/learning-alternatives/home-based-instruction (backs: background only)
+- Not confirmed by a linked source: none
+
+#### West Virginia
+
+- Changed: notice, subjects, instruction, assessment, teacher qualifications, summary
+- Why: The notice is one-time, not yearly, and assessment results are submitted only for grades 3, 5, 8, and 11. The "approval exemption" option is not described on the Department page and was removed.
+- Sources:
+  1. West Virginia Department of Education Homeschool State Code (primary): https://wvde.us/academics/school-choice/homeschool-state-code (backs: notice, subjects, instruction, assessment, teacher qualifications)
+  2. West Virginia Code Section 18-8-1: https://code.wvlegislature.gov/18-8-1/ (backs: background only)
+- Not confirmed by a linked source: recordkeeping
+
+#### Wisconsin
+
+- Changed: notice
+- Why: The October 15 date is not in either linked source (it comes from a different statute section), so notice now says "every school year".
+- Sources:
+  1. Wisconsin Department of Public Instruction Home-Based Private Educational Programs (primary): https://dpi.wi.gov/parental-education-options/home-based (backs: notice, subjects, instruction)
+  2. Wisconsin Statutes Section 118.165: https://docs.legis.wisconsin.gov/statutes/statutes/118/165 (backs: subjects, instruction)
+- Not confirmed by a linked source: assessment, recordkeeping, teacher qualifications
+
+#### Wyoming
+
+- Changed: notice, instruction, summary
+- Why: The entry said a curriculum must be submitted every year; current Section 21-4-102(b) no longer requires that. The 175 day figure was replaced with the statute's "entire time the public schools are in session".
+- Sources:
+  1. Wyoming Statutes Title 21 (primary): https://wyoleg.gov/statutes/compress/title21.pdf (backs: notice, subjects, instruction)
+  2. Wyoming Department of Education Homeschooling: https://edu.wyoming.gov/for-parents-students/home-school/ (backs: background only)
+- Not confirmed by a linked source: assessment, recordkeeping, teacher qualifications
+
+#### District of Columbia
+
+- Changed: regulation level, summary, notice, subjects, instruction, assessment, recordkeeping, teacher qualifications
+- Why: The entry said no notice, no subjects, no records, and no qualifications. The official page shows all four are required, so the entry was rewritten and its regulatory level raised from low to moderate.
+- Sources:
+  1. Office of the State Superintendent of Education Homeschooling (primary): https://osse.dc.gov/page/homeschooling-district-local-requirements (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. DC Code Section 38-202: https://code.dccouncil.gov/us/dc/council/code/sections/38-202 (backs: background only)
+- Not confirmed by a linked source: none
+
+### Still unverified outside the state data
+
+- The state counts in the "What most states require" list (commonRequirements in data.ts) and in the common ground subjects table were not recounted in this pass. They should be treated as estimates until they are recomputed from the state data.
+- The index page question about testing says "about 22 states"; that number was not recounted either.
+
+### Final link check (2026-11-30)
+
+All 125 source links were requested with a browser user agent. 112 returned 200 directly. Most of the rest returned 200 on retry, or block automated requests but open normally in a browser: Arkansas Division of Elementary and Secondary Education, Connecticut General Assembly, Illinois General Assembly, New York State Education Department, Westlaw (New York regulations), Alaska Legislature, Missouri Department of Elementary and Secondary Education (403 to scripts), and CourtListener (bot check). The West Virginia Code site (code.wvlegislature.gov) did not respond from our network, so it is listed only as background and the West Virginia Department of Education page is the primary source. Two links were repaired during the check: the Michigan exemption page address and the Florida Statutes 1002.41 address (the .htm form shows an empty page; the .html form shows the statute).

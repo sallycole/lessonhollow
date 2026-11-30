@@ -1,3 +1,11 @@
+export type RequirementField =
+  | 'noticeRequirement'
+  | 'subjects'
+  | 'instructionRequirement'
+  | 'assessmentRequirement'
+  | 'recordkeepingRequirement'
+  | 'teacherQualifications'
+
 export type LegalOption = {
   name: string
   description: string
@@ -7,6 +15,16 @@ export type LegalOption = {
   assessmentRequirement?: string
   recordkeepingRequirement?: string
   teacherQualifications?: string
+}
+
+export type StateSource = {
+  title: string
+  url: string
+  description?: string
+  /** The main official source for the state. Listed first. */
+  primary?: boolean
+  /** Requirement fields whose wording this source actually contains. */
+  supports?: RequirementField[]
 }
 
 export type StateRequirement = {
@@ -23,13 +41,10 @@ export type StateRequirement = {
   recordkeepingRequirement: string
   teacherQualifications: string
   additionalNotes?: string
-  sources: {
-    title: string
-    url: string
-    description?: string
-  }[]
+  sources: StateSource[]
   lastReviewed: string
-  unverifiedItems?: string[]
+  /** Requirement fields that no linked source confirms yet. */
+  unverifiedItems?: RequirementField[]
 }
 
 export type HomeschoolData = {

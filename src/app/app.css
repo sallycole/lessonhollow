@@ -7636,6 +7636,52 @@ html {
   color: var(--pico-muted-color);
   margin-top: 0.5rem;
 }
+.pico .official-source-callout .source-list,
+.pico .compare-sources .source-list {
+  margin: 0.75rem 0 0;
+}
+.pico .official-source-callout .source-list li {
+  margin-bottom: 0.75rem;
+}
+.pico .official-source-callout .source-list .official-link {
+  font-size: 1rem;
+}
+.pico .source-badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--pico-primary);
+  border: 1px solid var(--pico-primary);
+  border-radius: var(--pico-border-radius);
+}
+.pico .source-refs {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  color: var(--pico-muted-color);
+}
+.pico .source-refs.unconfirmed {
+  font-style: italic;
+}
+.pico .compare-column .compare-sources {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+.pico .compare-column .compare-sources h3 {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+.pico .compare-column .compare-sources .source-list {
+  padding-left: 1.25rem;
+}
+.pico .compare-column .compare-sources .source-list li {
+  margin-bottom: 0.5rem;
+}
+.pico .compare-column .compare-sources .official-link {
+  font-weight: 600;
+}
 
 /* Quick links */
 .pico .homeschool-quick-links {

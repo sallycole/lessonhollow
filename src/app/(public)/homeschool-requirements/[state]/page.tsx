@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation'
 import { getAllStates, getStateBySlug, homeschoolData } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
+import { renderSourceList, renderSourceRefs } from '@/components/homeschool-sources'
+import { createAcronymExpander, REQUIREMENT_FIELD_LABELS } from '@/content/homeschool-requirements/acronyms'
 
 type Props = {
   params: Promise<{ state: string }>
@@ -79,9 +81,9 @@ export default async function StateHomeschoolPage({ params }: Props) {
   const allStates = getAllStates()
   const otherStates = allStates.filter(s => s.slug !== state.slug)
 
-  const officialSource = state.sources.find(s =>
-    s.url.includes('.gov') || s.url.includes('.edu') || s.url.includes('state.')
-  ) || state.sources[0]
+  // Spell out each acronym the first time it appears on this page.
+  const x = createAcronymExpander()
+  const src = 'source'
 
   const articleData = {
     '@context': 'https://schema.org',
@@ -110,7 +112,7 @@ export default async function StateHomeschoolPage({ params }: Props) {
       <section className="state-hero">
         <hgroup>
           <h1>{state.state} Homeschool Requirements</h1>
-          <p className="state-summary">{state.summary}</p>
+          <p className="state-summary">{x(state.summary)}</p>
         </hgroup>
         <div className="state-meta">
           <span className={`regulatory-badge ${getRegulatoryLevelColor(state.regulatoryLevel)}`}>
@@ -120,24 +122,12 @@ export default async function StateHomeschoolPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="official-source-callout">
-        <h2>Official source</h2>
+      <section className="official-source-callout" aria-labelledby="official-sources-heading">
+        <h2 id="official-sources-heading">Official sources</h2>
         <p>
-          For the most current and authoritative information, refer to the official {state.state} resource:
+          Every requirement below lists the numbered source that backs it. For the most current information, check these official {state.state} sources:
         </p>
-        <p>
-          <a
-            href={officialSource.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="official-link"
-          >
-            {officialSource.title}
-          </a>
-        </p>
-        {officialSource.description && (
-          <p className="source-description">{officialSource.description}</p>
-        )}
+        {renderSourceList(state, src, x)}
       </section>
 
       <section className="state-disclaimer">
@@ -152,7 +142,10 @@ export default async function StateHomeschoolPage({ params }: Props) {
         <dl className="requirements-list">
           <div>
             <dt>Notice or registration</dt>
-            <dd>{state.noticeRequirement}</dd>
+            <dd>
+              {x(state.noticeRequirement)}
+              {renderSourceRefs(state, 'noticeRequirement', src)}
+            </dd>
           </div>
           <div>
             <dt>Required subjects</dt>
@@ -160,29 +153,42 @@ export default async function StateHomeschoolPage({ params }: Props) {
               {state.subjects.length > 0 ? (
                 <ul className="subject-list">
                   {state.subjects.map((subject, i) => (
-                    <li key={i}>{subject}</li>
+                    <li key={i}>{x(subject)}</li>
                   ))}
                 </ul>
               ) : (
                 'No specific subjects mandated'
               )}
+              {renderSourceRefs(state, 'subjects', src)}
             </dd>
           </div>
           <div>
             <dt>Instruction days or hours</dt>
-            <dd>{state.instructionRequirement}</dd>
+            <dd>
+              {x(state.instructionRequirement)}
+              {renderSourceRefs(state, 'instructionRequirement', src)}
+            </dd>
           </div>
           <div>
             <dt>Testing or assessment</dt>
-            <dd>{state.assessmentRequirement}</dd>
+            <dd>
+              {x(state.assessmentRequirement)}
+              {renderSourceRefs(state, 'assessmentRequirement', src)}
+            </dd>
           </div>
           <div>
             <dt>Recordkeeping</dt>
-            <dd>{state.recordkeepingRequirement}</dd>
+            <dd>
+              {x(state.recordkeepingRequirement)}
+              {renderSourceRefs(state, 'recordkeepingRequirement', src)}
+            </dd>
           </div>
           <div>
             <dt>Teacher qualifications</dt>
-            <dd>{state.teacherQualifications}</dd>
+            <dd>
+              {x(state.teacherQualifications)}
+              {renderSourceRefs(state, 'teacherQualifications', src)}
+            </dd>
           </div>
         </dl>
       </section>
@@ -195,13 +201,13 @@ export default async function StateHomeschoolPage({ params }: Props) {
           </p>
           {state.legalOptions.map((option, index) => (
             <article key={index} className="legal-option-card">
-              <h3>{option.name}</h3>
-              <p>{option.description}</p>
+              <h3>{x(option.name)}</h3>
+              <p>{x(option.description)}</p>
               <dl>
                 {option.noticeRequirement && (
                   <div>
                     <dt>Notice requirement</dt>
-                    <dd>{option.noticeRequirement}</dd>
+                    <dd>{x(option.noticeRequirement)}</dd>
                   </div>
                 )}
                 {option.subjects && option.subjects.length > 0 && (
@@ -210,7 +216,7 @@ export default async function StateHomeschoolPage({ params }: Props) {
                     <dd>
                       <ul className="subject-list">
                         {option.subjects.map((subject, i) => (
-                          <li key={i}>{subject}</li>
+                          <li key={i}>{x(subject)}</li>
                         ))}
                       </ul>
                     </dd>
@@ -219,25 +225,25 @@ export default async function StateHomeschoolPage({ params }: Props) {
                 {option.instructionRequirement && (
                   <div>
                     <dt>Instruction requirement</dt>
-                    <dd>{option.instructionRequirement}</dd>
+                    <dd>{x(option.instructionRequirement)}</dd>
                   </div>
                 )}
                 {option.assessmentRequirement && (
                   <div>
                     <dt>Assessment</dt>
-                    <dd>{option.assessmentRequirement}</dd>
+                    <dd>{x(option.assessmentRequirement)}</dd>
                   </div>
                 )}
                 {option.recordkeepingRequirement && (
                   <div>
                     <dt>Recordkeeping</dt>
-                    <dd>{option.recordkeepingRequirement}</dd>
+                    <dd>{x(option.recordkeepingRequirement)}</dd>
                   </div>
                 )}
                 {option.teacherQualifications && (
                   <div>
                     <dt>Teacher qualifications</dt>
-                    <dd>{option.teacherQualifications}</dd>
+                    <dd>{x(option.teacherQualifications)}</dd>
                   </div>
                 )}
               </dl>
@@ -249,34 +255,19 @@ export default async function StateHomeschoolPage({ params }: Props) {
       {state.additionalNotes && (
         <section className="additional-notes">
           <h2>Additional notes</h2>
-          <p>{state.additionalNotes}</p>
+          <p>{x(state.additionalNotes)}</p>
         </section>
       )}
 
-      <section className="all-sources">
-        <h2>Official sources</h2>
-        <p>This information was compiled from the following official sources:</p>
-        <ul className="source-list">
-          {state.sources.map((source, index) => (
-            <li key={index}>
-              <a href={source.url} target="_blank" rel="noopener noreferrer">
-                {source.title}
-              </a>
-              {source.description && <span className="source-description"> {source.description}</span>}
-            </li>
-          ))}
-        </ul>
-      </section>
-
       {state.unverifiedItems && state.unverifiedItems.length > 0 && (
         <section className="unverified-items">
-          <h2>Unverified information</h2>
+          <h2>Not yet confirmed</h2>
           <p>
-            The following details could not be verified from official sources and may need additional confirmation:
+            None of the official sources listed above spells out the following details, so please confirm them with your state education agency or local school district before relying on them:
           </p>
           <ul>
-            {state.unverifiedItems.map((item, index) => (
-              <li key={index}>{item}</li>
+            {state.unverifiedItems.map((item) => (
+              <li key={item}>{REQUIREMENT_FIELD_LABELS[item]}</li>
             ))}
           </ul>
         </section>
@@ -314,9 +305,6 @@ export default async function StateHomeschoolPage({ params }: Props) {
           </li>
           <li>
             <Link href="/homeschool-requirements/common-ground">What most states have in common</Link>
-          </li>
-          <li>
-            <Link href="/discover">Browse ready-made curriculums</Link>
           </li>
         </ul>
       </section>

@@ -5,6 +5,8 @@ import { getAllStates, getStateBySlug, homeschoolData } from '@/content/homescho
 import type { StateRequirement } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
+import { renderSourceList, renderSourceRefs } from '@/components/homeschool-sources'
+import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
 
 type Props = {
   searchParams: Promise<{ states?: string; state1?: string; state2?: string }>
@@ -100,9 +102,9 @@ function getRegulatoryLevelColor(level: 'low' | 'moderate' | 'high'): string {
 }
 
 function StateColumn({ state }: { state: StateRequirement }) {
-  const officialSource = state.sources.find(s =>
-    s.url.includes('.gov') || s.url.includes('.edu') || s.url.includes('state.')
-  ) || state.sources[0]
+  // Each column spells out acronyms on their first use in that column.
+  const x = createAcronymExpander()
+  const src = `${state.slug}-source`
 
   return (
     <div className="compare-column">
@@ -115,21 +117,18 @@ function StateColumn({ state }: { state: StateRequirement }) {
         </span>
       </header>
 
-      <div className="official-source-link">
-        <a
-          href={officialSource.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="official-link"
-        >
-          Official {state.state} requirements
-        </a>
+      <div className="compare-sources">
+        <h3>Official {state.state} sources</h3>
+        {renderSourceList(state, src, x)}
       </div>
 
       <dl className="compare-requirements">
         <div>
           <dt>Notice or registration</dt>
-          <dd>{state.noticeRequirement}</dd>
+          <dd>
+            {x(state.noticeRequirement)}
+            {renderSourceRefs(state, 'noticeRequirement', src)}
+          </dd>
         </div>
         <div>
           <dt>Required subjects</dt>
@@ -137,29 +136,42 @@ function StateColumn({ state }: { state: StateRequirement }) {
             {state.subjects.length > 0 && state.subjects[0] !== 'No specific subjects mandated by statute.' ? (
               <ul className="subject-list">
                 {state.subjects.map((subject, i) => (
-                  <li key={i}>{subject}</li>
+                  <li key={i}>{x(subject)}</li>
                 ))}
               </ul>
             ) : (
-              state.subjects[0] || 'No specific subjects mandated'
+              x(state.subjects[0] || 'No specific subjects mandated')
             )}
+            {renderSourceRefs(state, 'subjects', src)}
           </dd>
         </div>
         <div>
           <dt>Instruction days or hours</dt>
-          <dd>{state.instructionRequirement}</dd>
+          <dd>
+            {x(state.instructionRequirement)}
+            {renderSourceRefs(state, 'instructionRequirement', src)}
+          </dd>
         </div>
         <div>
           <dt>Testing or assessment</dt>
-          <dd>{state.assessmentRequirement}</dd>
+          <dd>
+            {x(state.assessmentRequirement)}
+            {renderSourceRefs(state, 'assessmentRequirement', src)}
+          </dd>
         </div>
         <div>
           <dt>Recordkeeping</dt>
-          <dd>{state.recordkeepingRequirement}</dd>
+          <dd>
+            {x(state.recordkeepingRequirement)}
+            {renderSourceRefs(state, 'recordkeepingRequirement', src)}
+          </dd>
         </div>
         <div>
           <dt>Teacher qualifications</dt>
-          <dd>{state.teacherQualifications}</dd>
+          <dd>
+            {x(state.teacherQualifications)}
+            {renderSourceRefs(state, 'teacherQualifications', src)}
+          </dd>
         </div>
       </dl>
 
@@ -168,7 +180,7 @@ function StateColumn({ state }: { state: StateRequirement }) {
           <summary>{state.legalOptions.length} legal options available</summary>
           <ul>
             {state.legalOptions.map((option, i) => (
-              <li key={i}>{option.name}</li>
+              <li key={i}>{x(option.name)}</li>
             ))}
           </ul>
           <p>
@@ -318,9 +330,6 @@ export default async function ComparePage({ searchParams }: Props) {
           </li>
           <li>
             <Link href="/homeschool-requirements/common-ground">What most states have in common</Link>
-          </li>
-          <li>
-            <Link href="/discover">Browse ready-made curriculums</Link>
           </li>
         </ul>
       </section>
