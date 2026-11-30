@@ -6,15 +6,15 @@ const states: StateRequirement[] = [
     slug: 'alabama',
     abbreviation: 'AL',
     regulatoryLevel: 'low',
-    summary: 'Alabama families homeschool by enrolling in a church school or by using a certified private tutor. Church school families report enrollment and attendance to the local superintendent. Private tutors must hold an Alabama teaching certificate and meet hour and day requirements.',
+    summary: 'Alabama has no separate homeschool law. Most families homeschool by enrolling in a church school (often called a cover school) that oversees their home instruction. The parent teaches at home, and the cover school keeps attendance and signs off on the enrollment paperwork filed with the local superintendent. A smaller number of families use a private tutor who holds an Alabama teaching certificate.',
     legalOptions: [
       {
-        name: 'Church School',
-        description: 'Enroll in a church school, which state law defines as a school operated as a ministry of a local church, group of churches, denomination, or association of churches that receives no state or federal funding.',
-        noticeRequirement: 'The parent files the enrollment and attendance form provided by the local superintendent, countersigned by the church school administrator (Code of Alabama 16-28-7).',
-        subjects: ['No subjects set by state law'],
-        instructionRequirement: 'No hours or days set by state law.',
-        recordkeepingRequirement: 'Enrollment and attendance reporting only.',
+        name: 'Homeschool Through a Church School (Cover School)',
+        description: 'This is how most Alabama families homeschool. The child is enrolled in a church school, often called a cover school, but does not attend classes there: the parent teaches at home, and the cover school oversees the home instruction and handles the legal paperwork. State law defines a church school as a school operated as a ministry of a local church, group of churches, denomination, or association of churches that receives no state or federal funding. Many cover schools exist only to serve homeschool families, and each sets its own rules for grades, records, and graduation.',
+        noticeRequirement: 'The enrollment and attendance form provided by the local superintendent is filed with the superintendent and countersigned by the cover school administrator (Code of Alabama 16-28-7). Many cover schools help families complete or submit it.',
+        subjects: ['No subjects set by state law. The cover school may set its own.'],
+        instructionRequirement: 'No hours or days set by state law. The cover school may set its own.',
+        recordkeepingRequirement: 'The cover school keeps the attendance register (Code of Alabama 16-28-8). Families report attendance to the cover school as it directs.',
         teacherQualifications: 'No qualifications set by state law.'
       },
       {
@@ -27,13 +27,14 @@ const states: StateRequirement[] = [
         teacherQualifications: 'Tutor must hold a certificate issued by the State Superintendent of Education.'
       }
     ],
-    noticeRequirement: 'Church school: the parent files the enrollment and attendance form provided by the local superintendent, countersigned by the church school. Private tutor: the tutor files a statement with the local superintendent before instruction begins, listing the children, subjects, and period of instruction.',
-    subjects: ['Church school: no subjects set by state law', 'Private tutor: the branches of study required in Alabama public schools'],
-    instructionRequirement: 'Church school: no hours or days set by state law. Private tutor: at least 3 hours a day for 140 days a year, between 8:00 AM and 4:00 PM.',
+    noticeRequirement: 'Church school (cover school): the enrollment and attendance form provided by the local superintendent is filed with the superintendent and countersigned by the cover school. Private tutor: the tutor files a statement with the local superintendent before instruction begins, listing the children, subjects, and period of instruction.',
+    subjects: ['Church school (cover school): no subjects set by state law; the cover school may set its own', 'Private tutor: the branches of study required in Alabama public schools'],
+    instructionRequirement: 'Church school (cover school): no hours or days set by state law. Private tutor: at least 3 hours a day for 140 days a year, between 8:00 AM and 4:00 PM.',
     assessmentRequirement: 'No testing requirement in state law for either option.',
-    recordkeepingRequirement: 'Church school: enrollment and attendance reporting only. Private tutor: keep a daily register of instruction hours and attendance.',
-    teacherQualifications: 'Church school: none set by state law. Private tutor: must hold a certificate issued by the State Superintendent of Education.',
+    recordkeepingRequirement: 'Church school (cover school): the cover school keeps the attendance register and the family reports attendance to it. Private tutor: keep a daily register of instruction hours and attendance.',
+    teacherQualifications: 'Church school (cover school): none set by state law; the parent teaches. Private tutor: must hold a certificate issued by the State Superintendent of Education.',
     requires: { noticeRequirement: 'required', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
+    additionalNotes: 'A "church school" or "cover school" in Alabama is not a building your child attends. It is the legal umbrella for homeschooling: the parent chooses the curriculum and teaches at home, and the cover school provides oversight and keeps the records the law requires. Cover schools vary in cost, religious affiliation, and services, so compare a few before enrolling.',
     sources: [
       {
         title: 'Alabama State Department of Education Homeschool Information',
@@ -56,8 +57,14 @@ const states: StateRequirement[] = [
       {
         title: 'Code of Alabama Section 16-28-7 (Report of Enrollment)',
         url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-7',
-        description: 'Church school enrollment and attendance form filed by the parent',
-        supports: ['noticeRequirement', 'recordkeepingRequirement']
+        description: 'Church school enrollment and attendance form filed with the local superintendent',
+        supports: ['noticeRequirement']
+      },
+      {
+        title: 'Code of Alabama Section 16-28-8 (Attendance Register)',
+        url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-8',
+        description: 'Private and church schools keep an attendance register',
+        supports: ['recordkeepingRequirement']
       }
     ],
     lastReviewed: '2026-11-30',
@@ -200,7 +207,7 @@ const states: StateRequirement[] = [
       },
       {
         name: 'Private School Satellite Program (PSP)',
-        description: 'Enroll in a private school satellite program that provides curriculum and oversight.',
+        description: 'The parent teaches at home, and the child is enrolled in a private school satellite program (PSP), a private school that oversees home-taught students. The child does not attend classes there; the PSP keeps records and files the private school affidavit. Some PSPs also provide curriculum.',
         noticeRequirement: 'The private school files the affidavit on behalf of enrolled families.',
         instructionRequirement: 'Follows the satellite program requirements.',
         teacherQualifications: 'Parents serve as tutors under the direction of the private school.'
@@ -266,7 +273,7 @@ const states: StateRequirement[] = [
     slug: 'colorado',
     abbreviation: 'CO',
     regulatoryLevel: 'moderate',
-    summary: 'Colorado requires parents to submit a notice of intent to homeschool and to have students tested or evaluated at grades 3, 5, 7, 9, and 11. Parents may also operate as a private school, which has different requirements.',
+    summary: 'Colorado requires parents to submit a notice of intent to homeschool and to have students tested or evaluated at grades 3, 5, 7, 9, and 11. Families may instead enroll in an independent or parochial school that offers a home-based program, or have a licensed teacher instruct the child.',
     legalOptions: [
       {
         name: 'Home School',
@@ -279,12 +286,17 @@ const states: StateRequirement[] = [
         teacherQualifications: 'No specific qualifications required.'
       },
       {
-        name: 'Private School',
-        description: 'Operate as a private school exempt from compulsory attendance.',
-        noticeRequirement: 'No notice to the state required.',
-        instructionRequirement: 'No specific requirements.',
-        assessmentRequirement: 'No testing required.',
-        teacherQualifications: 'No specific qualifications required.'
+        name: 'Independent or Parochial School (Umbrella)',
+        description: 'The parent teaches at home, and the child is enrolled in an independent or parochial school, often called an umbrella school, that offers a home-based program. The child does not attend classes there; the school, not the home school statute, sets the requirements.',
+        noticeRequirement: 'No notice of intent under the home school statute. The family enrolls with the school.',
+        instructionRequirement: 'Set by the school.',
+        assessmentRequirement: 'Set by the school; the home school testing schedule does not apply.',
+        teacherQualifications: 'Set by the school.'
+      },
+      {
+        name: 'Licensed Teacher',
+        description: 'Instruction at home by a teacher licensed in Colorado.',
+        teacherQualifications: 'The instructor must hold a Colorado teaching license.'
       }
     ],
     noticeRequirement: 'Submit written notice of intent 14 days before starting and annually thereafter.',
@@ -315,25 +327,26 @@ const states: StateRequirement[] = [
     slug: 'connecticut',
     abbreviation: 'CT',
     regulatoryLevel: 'low',
-    summary: 'Connecticut does not require parents to notify the state before homeschooling. Instruction must be provided in required subjects, but there is no testing, approval, or reporting required.',
+    summary: 'Connecticut does not yet require notice before homeschooling. Instruction must cover the required subjects, with no testing or approval. Public Act 26-37 (2026) adds an in-person withdrawal form and a child welfare records check starting with the 2027-28 school year, and an annual form due October 1 starting with the 2028-29 school year.',
     legalOptions: [
       {
         name: 'Home Instruction',
         description: 'Parents provide instruction equivalent to public school education.',
-        noticeRequirement: 'No notice is required by state statute. The State Department of Education asks parents, as best practice, to notify their local school district of the intention to homeschool.',
+        noticeRequirement: 'No notice is required for the 2026-27 school year. Starting with the 2027-28 school year, a parent withdrawing a child from public school must sign a withdrawal form in person at the district office, and the withdrawal takes effect only after a Department of Children and Families records check of every adult in the home. Starting with the 2028-29 school year, parents file a form with the district by October 1 each year stating how the child will be educated.',
         subjects: ['Reading', 'Writing', 'Spelling', 'English Grammar', 'Geography', 'Arithmetic', 'United States History', 'Citizenship (including a study of the town, state, and federal governments)'],
         instructionRequirement: 'Instruction must be "equivalent" to public school instruction. No minimum hours specified.',
         recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No notice is required by state statute. The State Department of Education asks parents, as best practice, to notify their local school district of the intention to homeschool.',
+    noticeRequirement: 'No notice is required for the 2026-27 school year. Under Public Act 26-37, withdrawing a child from public school will require an in-person withdrawal form and a Department of Children and Families records check of every adult in the home (from the 2027-28 school year), and parents will file an annual form with the district by October 1 (from the 2028-29 school year).',
     subjects: ['Reading', 'Writing', 'Spelling', 'English Grammar', 'Geography', 'Arithmetic', 'United States History', 'Citizenship (including study of town, state, and federal governments)'],
     instructionRequirement: 'Instruction must be equivalent to public school instruction.',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    additionalNotes: 'Public Act 26-37 (House Bill 5468), signed May 26, 2026, renames home instruction "parent-managed learning." Its withdrawal and records check rules start with the school year beginning July 1, 2027, and the annual October 1 form starts with the school year beginning July 1, 2028. The subject list does not change. The State Department of Education page does not yet reflect the new law.',
     sources: [
       {
         title: 'Connecticut State Department of Education Homeschooling in Connecticut',
@@ -347,6 +360,12 @@ const states: StateRequirement[] = [
         url: 'https://www.cga.ct.gov/current/pub/chap_168.htm#sec_10-184',
         description: 'Duties of parents: required subjects and equivalent instruction',
         supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Connecticut Public Act 26-37 (Substitute House Bill 5468)',
+        url: 'https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00037-R00HB-05468-PA.PDF',
+        description: '2026 law: in-person withdrawal, records check, and annual October 1 form',
+        supports: ['noticeRequirement']
       }
     ],
     lastReviewed: '2026-11-30'
@@ -415,8 +434,8 @@ const states: StateRequirement[] = [
         teacherQualifications: 'No specific qualifications required.'
       },
       {
-        name: 'Private School Enrollment',
-        description: 'Enroll in a private school that offers a home education program.',
+        name: 'Homeschool Through a Private School (Umbrella School)',
+        description: 'The parent teaches at home, and the child is enrolled in a private school, often called an umbrella school, that offers a home education program. The child does not attend classes there; the private school keeps attendance and records, and the family does not register with the district.',
         noticeRequirement: 'No separate notice to the state required.',
         assessmentRequirement: 'Follows the private school requirements.',
         teacherQualifications: 'Follows the private school requirements.'
@@ -922,7 +941,7 @@ const states: StateRequirement[] = [
     slug: 'maryland',
     abbreviation: 'MD',
     regulatoryLevel: 'moderate',
-    summary: 'Maryland requires parents to notify the local superintendent at least 15 days before starting home instruction and to teach eight subject areas. Families either keep a portfolio that the local school system may review up to three times a year, or homeschool under the supervision of a church school or a state-approved nonpublic school.',
+    summary: 'Maryland requires parents to notify the local superintendent at least 15 days before starting home instruction and to teach eight subject areas. Families either keep a portfolio that the local school system may review up to three times a year, or homeschool under an umbrella school (a church school or state-approved nonpublic school that oversees the family\'s home instruction).',
     legalOptions: [
       {
         name: 'Home Instruction (Portfolio Review)',
@@ -935,8 +954,8 @@ const states: StateRequirement[] = [
         teacherQualifications: 'No specific qualifications required.'
       },
       {
-        name: 'Supervised by a Church School or Approved Nonpublic School',
-        description: 'Homeschool under the supervision of a school operated by a bona fide church organization or a nonpublic school approved by the State Board of Education (COMAR 13A.10.01.05).',
+        name: 'Homeschool Under an Umbrella School (Church or Approved Nonpublic School)',
+        description: 'The parent teaches at home under the supervision of an umbrella school: a school operated by a bona fide church organization or a nonpublic school approved by the State Board of Education (COMAR 13A.10.01.05). The child does not attend classes there; the umbrella school reviews the family\'s work instead of the local school system.',
         noticeRequirement: 'Submit the state home instruction form to the local superintendent at least 15 days before starting. The supervising school reports enrollment to the superintendent each year.',
         assessmentRequirement: 'No local school system portfolio review. The supervising school provides materials and parent conferences, or an assigned teacher who marks papers and grades tests.',
         teacherQualifications: 'No specific qualifications required.'
@@ -1080,7 +1099,7 @@ const states: StateRequirement[] = [
         subjects: ['Reading and Writing', 'Literature', 'Fine Arts', 'Mathematics', 'Science', 'History', 'Geography', 'Economics', 'Government and Citizenship', 'Health', 'Physical Education'],
         instructionRequirement: 'No minimum hours or days specified by state law.',
         assessmentRequirement: 'Every child ages 7 through 16 must take a nationally norm-referenced standardized achievement test each year, agreed with the superintendent.',
-        recordkeepingRequirement: 'Not confirmed on a linked official page.',
+        recordkeepingRequirement: 'Keep documentation that the required subjects are taught and that the annual test was given, including class schedules, copies of instructional materials, and descriptions of how achievement is assessed. Provide test scores if the child enrolls full time in public school.',
         teacherQualifications: 'Each instructor must meet one of five requirements: a Minnesota teaching license, supervision by a licensed teacher, an accredited or recognized school, a bachelor\'s degree, or being the parent of a child who is assessed each year.'
       }
     ],
@@ -1088,9 +1107,9 @@ const states: StateRequirement[] = [
     subjects: ['Reading and Writing', 'Literature', 'Fine Arts', 'Mathematics', 'Science', 'History', 'Geography', 'Economics', 'Government and Citizenship', 'Health', 'Physical Education'],
     instructionRequirement: 'No minimum hours or days specified.',
     assessmentRequirement: 'Every child ages 7 through 16 must take a nationally norm-referenced standardized achievement test each year, agreed with the superintendent.',
-    recordkeepingRequirement: 'Not confirmed on a linked official page.',
+    recordkeepingRequirement: 'Keep documentation that the required subjects are taught and that the annual test was given, including class schedules, copies of instructional materials, and descriptions of how achievement is assessed. Provide test scores if the child enrolls full time in public school.',
     teacherQualifications: 'Each instructor must meet one of five requirements: a Minnesota teaching license, supervision by a licensed teacher, an accredited or recognized school, a bachelor\'s degree, or being the parent of a child who is assessed each year.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
     sources: [
       {
         title: 'Minnesota Statutes Section 120A.22',
@@ -1103,7 +1122,7 @@ const states: StateRequirement[] = [
         title: 'Minnesota Statutes Section 120A.24',
         url: 'https://www.revisor.mn.gov/statutes/cite/120A.24',
         description: 'Reports to the superintendent: initial report and annual letter of intent',
-        supports: ['noticeRequirement']
+        supports: ['noticeRequirement', 'recordkeepingRequirement']
       },
       {
         title: 'Minnesota Department of Education Homeschool',
@@ -1111,8 +1130,7 @@ const states: StateRequirement[] = [
         description: 'Official nonpublic and home school page'
       }
     ],
-    lastReviewed: '2026-11-30',
-    unverifiedItems: ['recordkeepingRequirement']
+    lastReviewed: '2026-11-30'
   },
   {
     state: 'Mississippi',
@@ -1467,7 +1485,7 @@ const states: StateRequirement[] = [
         name: 'Home Instruction',
         description: 'Parents provide home instruction under state regulations with detailed reporting.',
         noticeRequirement: 'File a written notice of intent with the local superintendent by July 1 each school year (or within 14 days of starting mid-year). Submit an Individualized Home Instruction Plan (IHIP) within 4 weeks of receiving the district\'s materials, or by August 15, whichever is later.',
-        subjects: ['Patriotism and Citizenship', 'United States and New York History', 'Health (including alcohol, drug abuse, and traffic safety)', 'Fire and arson prevention', 'Highway Safety and Traffic Regulation', 'English Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Music', 'Visual Arts', 'Physical Education', 'Health', 'Bilingual education and English as a second language (where applicable)', 'Career Development', 'Technology', 'Library skills', 'Consumer and family sciences', 'Second language (grades 7-12)'],
+        subjects: ['Grades 1 to 6: arithmetic, reading, spelling, writing, the English language, geography, United States history, science, health education, music, visual arts, physical education, and bilingual education or English as a second language where needed', 'Grades 7 and 8: English, history and geography, science, mathematics, physical education, health education, art, music, practical arts, and library skills', 'Grades 9 to 12: English, social studies (including American history, participation in government, and economics), mathematics, science, art or music, health education, physical education, and electives', 'At least once in grades 1 to 8: United States and New York history and the United States and New York constitutions', 'All grades: patriotism and citizenship; health education on alcohol, drug, and tobacco misuse; highway safety and traffic regulation, including bicycle safety; and fire and arson prevention'],
         instructionRequirement: '900 hours per year for grades 1-6; 990 hours per year for grades 7-12.',
         assessmentRequirement: 'Annual assessment required. Options: standardized test (every other year for grades 4-8, every year for grades 9-12) or alternative evaluation. File quarterly reports and annual assessment with the district.',
         recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
@@ -1475,7 +1493,7 @@ const states: StateRequirement[] = [
       }
     ],
     noticeRequirement: 'File a written notice of intent with the local superintendent by July 1 each school year (or within 14 days of starting mid-year). Submit an Individualized Home Instruction Plan (IHIP) within 4 weeks of receiving the district\'s materials, or by August 15, whichever is later.',
-    subjects: ['Patriotism and Citizenship', 'United States and New York History', 'Health', 'Fire Safety', 'Highway Safety', 'English Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Music', 'Visual Arts', 'Physical Education', 'Technology', 'Library Skills', 'Second Language (grades 7-12)'],
+    subjects: ['Grades 1 to 6: arithmetic, reading, spelling, writing, the English language, geography, United States history, science, health education, music, visual arts, physical education, and bilingual education or English as a second language where needed', 'Grades 7 and 8: English, history and geography, science, mathematics, physical education, health education, art, music, practical arts, and library skills', 'Grades 9 to 12: English, social studies (including American history, participation in government, and economics), mathematics, science, art or music, health education, physical education, and electives', 'At least once in grades 1 to 8: United States and New York history and the United States and New York constitutions', 'All grades: patriotism and citizenship; health education on alcohol, drug, and tobacco misuse; highway safety and traffic regulation, including bicycle safety; and fire and arson prevention'],
     instructionRequirement: '900 hours for grades 1-6; 990 hours for grades 7-12 per year.',
     assessmentRequirement: 'Annual assessment required. File quarterly reports with school district.',
     recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
@@ -1933,18 +1951,20 @@ const states: StateRequirement[] = [
     slug: 'tennessee',
     abbreviation: 'TN',
     regulatoryLevel: 'moderate',
-    summary: 'Tennessee offers independent home schooling, with a notice of intent to the local district before each school year, and church-related umbrella schools. Families can also choose an accredited online school.',
+    summary: 'Tennessee families homeschool independently, with a notice of intent to the local district before each school year, or through a church-related umbrella school, where the parent still teaches at home and the umbrella school handles records and testing. Families can also choose an accredited online school.',
     legalOptions: [
       {
         name: 'Independent Home School',
         description: 'The parent is the teacher of record and files with the local school district.',
         noticeRequirement: 'Notice of intent before the start of each school year.',
+        instructionRequirement: 'At least 4 hours a day for the number of instructional days required of public schools (180 days).',
         assessmentRequirement: 'Standardized test in grades 5, 7, and 9.',
+        recordkeepingRequirement: 'Keep attendance records, open to inspection by the local director of schools, and submit them to the director at the end of each school year.',
         teacherQualifications: 'High school diploma or approved equivalency credential.'
       },
       {
-        name: 'Church-Related Umbrella School (Category IV)',
-        description: 'Enrollment in an approved church-related school that offers a home school program.',
+        name: 'Homeschool Through a Church-Related Umbrella School (Category IV)',
+        description: 'The parent teaches at home, and the child is enrolled in a church-related school, often called an umbrella school, that runs a home school program. The child does not attend classes there; the umbrella school provides oversight and keeps the records.',
         noticeRequirement: 'No Intent to Home School form; proof of enrollment may be requested.',
         assessmentRequirement: 'Set by the church-related school.',
         recordkeepingRequirement: 'The church-related school keeps records.',
@@ -1953,11 +1973,11 @@ const states: StateRequirement[] = [
     ],
     noticeRequirement: 'Independent home school: submit a notice of intent to the local school district before the start of each school year. Church-related umbrella schools need no Intent to Home School form.',
     subjects: ['No specific subjects required by state law.'],
-    instructionRequirement: 'Not confirmed on a linked official page.',
-    assessmentRequirement: 'Independent home school students in grades 5, 7, and 9 take a nationally normed standardized test or the state assessment.',
-    recordkeepingRequirement: 'Not confirmed on a linked official page. For umbrella schools, the church-related school keeps records.',
+    instructionRequirement: 'Independent home school: at least 4 hours a day for the number of instructional days required of public schools (180 days). Umbrella schools set their own schedules.',
+    assessmentRequirement: 'Independent home school students in grades 5, 7, and 9 take a nationally normed standardized achievement test or the state assessment. House Bill 1729 (2026) (Public Chapter 912) also accepts the Classic Learning Test and removed the rule that let a district require a student with low scores to enroll in a public or private school.',
+    recordkeepingRequirement: 'Independent home school: keep attendance records, open to inspection by the local director of schools, and submit them to the director at the end of each school year. For umbrella schools, the church-related school keeps records.',
     teacherQualifications: 'Independent home school: the parent must hold a high school diploma or an approved equivalency credential.',
-    requires: { noticeRequirement: 'some', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'some', recordkeepingRequirement: 'none', teacherQualifications: 'some' },
+    requires: { noticeRequirement: 'some', subjects: 'none', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
     sources: [
       {
         title: 'Tennessee Department of Education Home Schooling in Tennessee',
@@ -1970,10 +1990,22 @@ const states: StateRequirement[] = [
         title: 'Tennessee Code Annotated (free public access)',
         url: 'https://www.lexisnexis.com/hottopics/tncode',
         description: 'Free public access to the Tennessee Code; home school law is Section 49-6-3050'
+      },
+      {
+        title: 'Tennessee Code Section 49-6-3050 (Home Schools)',
+        url: 'https://law.justia.com/codes/tennessee/title-49/chapter-6/part-30/section-49-6-3050',
+        description: 'Independent home school rules: 4 hours a day, public school day count, and attendance records submitted each year',
+        supports: ['instructionRequirement', 'recordkeepingRequirement']
+      },
+      {
+        title: 'Tennessee House Bill 1729 (2026)',
+        url: 'https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1729&GA=114',
+        description: 'Accepts the Classic Learning Test and removes low-score remediation penalties for independent home schools',
+        supports: ['assessmentRequirement']
       }
     ],
     lastReviewed: '2026-11-30',
-    unverifiedItems: ['subjects', 'instructionRequirement', 'recordkeepingRequirement']
+    unverifiedItems: ['subjects']
   },
   {
     state: 'Texas',
@@ -2075,7 +2107,7 @@ const states: StateRequirement[] = [
         name: 'Home Study Program',
         description: 'Parents provide home instruction with annual reporting requirements.',
         noticeRequirement: 'File a Notice of Intent (first year) or Annual Notice with the Vermont Agency of Education, ideally before school starts in your district. First-time enrollments also send a Vermont public school record or an Independent Professional Evidence form. Notify the Agency within 10 business days if you withdraw from home study.',
-        subjects: ['A Minimum Course of Study that you attest to on the notice (the subject list is set by statute and is not on the linked pages)'],
+        subjects: ['Basic communication skills, including reading, writing, and the use of numbers', 'Citizenship, history, and government in Vermont and the United States', 'Physical education and comprehensive health education, including the effects of tobacco, alcohol, and drugs', 'English, American, and other literature', 'The natural sciences', 'The fine arts'],
         instructionRequirement: 'The equivalent of 175 days of instruction a year.',
         assessmentRequirement: 'Assess each student at the end of the school year and keep the result. It is no longer sent to the Agency unless you want it reviewed.',
         recordkeepingRequirement: 'Keep your Minimum Course of Study and documentation of each student\'s progress.',
@@ -2083,7 +2115,7 @@ const states: StateRequirement[] = [
       }
     ],
     noticeRequirement: 'File a Notice of Intent (first year) or Annual Notice with the Vermont Agency of Education, ideally before school starts in your district. First-time enrollments also send a Vermont public school record or an Independent Professional Evidence form. Notify the Agency within 10 business days if you withdraw from home study.',
-    subjects: ['A Minimum Course of Study that you attest to on the notice (the subject list is set by statute and is not on the linked pages)'],
+    subjects: ['Basic communication skills, including reading, writing, and the use of numbers', 'Citizenship, history, and government in Vermont and the United States', 'Physical education and comprehensive health education, including the effects of tobacco, alcohol, and drugs', 'English, American, and other literature', 'The natural sciences', 'The fine arts'],
     instructionRequirement: 'The equivalent of 175 days of instruction a year.',
     assessmentRequirement: 'Assess each student at the end of the school year and keep the result. It is no longer sent to the Agency unless you want it reviewed.',
     recordkeepingRequirement: 'Keep your Minimum Course of Study and documentation of each student\'s progress.',
@@ -2101,10 +2133,16 @@ const states: StateRequirement[] = [
         title: 'Vermont Statutes Title 16 Section 166b',
         url: 'https://legislature.vermont.gov/statutes/section/16/025/00166b',
         description: 'Home study statute'
+      },
+      {
+        title: 'Vermont Statutes Title 16 Section 906',
+        url: 'https://legislature.vermont.gov/statutes/section/16/023/00906',
+        description: 'Minimum course of study for public schools, independent schools, and home study programs',
+        supports: ['subjects']
       }
     ],
     lastReviewed: '2026-11-30',
-    unverifiedItems: ['subjects', 'teacherQualifications']
+    unverifiedItems: ['teacherQualifications']
   },
   {
     state: 'Virginia',
@@ -2290,7 +2328,7 @@ const states: StateRequirement[] = [
     legalOptions: [
       {
         name: 'Home-Based Educational Program',
-        description: 'Parents provide home-based education with annual curriculum submission.',
+        description: 'Parents provide a home-based educational program that follows a basic academic curriculum. Since July 1, 2025 (House Bill 46), the curriculum is no longer submitted to the local school board.',
         noticeRequirement: 'No annual filing is required by Section 21-4-102. If you withdraw a child under 18 without notifying the district of a home-based program, you must meet in person with a district counselor or administrator to consent to the withdrawal.',
         subjects: ['Reading', 'Writing', 'Mathematics', 'Civics', 'History', 'Literature', 'Science'],
         instructionRequirement: 'Attendance each year during the entire time the local public schools are in session.',
@@ -2315,8 +2353,14 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Wyoming Department of Education Homeschooling',
-        url: 'https://edu.wyoming.gov/for-parents-students/home-school/',
-        description: 'Official homeschooling page'
+        url: 'https://edu.wyoming.gov/parents/homeschooling/',
+        description: 'Official homeschooling page; notes that since July 1, 2025 the curriculum is no longer submitted to the district'
+      },
+      {
+        title: 'Wyoming House Bill 46 (2025), Enrolled Act',
+        url: 'https://www.wyoleg.gov/2025/Enroll/HB0046.pdf',
+        description: 'Removed the annual curriculum submission to the local school board, effective July 1, 2025',
+        supports: ['noticeRequirement']
       }
     ],
     lastReviewed: '2026-11-30',
