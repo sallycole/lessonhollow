@@ -1,66 +1,44 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { redirect } from 'next/navigation'
-import { getAllStates, getStateBySlug, homeschoolData } from '@/content/homeschool-requirements'
+import { getAllStates, homeschoolData } from '@/content/homeschool-requirements'
 import type { StateRequirement } from '@/content/homeschool-requirements'
+import {
+  COMPARE_PATH,
+  comparePath,
+  getComparablePair,
+  getCompareStates,
+  hasComparablePair,
+  type CompareSearchParams,
+} from '@/content/homeschool-requirements/compare-params'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
 import { renderSourceList, renderSourceRefs } from '@/components/homeschool-sources'
 import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
+import { StatePicker } from './state-picker'
+import { CopyCompareLink } from './copy-compare-link'
 
 type Props = {
-  searchParams: Promise<{ states?: string; state1?: string; state2?: string }>
-}
-
-function parseStates(params: { states?: string; state1?: string; state2?: string }): [string, string] | null {
-  if (params.states) {
-    const parts = params.states.split(',').map(s => s.trim().toLowerCase())
-    if (parts.length !== 2) return null
-    const sorted = [...parts].sort()
-    return [sorted[0], sorted[1]]
-  }
-
-  if (params.state1 && params.state2) {
-    const sorted = [params.state1.trim().toLowerCase(), params.state2.trim().toLowerCase()].sort()
-    return [sorted[0], sorted[1]]
-  }
-
-  return null
-}
-
-function getCanonicalUrl(state1: string, state2: string): string {
-  const sorted = [state1, state2].sort()
-  return `${SITE_URL}/homeschool-requirements/compare?states=${sorted[0]},${sorted[1]}`
+  searchParams: Promise<CompareSearchParams>
 }
 
 export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
   const params = await searchParams
-  const stateSlugs = parseStates(params)
+  const { state1, state2 } = getCompareStates(params)
 
-  if (!stateSlugs) {
+  if (!hasComparablePair(state1, state2) || !state1 || !state2) {
     return {
-      title: `Compare Homeschool Requirements | ${SITE_NAME}`,
+      title: `Compare Homeschool Laws | ${SITE_NAME}`,
       description: 'Compare homeschool laws and requirements between two United States. See how notice, subjects, testing, and other requirements differ.',
       alternates: {
-        canonical: `${SITE_URL}/homeschool-requirements/compare`,
+        canonical: `${SITE_URL}${COMPARE_PATH}`,
       },
     }
   }
 
-  const state1 = getStateBySlug(stateSlugs[0])
-  const state2 = getStateBySlug(stateSlugs[1])
-
-  if (!state1 || !state2) {
-    return {
-      title: `Compare Homeschool Requirements | ${SITE_NAME}`,
-      description: 'Compare homeschool laws and requirements between two United States.',
-    }
-  }
-
-  const title = `${state1.state} vs ${state2.state} Homeschool Requirements`
+  const title = `${state1.state} vs ${state2.state} Homeschool Laws`
   const rawDescription = `Compare homeschool laws in ${state1.state} and ${state2.state}. See differences in notice requirements, subjects, testing, recordkeeping, and teacher qualifications.`
   const description = trimMetaDescription(rawDescription)
-  const canonicalUrl = getCanonicalUrl(state1.slug, state2.slug)
+  const canonicalUrl = `${SITE_URL}${comparePath(state1.slug, state2.slug)}`
 
   return {
     title: `${title} | ${SITE_NAME}`,
@@ -194,65 +172,20 @@ function StateColumn({ state }: { state: StateRequirement }) {
   )
 }
 
-function StatePicker({ currentState1, currentState2 }: { currentState1?: string; currentState2?: string }) {
-  const allStates = getAllStates()
-
-  return (
-    <form className="state-picker-form" action="/homeschool-requirements/compare" method="GET">
-      <div className="picker-row">
-        <div className="picker-field">
-          <label htmlFor="state1">First state</label>
-          <select name="state1" id="state1" defaultValue={currentState1 || ''}>
-            <option value="">Select a state</option>
-            {allStates.map((state) => (
-              <option key={state.slug} value={state.slug}>
-                {state.state}
-              </option>
-            ))}
-          </select>
-        </div>
-        <div className="picker-field">
-          <label htmlFor="state2">Second state</label>
-          <select name="state2" id="state2" defaultValue={currentState2 || ''}>
-            <option value="">Select a state</option>
-            {allStates.map((state) => (
-              <option key={state.slug} value={state.slug}>
-                {state.state}
-              </option>
-            ))}
-          </select>
-        </div>
-        <button type="submit" className="picker-submit">Compare</button>
-      </div>
-    </form>
-  )
-}
-
 export default async function ComparePage({ searchParams }: Props) {
   const params = await searchParams
-  const stateSlugs = parseStates(params)
+  const parsed = getCompareStates(params)
+  const pair = getComparablePair(parsed.state1, parsed.state2)
+  const allStates = getAllStates().map((state) => ({
+    slug: state.slug,
+    state: state.state,
+  }))
 
-  let state1: StateRequirement | undefined
-  let state2: StateRequirement | undefined
-
-  if (stateSlugs) {
-    state1 = getStateBySlug(stateSlugs[0])
-    state2 = getStateBySlug(stateSlugs[1])
-
-    if (state1 && state2) {
-      const sorted = [state1.slug, state2.slug].sort()
-      const canonicalUrl = `${sorted[0]},${sorted[1]}`
-      if (params.states !== canonicalUrl) {
-        redirect(`/homeschool-requirements/compare?states=${canonicalUrl}`)
-      }
-    }
-  }
-
-  const comparisonData = state1 && state2 ? {
+  const comparisonData = pair ? {
     '@context': 'https://schema.org',
     '@type': 'Article',
-    headline: `${state1.state} vs ${state2.state} Homeschool Requirements Comparison`,
-    description: `Compare homeschool laws and requirements between ${state1.state} and ${state2.state}`,
+    headline: `${pair.state1.state} vs ${pair.state2.state} Homeschool Laws`,
+    description: `Compare homeschool laws and requirements between ${pair.state1.state} and ${pair.state2.state}`,
     publisher: {
       '@type': 'Organization',
       name: SITE_NAME,
@@ -273,7 +206,11 @@ export default async function ComparePage({ searchParams }: Props) {
 
       <section className="compare-hero">
         <hgroup>
-          <h1>Compare Homeschool Requirements</h1>
+          <h1>
+            {pair
+              ? `${pair.state1.state} vs ${pair.state2.state} Homeschool Laws`
+              : 'Compare Homeschool Laws'}
+          </h1>
           <p>
             See how homeschool laws differ between states. Select two states to compare their notice requirements, subjects, testing, recordkeeping, and teacher qualifications side by side.
           </p>
@@ -282,13 +219,18 @@ export default async function ComparePage({ searchParams }: Props) {
 
       <section className="state-picker-section">
         <StatePicker
-          currentState1={state1?.slug}
-          currentState2={state2?.slug}
+          states={allStates}
+          currentState1={parsed.state1?.slug}
+          currentState2={parsed.state2?.slug}
         />
       </section>
 
-      {state1 && state2 && (
+      {pair ? (
         <>
+          <section className="compare-share" aria-label="Share this comparison">
+            <CopyCompareLink state1={pair.state1.slug} state2={pair.state2.slug} />
+          </section>
+
           <section className="compare-disclaimer">
             <details>
               <summary>Important legal notice</summary>
@@ -297,30 +239,28 @@ export default async function ComparePage({ searchParams }: Props) {
           </section>
 
           <section className="compare-grid">
-            <StateColumn state={state1} />
-            <StateColumn state={state2} />
+            <StateColumn state={pair.state1} />
+            <StateColumn state={pair.state2} />
           </section>
 
           <section className="compare-summary">
             <h2>Summary</h2>
             <p>
-              {state1.state} has <strong>{getRegulatoryLevelLabel(state1.regulatoryLevel).toLowerCase()}</strong> while {state2.state} has <strong>{getRegulatoryLevelLabel(state2.regulatoryLevel).toLowerCase()}</strong>.
-              {state1.regulatoryLevel !== state2.regulatoryLevel && (
-                <> This means {state1.regulatoryLevel === 'low' || (state1.regulatoryLevel === 'moderate' && state2.regulatoryLevel === 'high')
-                  ? state1.state
-                  : state2.state
+              {pair.state1.state} has <strong>{getRegulatoryLevelLabel(pair.state1.regulatoryLevel).toLowerCase()}</strong> while {pair.state2.state} has <strong>{getRegulatoryLevelLabel(pair.state2.regulatoryLevel).toLowerCase()}</strong>.
+              {pair.state1.regulatoryLevel !== pair.state2.regulatoryLevel && (
+                <> This means {pair.state1.regulatoryLevel === 'low' || (pair.state1.regulatoryLevel === 'moderate' && pair.state2.regulatoryLevel === 'high')
+                  ? pair.state1.state
+                  : pair.state2.state
                 } generally has fewer requirements and less state oversight.</>
               )}
             </p>
           </section>
         </>
-      )}
-
-      {!state1 || !state2 ? (
+      ) : (
         <section className="no-selection">
           <p>Select two states above to see a side by side comparison of their homeschool requirements.</p>
         </section>
-      ) : null}
+      )}
 
       <section className="related-links">
         <h2>Related resources</h2>
