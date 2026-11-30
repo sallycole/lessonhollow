@@ -1,0 +1,191 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { getAllStates, homeschoolData, getCommonRequirementCounts, countRequirement, getJurisdictionCount } from '@/content/homeschool-requirements'
+import { SITE_URL, SITE_NAME } from '@/lib/seo'
+import { JsonLd } from '@/components/json-ld'
+import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
+
+const PAGE_URL = `${SITE_URL}/homeschool-requirements`
+const title = 'Homeschool Requirements by State'
+const description = 'Find homeschool laws and requirements for all 50 United States plus Washington D.C. Learn about notice requirements, required subjects, testing, recordkeeping, and teacher qualifications in your state.'
+
+export const metadata: Metadata = {
+  title: `${title} | ${SITE_NAME}`,
+  description,
+  alternates: {
+    canonical: PAGE_URL,
+  },
+  openGraph: {
+    title,
+    description,
+    type: 'website',
+    siteName: SITE_NAME,
+    url: PAGE_URL,
+    images: [{ url: '/og/lesson-hollow-collage-og.png', width: 1200, height: 630, alt: title }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
+    images: ['/og/lesson-hollow-collage-og.png'],
+  },
+}
+
+function getRegulatoryLevelLabel(level: 'low' | 'moderate' | 'high'): string {
+  switch (level) {
+    case 'low': return 'Low regulation'
+    case 'moderate': return 'Moderate regulation'
+    case 'high': return 'High regulation'
+  }
+}
+
+function getRegulatoryLevelColor(level: 'low' | 'moderate' | 'high'): string {
+  switch (level) {
+    case 'low': return 'regulatory-low'
+    case 'moderate': return 'regulatory-moderate'
+    case 'high': return 'regulatory-high'
+  }
+}
+
+export default function HomeschoolRequirementsPage() {
+  const states = getAllStates()
+  const x = createAcronymExpander()
+  const total = getJurisdictionCount()
+  const commonCounts = getCommonRequirementCounts()
+  const testing = countRequirement('assessmentRequirement')
+
+  const faqData = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: 'Which states have the least homeschool regulations?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'States with minimal homeschool regulation include Alaska, Idaho, Texas, and several others. These states typically require little to no notice, have no testing requirements, and do not mandate specific teacher qualifications.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Do I need to notify my state before homeschooling?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Requirements vary by state. Some states like Texas and New Jersey require no notification, while others like New York and Pennsylvania require detailed notices and education plans. Check your specific state requirements.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Are there standardized testing requirements for homeschoolers?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: `${testing.stateCount} of the ${total} jurisdictions we cover (the 50 states plus the District of Columbia) require some form of standardized testing or other assessment${testing.someCount > 0 ? `, ${testing.someCount} of them only under certain legal options` : ''}. The frequency and type of testing varies widely, from annual testing to testing only at certain grade levels.`,
+        },
+      },
+    ],
+  }
+
+  return (
+    <>
+      <JsonLd data={faqData} />
+
+      <section className="homeschool-hero">
+        <hgroup>
+          <h1>Homeschool Requirements by State</h1>
+          <p>
+            Find the homeschool laws and requirements for your state. Each state has different rules for notice, subjects, testing, recordkeeping, and teacher qualifications. Select your state below to see the full details.
+          </p>
+        </hgroup>
+      </section>
+
+      <section className="homeschool-disclaimer">
+        <details>
+          <summary>Important legal notice</summary>
+          <p>{homeschoolData.disclaimer}</p>
+        </details>
+      </section>
+
+      <section className="homeschool-quick-links">
+        <h2>Quick links</h2>
+        <ul>
+          <li>
+            <Link href="/homeschool-requirements/compare">Compare two states side by side</Link>
+          </li>
+          <li>
+            <Link href="/homeschool-requirements/common-ground">What most states have in common</Link>
+          </li>
+        </ul>
+      </section>
+
+      <section className="state-grid-section">
+        <h2>Select your state</h2>
+        <div className="state-grid">
+          {states.map((state) => (
+            <Link
+              key={state.slug}
+              href={`/homeschool-requirements/${state.slug}`}
+              className="state-card"
+            >
+              <span className="state-name">{state.state}</span>
+              <span className={`regulatory-badge ${getRegulatoryLevelColor(state.regulatoryLevel)}`}>
+                {getRegulatoryLevelLabel(state.regulatoryLevel)}
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="homeschool-overview">
+        <h2>Understanding homeschool regulations</h2>
+        <p>
+          Homeschool laws in the United States vary significantly from state to state. Some states have minimal requirements, while others require detailed documentation, regular testing, and specific teacher qualifications. We categorize states into three regulatory levels:
+        </p>
+        <dl className="regulatory-levels">
+          <div>
+            <dt>
+              <span className="regulatory-badge regulatory-low">Low regulation</span>
+            </dt>
+            <dd>
+              States with minimal requirements. Typically no or simple notification, no testing, no approval needed. Examples include Texas, Alaska, and Idaho.
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <span className="regulatory-badge regulatory-moderate">Moderate regulation</span>
+            </dt>
+            <dd>
+              States with some oversight. May require notification, testing at certain grades, or basic recordkeeping. Examples include Florida, Colorado, and Virginia.
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <span className="regulatory-badge regulatory-high">High regulation</span>
+            </dt>
+            <dd>
+              States with significant requirements. Often require approval, detailed education plans, regular testing, and progress reports. Examples include New York, Massachusetts, and Pennsylvania.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section className="homeschool-common-reqs">
+        <h2>What most states require</h2>
+        <p>
+          While specific requirements vary, there are common themes across most states. See our <Link href="/homeschool-requirements/common-ground">common ground analysis</Link> for a closer look at the requirements most states share.
+        </p>
+        <ul>
+          {commonCounts.map((req) => (
+            <li key={req.category}>
+              <strong>{req.category}</strong> ({req.stateCount} of {total}{req.someCount > 0 ? `, ${req.someCount} only under certain options` : ''}): {x(req.description)}
+            </li>
+          ))}
+        </ul>
+        <p className="count-rule">
+          <small>
+            How we count: a state counts when its law requires this of families using its usual homeschool option, or under at least one of its legal options (noted separately). Recommendations do not count. The District of Columbia is included, so counts are out of {total}. Where a state&apos;s entry is not yet confirmed by a linked source, it is counted the way its state page describes it.
+          </small>
+        </p>
+      </section>
+    </>
+  )
+}

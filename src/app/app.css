@@ -7499,3 +7499,715 @@ html {
 .pico article.press-release > .press-nav > a {
   margin: 0;
 }
+
+/* ===== Homeschool Requirements Tool ===== */
+/* Styles for the homeschool state requirements pages. */
+
+/* Hero sections */
+.pico .homeschool-hero,
+.pico .state-hero,
+.pico .compare-hero,
+.pico .common-hero {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.pico .homeschool-hero h1,
+.pico .state-hero h1,
+.pico .compare-hero h1,
+.pico .common-hero h1 {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  margin-bottom: 1rem;
+}
+.pico .homeschool-hero p,
+.pico .compare-hero p,
+.pico .common-hero p {
+  font-size: 1.125rem;
+  color: var(--pico-muted-color);
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.pico .state-summary {
+  font-size: 1.125rem;
+  color: var(--pico-muted-color);
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.pico .state-meta {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.pico .last-reviewed {
+  font-size: 0.875rem;
+  color: var(--pico-muted-color);
+}
+
+/* Regulatory badges */
+.pico .regulatory-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 2rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.pico .regulatory-low {
+  background-color: #d4edda;
+  color: #155724;
+}
+.pico .regulatory-moderate {
+  background-color: #fff3cd;
+  color: #856404;
+}
+.pico .regulatory-high {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+[data-theme="dark"] .pico .regulatory-low {
+  background-color: #1e4620;
+  color: #a3d9a5;
+}
+[data-theme="dark"] .pico .regulatory-moderate {
+  background-color: #4a3f00;
+  color: #ffc107;
+}
+[data-theme="dark"] .pico .regulatory-high {
+  background-color: #4a1c1c;
+  color: #f5a3a3;
+}
+
+/* Disclaimer sections */
+.pico .homeschool-disclaimer,
+.pico .state-disclaimer,
+.pico .compare-disclaimer,
+.pico .common-disclaimer {
+  margin-bottom: 2rem;
+}
+.pico .homeschool-disclaimer details,
+.pico .state-disclaimer details,
+.pico .compare-disclaimer details,
+.pico .common-disclaimer details {
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 0.75rem 1rem;
+}
+.pico .homeschool-disclaimer summary,
+.pico .state-disclaimer summary,
+.pico .compare-disclaimer summary,
+.pico .common-disclaimer summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.pico .homeschool-disclaimer p,
+.pico .state-disclaimer p,
+.pico .compare-disclaimer p,
+.pico .common-disclaimer p {
+  margin: 0.75rem 0 0;
+  font-size: 0.875rem;
+  color: var(--pico-muted-color);
+}
+
+/* Official source callout */
+.pico .official-source-callout {
+  background: var(--pico-card-background-color);
+  border: 2px solid var(--pico-primary);
+  border-radius: var(--pico-border-radius);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+.pico .official-source-callout h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.125rem;
+  color: var(--pico-primary);
+}
+.pico .official-source-callout p {
+  margin: 0;
+}
+.pico .official-source-callout .official-link {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+.pico .official-source-callout .source-description {
+  font-size: 0.875rem;
+  color: var(--pico-muted-color);
+  margin-top: 0.5rem;
+}
+.pico .official-source-callout .source-list,
+.pico .compare-sources .source-list {
+  margin: 0.75rem 0 0;
+}
+.pico .official-source-callout .source-list li {
+  margin-bottom: 0.75rem;
+}
+.pico .official-source-callout .source-list .official-link {
+  font-size: 1rem;
+}
+.pico .source-badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--pico-primary);
+  border: 1px solid var(--pico-primary);
+  border-radius: var(--pico-border-radius);
+}
+.pico .source-refs {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8125rem;
+  color: var(--pico-muted-color);
+}
+.pico .source-refs.unconfirmed {
+  font-style: italic;
+}
+.pico .compare-column .compare-sources {
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+.pico .compare-column .compare-sources h3 {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+.pico .compare-column .compare-sources .source-list {
+  padding-left: 1.25rem;
+}
+.pico .compare-column .compare-sources .source-list li {
+  margin-bottom: 0.5rem;
+}
+.pico .compare-column .compare-sources .official-link {
+  font-weight: 600;
+}
+
+/* Quick links */
+.pico .homeschool-quick-links {
+  margin-bottom: 2rem;
+}
+.pico .homeschool-quick-links h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.pico .homeschool-quick-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.pico .homeschool-quick-links li a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  text-decoration: none;
+}
+.pico .homeschool-quick-links li a:hover {
+  border-color: var(--pico-primary);
+}
+
+/* State grid */
+.pico .state-grid-section {
+  margin-bottom: 3rem;
+}
+.pico .state-grid-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .state-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+.pico .state-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  text-decoration: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.pico .state-card:hover {
+  border-color: var(--pico-primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.pico .state-card .state-name {
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--pico-color);
+}
+.pico .state-card .regulatory-badge {
+  font-size: 0.75rem;
+  align-self: flex-start;
+}
+
+/* Requirements overview */
+.pico .homeschool-overview,
+.pico .homeschool-common-reqs {
+  margin-bottom: 2rem;
+}
+.pico .homeschool-overview h2,
+.pico .homeschool-common-reqs h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .regulatory-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 0;
+}
+.pico .regulatory-levels > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.pico .regulatory-levels dt {
+  font-weight: 600;
+}
+.pico .regulatory-levels dd {
+  margin: 0;
+  padding-left: 0;
+}
+
+/* Requirements list (state detail page) */
+.pico .requirements-overview {
+  margin-bottom: 2rem;
+}
+.pico .requirements-overview h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .requirements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 0;
+}
+.pico .requirements-list > div {
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  padding-bottom: 1.5rem;
+}
+.pico .requirements-list > div:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.pico .requirements-list dt {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1.0625rem;
+}
+.pico .requirements-list dd {
+  margin: 0;
+  padding-left: 0;
+}
+.pico .subject-list {
+  margin: 0;
+  padding-left: 1.5rem;
+  columns: 2;
+  column-gap: 2rem;
+}
+@media (max-width: 600px) {
+  .pico .subject-list {
+    columns: 1;
+  }
+}
+
+/* Legal options */
+.pico .legal-options {
+  margin-bottom: 2rem;
+}
+.pico .legal-options h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .legal-option-card {
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .legal-option-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+.pico .legal-option-card > p:first-of-type {
+  margin-bottom: 1rem;
+}
+.pico .legal-option-card dl {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.pico .legal-option-card dt {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  margin-bottom: 0.25rem;
+}
+.pico .legal-option-card dd {
+  margin: 0;
+}
+
+/* Sources list */
+.pico .all-sources {
+  margin-bottom: 2rem;
+}
+.pico .all-sources h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.pico .source-list {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+.pico .source-list li {
+  margin-bottom: 0.5rem;
+}
+.pico .source-list .source-description {
+  font-size: 0.875rem;
+  color: var(--pico-muted-color);
+}
+
+/* Unverified items */
+.pico .unverified-items {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: var(--pico-border-radius);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+[data-theme="dark"] .pico .unverified-items {
+  background: #4a3f00;
+  border-color: #856404;
+}
+.pico .unverified-items h2 {
+  font-size: 1.125rem;
+  margin: 0 0 0.75rem;
+  color: #856404;
+}
+[data-theme="dark"] .pico .unverified-items h2 {
+  color: #ffc107;
+}
+.pico .unverified-items p {
+  margin: 0 0 0.75rem;
+  font-size: 0.9375rem;
+}
+.pico .unverified-items ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+/* Additional notes */
+.pico .additional-notes {
+  margin-bottom: 2rem;
+}
+.pico .additional-notes h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Compare selector on state page */
+.pico .state-actions {
+  margin-bottom: 2rem;
+}
+.pico .state-actions h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.pico .compare-selector {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.pico .compare-selector label {
+  font-weight: 500;
+  margin: 0;
+}
+.pico .compare-selector select {
+  margin: 0;
+  max-width: 300px;
+}
+
+/* Related links */
+.pico .related-links {
+  margin-bottom: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--pico-muted-border-color);
+}
+.pico .related-links h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.pico .related-links ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+/* Breadcrumb */
+.pico .breadcrumb {
+  margin-bottom: 1.5rem;
+}
+.pico .breadcrumb ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+}
+.pico .breadcrumb li {
+  display: flex;
+  align-items: center;
+}
+.pico .breadcrumb li:not(:last-child)::after {
+  content: '/';
+  margin-left: 0.5rem;
+  color: var(--pico-muted-color);
+}
+.pico .breadcrumb li a {
+  color: var(--pico-muted-color);
+  text-decoration: none;
+}
+.pico .breadcrumb li a:hover {
+  color: var(--pico-primary);
+  text-decoration: underline;
+}
+.pico .breadcrumb li[aria-current="page"] {
+  color: var(--pico-color);
+}
+
+/* Compare page */
+.pico .state-picker-section {
+  margin-bottom: 2rem;
+}
+.pico .state-picker-form {
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 1.5rem;
+}
+.pico .picker-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+}
+.pico .picker-field {
+  flex: 1;
+  min-width: 200px;
+}
+.pico .picker-field label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+.pico .picker-field select {
+  margin: 0;
+  width: 100%;
+}
+.pico .picker-submit {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.pico .compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+@media (max-width: 768px) {
+  .pico .compare-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.pico .compare-column {
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+  padding: 1.5rem;
+}
+.pico .compare-column-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+}
+.pico .compare-column-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.pico .compare-column-header h2 a {
+  text-decoration: none;
+}
+.pico .compare-column-header h2 a:hover {
+  text-decoration: underline;
+}
+.pico .compare-column .official-source-link {
+  margin-bottom: 1rem;
+}
+.pico .compare-column .official-link {
+  font-weight: 600;
+}
+.pico .compare-requirements {
+  margin: 0;
+}
+.pico .compare-requirements > div {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+}
+.pico .compare-requirements > div:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.pico .compare-requirements dt {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  margin-bottom: 0.25rem;
+}
+.pico .compare-requirements dd {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+.pico .legal-options-summary {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: var(--pico-background-color);
+  border-radius: var(--pico-border-radius);
+}
+.pico .legal-options-summary summary {
+  font-weight: 500;
+  cursor: pointer;
+}
+.pico .legal-options-summary ul {
+  margin: 0.5rem 0;
+  padding-left: 1.5rem;
+}
+.pico .legal-options-summary p {
+  margin: 0;
+}
+.pico .compare-summary {
+  margin-bottom: 2rem;
+}
+.pico .compare-summary h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.pico .no-selection {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--pico-muted-color);
+}
+
+/* Common ground page */
+.pico .regulatory-breakdown {
+  margin-bottom: 2rem;
+}
+.pico .regulatory-breakdown h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .regulatory-counts {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.pico .regulatory-counts > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.pico .regulatory-counts dt {
+  font-weight: 600;
+}
+.pico .regulatory-counts dd {
+  margin: 0;
+}
+
+.pico .common-requirements {
+  margin-bottom: 2rem;
+}
+.pico .common-requirements h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .common-reqs-list {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+  counter-reset: common-counter;
+}
+.pico .common-reqs-list > li {
+  counter-increment: common-counter;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: var(--pico-card-background-color);
+  border: 1px solid var(--pico-muted-border-color);
+  border-radius: var(--pico-border-radius);
+}
+.pico .common-reqs-list > li h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+}
+.pico .common-reqs-list > li h3::before {
+  content: counter(common-counter) ". ";
+}
+.pico .common-reqs-list > li p {
+  margin: 0;
+}
+.pico .common-reqs-list > li p:last-child {
+  font-size: 0.9375rem;
+}
+
+.pico .common-subjects {
+  margin-bottom: 2rem;
+}
+.pico .common-subjects h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .subjects-table {
+  width: 100%;
+  margin: 0;
+}
+.pico .subjects-table th,
+.pico .subjects-table td {
+  text-align: left;
+  vertical-align: top;
+}
+.pico .subjects-table th:nth-child(2),
+.pico .subjects-table td:nth-child(2) {
+  white-space: nowrap;
+}
+
+.pico .planning-tips {
+  margin-bottom: 2rem;
+}
+.pico .planning-tips h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .planning-tips ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+.pico .planning-tips li {
+  margin-bottom: 0.75rem;
+}

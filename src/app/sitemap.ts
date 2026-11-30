@@ -3,6 +3,7 @@ import { getAllPosts } from '@/lib/blog'
 import { getAllReleases } from '@/lib/press'
 import { getLandingContent, getRegisteredCurriculumIds } from '@/content/curricula'
 import { getPublicHelpPagePaths } from '@/lib/help-pages'
+import { getAllStates } from '@/content/homeschool-requirements'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://lessonhollow.com'
 
@@ -12,6 +13,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/pricing`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/blog`, changeFrequency: 'weekly', priority: 0.7 },
     { url: `${SITE_URL}/discover`, changeFrequency: 'weekly', priority: 0.7 },
+    { url: `${SITE_URL}/homeschool-requirements`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE_URL}/homeschool-requirements/compare`, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${SITE_URL}/homeschool-requirements/common-ground`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/press`, changeFrequency: 'monthly', priority: 0.5 },
   ]
 
@@ -50,5 +54,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.4,
   }))
 
-  return [...staticRoutes, ...blogRoutes, ...discoverRoutes, ...helpRoutes, ...pressRoutes]
+  const stateRoutes: MetadataRoute.Sitemap = getAllStates().map((state) => ({
+    url: `${SITE_URL}/homeschool-requirements/${state.slug}`,
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
+  return [...staticRoutes, ...blogRoutes, ...discoverRoutes, ...helpRoutes, ...pressRoutes, ...stateRoutes]
 }
