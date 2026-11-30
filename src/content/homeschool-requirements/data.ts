@@ -35,9 +35,9 @@ const states: StateRequirement[] = [
     teacherQualifications: 'No qualifications required for church school instructors. Private tutors must be state certified.',
     sources: [
       {
-        title: 'Alabama Code Section 16-28-1 through 16-28-7',
-        url: 'https://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/Coatoc.htm',
-        description: 'Alabama compulsory attendance laws and church school provisions'
+        title: 'Code of Alabama Section 16-28-3',
+        url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-3',
+        description: 'Alabama compulsory attendance law, including church school and private tutor options (see sections 16-28-1 through 16-28-7)'
       },
       {
         title: 'Alabama State Department of Education Home Schooling Information',
@@ -80,7 +80,7 @@ const states: StateRequirement[] = [
     sources: [
       {
         title: 'Alaska Statutes Section 14.30.010',
-        url: 'https://www.akleg.gov/basis/statutes.asp#14.30.010',
+        url: 'https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.30.010&secEnd=14.30.010',
         description: 'Alaska compulsory education statute and homeschool exemption'
       },
       {
@@ -429,8 +429,8 @@ const states: StateRequirement[] = [
     sources: [
       {
         title: 'Official Code of Georgia Section 20-2-690',
-        url: 'https://gadoe.org/parent-family-resources/home-school/',
-        description: 'Georgia Department of Education home study program information (O.C.G.A. § 20-2-690)'
+        url: 'https://www.lexisnexis.com/hottopics/gacode',
+        description: 'Free public access to the Official Code of Georgia through LexisNexis (home study programs)'
       },
       {
         title: 'Georgia Department of Education Home School Information',
@@ -541,7 +541,7 @@ const states: StateRequirement[] = [
     sources: [
       {
         title: 'Illinois Compiled Statutes 105 ILCS 5/26-1',
-        url: 'https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1005&ChapterID=17',
+        url: 'https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K26-1',
         description: 'Illinois compulsory attendance statute'
       },
       {
@@ -672,8 +672,8 @@ const states: StateRequirement[] = [
         description: 'Kansas compulsory attendance and private school statute'
       },
       {
-        title: 'Kansas State Department of Education Private Schools',
-        url: 'https://www.ksde.org/agency/division-of-learning-services/special-education-and-title-services/title-services/non-accredited-private-schools',
+        title: 'Kansas State Department of Education Nonaccredited Private Schools',
+        url: 'https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools',
         description: 'Official state education department page on private schools'
       }
     ],
@@ -811,37 +811,42 @@ const states: StateRequirement[] = [
     slug: 'maryland',
     abbreviation: 'MD',
     regulatoryLevel: 'moderate',
-    summary: 'Maryland requires parents to notify the local superintendent and provide instruction in required subjects. Portfolios must be reviewed two or three times per year, depending on the jurisdiction.',
+    summary: 'Maryland requires parents to notify the local superintendent at least 15 days before starting home instruction and to teach eight subject areas. Families either keep a portfolio that the local school system may review up to three times a year, or homeschool under the supervision of a church school or a state-approved nonpublic school.',
     legalOptions: [
       {
-        name: 'Home Instruction',
-        description: 'Standard home instruction option with portfolio review.',
-        noticeRequirement: 'File written notice with the local superintendent at least 15 days before beginning homeschool.',
+        name: 'Home Instruction (Portfolio Review)',
+        description: 'Parents teach at home and the local school system reviews a portfolio of the child\'s work.',
+        noticeRequirement: 'Sign the state home instruction form and submit it to the local superintendent at least 15 days before starting. Verify that home instruction is continuing each year before the school year begins.',
         subjects: ['English', 'Mathematics', 'Science', 'Social Studies', 'Art', 'Music', 'Health', 'Physical Education'],
-        instructionRequirement: 'Regular and thorough instruction during the school year. No minimum hours specified.',
-        assessmentRequirement: 'Portfolio review by local superintendent two or three times per year (varies by county).',
-        recordkeepingRequirement: 'Maintain a portfolio of materials used and work samples.',
+        instructionRequirement: 'Regular, thorough instruction on a regular basis during the school year, long enough to carry out the program. No minimum hours or days are set.',
+        assessmentRequirement: 'The local school system reviews the portfolio at the end of each semester at a mutually agreeable time and place, with no more than three reviews per school year. Standardized testing is optional on request.',
+        recordkeepingRequirement: 'Maintain a portfolio of instructional materials, reading materials, and samples of the child\'s work, such as writing, worksheets, workbooks, creative materials, and tests.',
         teacherQualifications: 'No specific qualifications required.'
       },
       {
-        name: 'Church-Exempt School',
-        description: 'Enroll in a church-exempt school that offers a home instruction program.',
-        noticeRequirement: 'Program provides notification on behalf of families.',
-        assessmentRequirement: 'No portfolio review required.',
+        name: 'Supervised by a Church School or Approved Nonpublic School',
+        description: 'Homeschool under the supervision of a school operated by a bona fide church organization or a nonpublic school approved by the State Board of Education (COMAR 13A.10.01.05).',
+        noticeRequirement: 'Submit the state home instruction form to the local superintendent at least 15 days before starting. The supervising school reports enrollment to the superintendent each year.',
+        assessmentRequirement: 'No local school system portfolio review. The supervising school provides materials and parent conferences, or an assigned teacher who marks papers and grades tests.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'Notify local superintendent at least 15 days before beginning homeschool.',
+    noticeRequirement: 'Notify the local superintendent at least 15 days before starting, then verify continuation each year before the school year begins.',
     subjects: ['English', 'Mathematics', 'Science', 'Social Studies', 'Art', 'Music', 'Health', 'Physical Education'],
-    instructionRequirement: 'Regular and thorough instruction during the school year.',
-    assessmentRequirement: 'Portfolio review two or three times per year by local superintendent (varies by county).',
+    instructionRequirement: 'Regular, thorough instruction during the school year. No minimum hours or days are set.',
+    assessmentRequirement: 'Portfolio review by the local school system, usually at the end of each semester and no more than three times per school year, unless supervised by a church school or approved nonpublic school.',
     recordkeepingRequirement: 'Maintain a portfolio of instructional materials and work samples.',
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'COMAR 13A.10.01 (Code of Maryland Regulations)',
-        url: 'https://dsd.maryland.gov/regulations/Pages/13A.10.01.01.aspx',
-        description: 'Maryland home instruction regulations'
+        title: 'COMAR 13A.10.01.01 Home Instruction Program',
+        url: 'https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01',
+        description: 'Maryland home instruction regulation: notice, subjects, portfolio, and reviews'
+      },
+      {
+        title: 'COMAR 13A.10.01.05 Home Instruction Under Supervision',
+        url: 'https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05',
+        description: 'Maryland regulation for church school and approved nonpublic school supervision'
       },
       {
         title: 'Maryland State Department of Education Homeschooling',
@@ -998,9 +1003,9 @@ const states: StateRequirement[] = [
     teacherQualifications: 'No specific qualifications required.',
     sources: [
       {
-        title: 'Mississippi Department of Education Home School',
-        url: 'https://mdek12.org/ocsa/home-school/',
-        description: 'Mississippi compulsory attendance and home school enrollment information (MS Code § 37-13-91)'
+        title: 'Mississippi Code Section 37-13-91',
+        url: 'https://www.lexisnexis.com/hottopics/mscode/',
+        description: 'Free public access to the Mississippi Code through LexisNexis (compulsory attendance and home instruction)'
       },
       {
         title: 'Mississippi Department of Education Home Schooling',
@@ -1073,13 +1078,13 @@ const states: StateRequirement[] = [
     sources: [
       {
         title: 'Montana Code Annotated Section 20-5-109',
-        url: 'https://leg.mt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html',
+        url: 'https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html',
         description: 'Montana home school statute'
       },
       {
-        title: 'Montana Office of Public Instruction Home Schools',
-        url: 'https://opi.mt.gov/Families-Students/Home-School',
-        description: 'Official state education department homeschool page'
+        title: 'Montana Code Annotated Section 20-5-111',
+        url: 'https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0110/0200-0050-0010-0110.html',
+        description: 'Montana nonpublic and home school requirements'
       }
     ],
     lastReviewed: '2026-11-29'
@@ -1089,24 +1094,25 @@ const states: StateRequirement[] = [
     slug: 'nebraska',
     abbreviation: 'NE',
     regulatoryLevel: 'low',
-    summary: 'Nebraska requires parents to file an annual notification with the Nebraska Department of Education. There are no curriculum approval, testing, or teacher qualification requirements.',
+    summary: 'Nebraska requires parents to file a Statement of Election and Assurances with the Nebraska Department of Education by July 15 each year to operate an exempt (home) school. There is no testing, curriculum approval, or teaching certificate requirement, but people who teach or monitor instruction must not have certain felony convictions.',
     legalOptions: [
       {
         name: 'Exempt School (Home School)',
-        description: 'Parents operate a home school as an exempt school.',
-        noticeRequirement: 'File Form A (acknowledgment of requirements) with the Nebraska Department of Education by August 1 each year.',
+        description: 'Parents operate a home school as an exempt school, which Nebraska treats as a private school that is not state approved or accredited.',
+        noticeRequirement: 'File the Statement of Election and Assurances with the Nebraska Department of Education, online or by mail, by July 15 each year. Families who move to Nebraska or leave an approved or accredited school after July 15 file when they begin (Rule 13).',
         subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Health'],
-        instructionRequirement: 'At least 1,032 hours for elementary grades and 1,080 hours for high school per year.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
-        teacherQualifications: 'No specific qualifications required.'
+        instructionRequirement: 'At least 1,032 hours per year for elementary grades (K to 8) and 1,080 hours per year for secondary grades (9 to 12). Hours may be prorated for a mid-year start.',
+        recordkeepingRequirement: 'No state-mandated recordkeeping. The Department advises keeping attendance records and a transcript, and immunization records or an exemption should be kept on file.',
+        teacherQualifications: 'No teaching certificate or diploma required. Since July 18, 2026, people providing or monitoring instruction must not have been convicted of certain felony offenses listed in section 79-1601.'
       }
     ],
-    noticeRequirement: 'File Form A with the Nebraska Department of Education by August 1 annually.',
+    noticeRequirement: 'File the Statement of Election and Assurances with the Nebraska Department of Education by July 15 each year.',
     subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Health'],
-    instructionRequirement: '1,032 hours for elementary; 1,080 hours for high school per year.',
+    instructionRequirement: '1,032 hours per year for elementary grades (K to 8); 1,080 hours per year for secondary grades (9 to 12).',
     assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
-    teacherQualifications: 'No specific qualifications required.',
+    recordkeepingRequirement: 'No state-mandated recordkeeping. Keeping attendance, transcript, and immunization records is advised.',
+    teacherQualifications: 'No teaching certificate or diploma required. Instructors must not have certain felony convictions (section 79-1601, effective July 18, 2026).',
+    additionalNotes: 'The Department of Education no longer collects curriculum information (LB 1027, 2024). Rule 13 governing exempt schools took effect June 28, 2026.',
     sources: [
       {
         title: 'Nebraska Revised Statute 79-1601',
@@ -1114,9 +1120,9 @@ const states: StateRequirement[] = [
         description: 'Nebraska exempt school statute'
       },
       {
-        title: 'Nebraska Department of Education Exempt Schools (Home Schools)',
-        url: 'https://www.education.ne.gov/fos/home-schools/',
-        description: 'Official state education department homeschool page'
+        title: 'Nebraska Department of Education Exempt School (Home School) Program',
+        url: 'https://www.education.ne.gov/fos/exempt-schools/',
+        description: 'Official filing instructions, forms, Rule 13, and frequently asked questions'
       }
     ],
     lastReviewed: '2026-11-29'
@@ -1162,33 +1168,27 @@ const states: StateRequirement[] = [
     state: 'New Hampshire',
     slug: 'new-hampshire',
     abbreviation: 'NH',
-    regulatoryLevel: 'moderate',
-    summary: 'New Hampshire requires parents to notify the state or participate in a homeschool program. Parents must provide instruction in required subjects and submit annual evaluation results.',
+    regulatoryLevel: 'low',
+    summary: 'Since July 1, 2026, New Hampshire no longer requires home education notices, subjects, records, or annual evaluations. An optional declaration is needed only when withdrawing a child from public school or to use public school courses and programs.',
     legalOptions: [
       {
         name: 'Home Education',
-        description: 'Parents provide home education with notification and evaluation requirements.',
-        noticeRequirement: 'File notice of intent with the resident district superintendent, New Hampshire Department of Education, or a participating nonpublic school within 5 business days of starting homeschool.',
-        subjects: ['Science', 'Mathematics', 'Language', 'Government', 'History', 'Health', 'Reading', 'Writing', 'Spelling', 'U.S. and New Hampshire Constitutions', 'Art and Music'],
-        instructionRequirement: 'No minimum hours or days specified.',
-        assessmentRequirement: 'Annual evaluation required. Options include standardized testing, portfolio review by certified teacher, or other methods.',
-        recordkeepingRequirement: 'Maintain records of instruction and evaluation results.',
+        description: 'Parents direct their child\'s education at home under RSA 193-A.',
+        noticeRequirement: 'No notice required. An optional declaration of home education is required only when withdrawing from a public school or to access public school courses and programs (RSA 193-A:3).',
+        subjects: ['No specific subjects required by state law.'],
+        instructionRequirement: 'No minimum hours or days. Dates and hours do not need to match the district calendar.',
+        assessmentRequirement: 'No evaluation or testing required.',
+        recordkeepingRequirement: 'No records required.',
         teacherQualifications: 'No specific qualifications required.'
-      },
-      {
-        name: 'Participating Nonpublic School',
-        description: 'Enroll in a participating nonpublic school that oversees home education.',
-        noticeRequirement: 'Program provides notification on behalf of families.',
-        assessmentRequirement: 'Follows program requirements.',
-        teacherQualifications: 'Follows program requirements.'
       }
     ],
-    noticeRequirement: 'File notice within 5 business days of starting homeschool.',
-    subjects: ['Science', 'Mathematics', 'Language', 'Government', 'History', 'Health', 'Reading', 'Writing', 'Spelling', 'U.S. and NH Constitutions', 'Art and Music'],
+    noticeRequirement: 'No notice required. A declaration is needed only when withdrawing from public school or to access public school programs.',
+    subjects: ['No specific subjects required by state law.'],
     instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'Annual evaluation required through approved methods.',
-    recordkeepingRequirement: 'Maintain records of instruction and evaluation results.',
+    assessmentRequirement: 'No evaluation or testing required (annual evaluation repealed July 1, 2026).',
+    recordkeepingRequirement: 'No records required.',
     teacherQualifications: 'No specific qualifications required.',
+    additionalNotes: 'HB 1268 (2026) repealed the notice, subject, record, and annual evaluation requirements effective July 1, 2026. Parents may file an optional certificate of completion with the Department of Education.',
     sources: [
       {
         title: 'New Hampshire RSA 193-A',
@@ -1197,13 +1197,11 @@ const states: StateRequirement[] = [
       },
       {
         title: 'New Hampshire Department of Education Home Education',
-        url: 'https://www.education.nh.gov/partners/education-outside-public-school/home-education',
-        description: 'Official state education department homeschool page'
+        url: 'https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education',
+        description: 'Official state education department home education page'
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications'],
-    additionalNotes: 'Major 2026 law changes (effective July 1, 2026) repealed most oversight requirements including annual evaluation (RSA 193-A:6).'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'New Jersey',
@@ -1236,7 +1234,7 @@ const states: StateRequirement[] = [
       },
       {
         title: 'New Jersey Department of Education Homeschooling',
-        url: 'https://www.nj.gov/education/families/homeschool/',
+        url: 'https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml',
         description: 'Official state education department homeschool FAQ'
       }
     ],
@@ -1248,34 +1246,34 @@ const states: StateRequirement[] = [
     slug: 'new-mexico',
     abbreviation: 'NM',
     regulatoryLevel: 'low',
-    summary: 'New Mexico requires parents to file a notice of intent within 30 days of establishing a home school. There are no curriculum approval, testing, or teacher qualification requirements.',
+    summary: 'New Mexico requires parents to register a home school with the Public Education Department within 30 days of starting and by August 1 each year after. Instruction must cover five core subjects and be given by someone with at least a high school diploma or equivalent. There is no testing requirement.',
     legalOptions: [
       {
         name: 'Home School',
-        description: 'Parents operate a home school with minimal state oversight.',
-        noticeRequirement: 'File notice of intent with the New Mexico Public Education Department within 30 days of establishing a home school.',
+        description: 'Parents operate a home study program with minimal state oversight.',
+        noticeRequirement: 'Register with the New Mexico Public Education Department, online or with the paper form, within 30 days of establishing the home school, then renew by August 1 each following year.',
         subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science'],
-        instructionRequirement: 'At least 180 days per year.',
-        recordkeepingRequirement: 'Maintain attendance records. Keep standardized test scores on file.',
-        teacherQualifications: 'No specific qualifications required.'
+        instructionRequirement: 'No minimum days or hours are set in the home school statute.',
+        recordkeepingRequirement: 'Maintain each student\'s immunization records or a waiver.',
+        teacherQualifications: 'The person providing instruction must have at least a high school diploma or its equivalent.'
       }
     ],
-    noticeRequirement: 'File notice of intent with the PED within 30 days of establishing a home school.',
+    noticeRequirement: 'Register with the Public Education Department within 30 days of establishing the home school and by August 1 each year after.',
     subjects: ['Reading', 'Language Arts', 'Mathematics', 'Social Studies', 'Science'],
-    instructionRequirement: 'At least 180 days per year.',
-    assessmentRequirement: 'No standardized testing required by law.',
-    recordkeepingRequirement: 'Maintain attendance records.',
-    teacherQualifications: 'No specific qualifications required.',
+    instructionRequirement: 'No minimum days or hours specified for home schools.',
+    assessmentRequirement: 'No standardized testing required.',
+    recordkeepingRequirement: 'Maintain immunization records or a waiver for each student.',
+    teacherQualifications: 'High school diploma or equivalent required for the instructor.',
     sources: [
       {
-        title: 'New Mexico Statutes Section 22-1-2.1',
+        title: 'New Mexico Statutes Sections 22-1-2 and 22-1-2.1',
         url: 'https://nmonesource.com/nmos/nmsa/en/item/4368/index.do#!fragment/zoupio-_Toc140503526/BQCwhgziBcwMYgK4DsDWszIQewE4BUBTADwBdoAvbRABwEtsBaAfX2zgEYAWABgFYATABoA2YQEoANMmylCEAIqJCuAJ7QA5BskQARtmzYluAIZQmSMsCik5PAOTYExOvT2uARuoBy7K1r5EEMhShAAKCMYIOsbmVhB2jkJunt6+AUHBoQQJWqIQ4QjRJuaWCLYOTvH5fsquGjmxCeQAyqgA1kQANgDCgfEAsmShxJHRsQIywfnuhZklWiOBSqgAssgAIjAA4qtQSBubAHRa+5T2cCBgpBR02HcQAArGOMjGEISkEERaKABmYlOqAAHtRCNREN4oAtEv5AuJWME-g5KABHOAAVyw-mEzzmEEQ7AYCGYRBgTGQYMQiOhsOwGPmzjJiL0LHRADkMBhUNQsCh+EiAFqomAYxlgRnE5nIEDOcDw7DSTRaWJnXxYfEOJjojFY-xqLQ0rmUPH8gVIFjE0mIclUvQ82Aa9Gc4Wi8U6kVS-jStQAGT+a0AJsrIMoQNT0dU5XhFfiIAA',
-        description: 'New Mexico home school statute'
+        description: 'New Mexico home school definition and requirements'
       },
       {
-        title: 'New Mexico Public Education Department Home Schools',
-        url: 'https://webnew.ped.state.nm.us/families/home-schools/',
-        description: 'Official state education department homeschool page'
+        title: 'New Mexico Public Education Department Home Schooling',
+        url: 'https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/',
+        description: 'Official state education department homeschool page and registration'
       }
     ],
     lastReviewed: '2026-11-29'
@@ -1395,7 +1393,7 @@ const states: StateRequirement[] = [
       },
       {
         title: 'North Dakota Department of Public Instruction Home Education',
-        url: 'https://www.nd.gov/dpi/families/home-education',
+        url: 'https://www.nd.gov/dpi/familiescommunity/families/home-education',
         description: 'Official state education department homeschool page'
       }
     ],
@@ -1465,12 +1463,12 @@ const states: StateRequirement[] = [
     sources: [
       {
         title: 'Oklahoma Statutes Title 70 Section 10-105',
-        url: 'https://oklahoma.gov/content/dam/ok/en/sde/documents/school-choice/home-school/Oklahoma%20Homeschool%20Laws.pdf',
+        url: 'https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=90120',
         description: 'Oklahoma compulsory education statute'
       },
       {
         title: 'Oklahoma State Department of Education Home School',
-        url: 'https://oklahoma.gov/education/services/school-choice/home-school.html',
+        url: 'https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html',
         description: 'Official state education department homeschool page'
       }
     ],
@@ -1510,7 +1508,7 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Oregon Department of Education Home Schooling',
-        url: 'https://www.oregon.gov/ode/students-and-family/Pages/Homeschooling.aspx',
+        url: 'https://www.oregon.gov/ode/learning-options/homeschool/pages/default.aspx',
         description: 'Official state education department homeschool page'
       }
     ],
@@ -1651,7 +1649,7 @@ const states: StateRequirement[] = [
       },
       {
         title: 'South Carolina Department of Education Homeschooling',
-        url: 'https://ed.sc.gov/educators/certification/homeschool/',
+        url: 'https://ed.sc.gov/districts-schools/state-accountability/home-schooling/',
         description: 'Official state education department homeschool page'
       }
     ],
@@ -1750,9 +1748,9 @@ const states: StateRequirement[] = [
         description: 'Tennessee home school information and requirements (Tenn. Code Ann. § 49-6-3050)'
       },
       {
-        title: 'Tennessee Department of Education Home Schooling',
-        url: 'https://www.tn.gov/education/families/school-options/homeschool.html',
-        description: 'Official state education department homeschool page'
+        title: 'Tennessee Code Section 49-6-3050',
+        url: 'https://www.lexisnexis.com/hottopics/tncode',
+        description: 'Free public access to the Tennessee Code through LexisNexis (home school requirements)'
       }
     ],
     lastReviewed: '2026-11-29'
@@ -1801,39 +1799,33 @@ const states: StateRequirement[] = [
     slug: 'utah',
     abbreviation: 'UT',
     regulatoryLevel: 'low',
-    summary: 'Utah requires parents to file an affidavit with the local school board and provide instruction in required subjects. There are no testing, approval, or teacher qualification requirements.',
+    summary: 'Utah requires only a one-time notification to the local school board when a parent withdraws a child from school or chooses not to enroll. State law bars districts from requiring records, instructor credentials, facility inspections, or testing.',
     legalOptions: [
       {
         name: 'Home School',
-        description: 'Parents provide home instruction with minimal state oversight.',
-        noticeRequirement: 'File an affidavit with the local school board by the beginning of the school year or when withdrawing from school.',
-        subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Arts', 'Health', 'Computer Literacy', 'Vocational Education (optional)'],
-        instructionRequirement: 'No minimum hours or days specified.',
-        recordkeepingRequirement: 'No state-mandated recordkeeping.',
-        teacherQualifications: 'No specific qualifications required.'
+        description: 'Parents are solely responsible for instructional materials, schedule, method, and evaluation.',
+        noticeRequirement: 'Give a one-time initial notification, which may be a letter of intent, to the local school board of the district of residence when withdrawing a child or choosing not to enroll. The board must acknowledge it within 30 days. Families who notified on or before May 7, 2025, including through the former affidavit, do not need to notify again.',
+        subjects: ['No specific subjects required by state law.'],
+        instructionRequirement: 'No minimum hours or days. Parents decide the time, place, and method of instruction.',
+        recordkeepingRequirement: 'Districts may not require records of instruction or attendance.',
+        teacherQualifications: 'Districts may not require credentials for people providing home school instruction.'
       }
     ],
-    noticeRequirement: 'File affidavit with local school board.',
-    subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Arts', 'Health', 'Computer Literacy'],
+    noticeRequirement: 'One-time initial notification to the local school board when withdrawing a child or choosing not to enroll.',
+    subjects: ['No specific subjects required by state law.'],
     instructionRequirement: 'No minimum hours or days specified.',
-    assessmentRequirement: 'No testing or assessment required.',
-    recordkeepingRequirement: 'No state-mandated recordkeeping.',
-    teacherQualifications: 'No specific qualifications required.',
+    assessmentRequirement: 'Parents evaluate their own instruction. Districts may not require standardized or other testing.',
+    recordkeepingRequirement: 'Districts may not require records of instruction or attendance.',
+    teacherQualifications: 'Districts may not require instructor credentials.',
+    additionalNotes: 'Utah Code 53G-6-204 (as amended in 2025) replaced the annual affidavit with a one-time notification and prohibits districts from requiring attendance records, instructor credentials, facility inspections, or testing. On request, the local school board must share recommended grade level knowledge and skills.',
     sources: [
       {
         title: 'Utah Code Section 53G-6-204',
         url: 'https://le.utah.gov/xcode/Title53G/Chapter6/53G-6-S204.html',
-        description: 'Utah home schooling statute'
-      },
-      {
-        title: 'Utah State Board of Education Home Schooling',
-        url: 'https://www.schools.utah.gov/schoolchoice/homeschool/',
-        description: 'Official state education department homeschool page'
+        description: 'Utah home school statute (effective May 7, 2025)'
       }
     ],
-    lastReviewed: '2026-11-29',
-    unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications'],
-    additionalNotes: 'Utah § 53G-6-204 explicitly prohibits districts from requiring attendance records, instructor credentials, facility inspections, or standardized testing.'
+    lastReviewed: '2026-11-29'
   },
   {
     state: 'Vermont',
@@ -1912,7 +1904,7 @@ const states: StateRequirement[] = [
       },
       {
         title: 'Virginia Department of Education Home Instruction',
-        url: 'https://www.doe.virginia.gov/parents-students/home-instruction',
+        url: 'https://www.doe.virginia.gov/parents-students/for-parents/home-instruction',
         description: 'Official state education department homeschool page'
       }
     ],
@@ -1993,7 +1985,7 @@ const states: StateRequirement[] = [
       },
       {
         title: 'West Virginia Department of Education Home School',
-        url: 'https://wvde.us/families/homeschool/',
+        url: 'https://wvde.us/academics/school-choice/homeschool-state-code',
         description: 'Official state education department homeschool page'
       }
     ],

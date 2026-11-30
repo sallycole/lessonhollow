@@ -31,7 +31,7 @@ This document records the verification of each state's homeschool requirements a
 | Connecticut | ✅ portal.ct.gov | ✅ cga.ct.gov | Subjects | Notice, Hours, Testing, Records |
 | Delaware | ✅ education.delaware.gov | ✅ delcode.delaware.gov | Notice, Records | Subjects, Hours, Testing |
 | Florida | ✅ fldoe.org | ✅ leg.state.fl.us | Notice, Testing, Records | Subjects, Hours |
-| Georgia | ✅ gadoe.org | 🔗 Referenced (O.C.G.A.) | Notice, Subjects, Hours, Testing, Records, Teacher | None |
+| Georgia | ✅ gadoe.org | ✅ lexisnexis.com/hottopics/gacode (free public access) | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | Hawaii | ✅ hawaiipublicschools.org | ✅ capitol.hawaii.gov | Notice, Subjects, Testing, Records | Hours |
 | Idaho | ✅ sde.idaho.gov | ✅ legislature.idaho.gov | All (minimal requirements) | None |
 | Illinois | ✅ isbe.net | ✅ ilga.gov | Subjects | Notice, Hours, Testing, Records |
@@ -41,18 +41,18 @@ This document records the verification of each state's homeschool requirements a
 | Kentucky | ✅ education.ky.gov | ✅ apps.legislature.ky.gov | Notice, Hours, Records | Subjects, Teacher, Testing |
 | Louisiana | ✅ doe.louisiana.gov | ✅ legis.la.gov | Notice, Subjects, Testing, Records | Hours, Teacher |
 | Maine | ✅ maine.gov/doe | ✅ legislature.maine.gov | Notice, Subjects, Hours, Testing, Records | Teacher |
-| Maryland | ✅ msde.maryland.gov | ✅ regs.maryland.gov | Notice, Subjects, Records, Testing | Hours, Teacher |
+| Maryland | ✅ msde.maryland.gov | ✅ regs.maryland.gov (COMAR 13A.10.01.01 and .05) | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | Massachusetts | ✅ doe.mass.edu | ✅ malegislature.gov | Notice (advance approval) | All others (district-specific) |
 | Michigan | ✅ michigan.gov/mde | ✅ legislature.mi.gov | Subjects | Notice, Hours, Testing, Records, Teacher |
 | Minnesota | ⚠️ education.mn.gov (403) | ✅ revisor.mn.gov | Notice, Subjects, Testing, Teacher, Records | Hours |
-| Mississippi | ✅ mdek12.org | 🔗 Referenced (MS Code) | Notice | Subjects, Hours, Testing, Records, Teacher |
+| Mississippi | ✅ mdek12.org | ✅ lexisnexis.com/hottopics/mscode (free public access) | Notice | Subjects, Hours, Testing, Records, Teacher |
 | Missouri | ⚠️ dese.mo.gov (timeout) | ✅ revisor.mo.gov | Subjects, Hours, Records | Notice, Testing, Teacher |
-| Montana | ⚠️ opi.mt.gov (partial) | ✅ mca.legmt.gov | Notice, Subjects, Hours, Records | Testing, Teacher |
-| Nebraska | ✅ education.ne.gov | ✅ nebraskalegislature.gov | Notice, Subjects, Hours, Teacher | Testing, Records |
+| Montana | ✅ mca.legmt.gov 20-5-111 (OPI page removed) | ✅ mca.legmt.gov 20-5-109 | Notice, Subjects, Hours, Records | Testing, Teacher |
+| Nebraska | ✅ education.ne.gov/fos/exempt-schools | ✅ nebraskalegislature.gov | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | Nevada | ✅ doe.nv.gov | ✅ leg.state.nv.us | Notice, Subjects | Hours, Testing, Records, Teacher |
-| New Hampshire | ⚠️ education.nh.gov (403) | ✅ gc.nh.gov | Notice (optional) | Most requirements repealed 2026 |
+| New Hampshire | ✅ education.nh.gov (new URL) | ✅ gencourt.state.nh.us | Notice, Subjects, Hours, Testing, Records, Teacher (all repealed or optional as of July 1, 2026) | None |
 | New Jersey | ✅ nj.gov/education | ⚠️ Gateway search | Equivalent instruction | Hours, Testing, Records, Teacher |
-| New Mexico | ✅ web.ped.nm.gov | ✅ nmonesource.com | Notice, Subjects, Teacher, Records | Hours, Testing |
+| New Mexico | ✅ web.ped.nm.gov | ✅ nmonesource.com | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | New York | ✅ nysed.gov | ✅ nysenate.gov | Notice, Subjects, Testing, Records | Hours, Teacher |
 | North Carolina | ✅ doa.nc.gov/dnpe | ✅ ncleg.gov | Notice, Hours, Testing, Records, Teacher | Subjects (parent determines) |
 | North Dakota | ✅ nd.gov/dpi | ✅ ndlegis.gov | Notice, Subjects, Hours, Testing, Records, Teacher | None |
@@ -63,9 +63,9 @@ This document records the verification of each state's homeschool requirements a
 | Rhode Island | ✅ ride.ri.gov | ✅ rilegislature.gov | Notice, Subjects, Hours, Records | Testing (district-specific) |
 | South Carolina | ✅ ed.sc.gov | ✅ scstatehouse.gov | Notice, Subjects, Hours, Testing, Records, Teacher | None (Option 1) |
 | South Dakota | ✅ doe.sd.gov | ✅ sdlegislature.gov | Notice, Subjects | Hours, Testing, Records, Teacher |
-| Tennessee | ✅ tn.gov/education | 🔗 Referenced (TCA) | Notice, Subjects, Hours, Testing, Records, Teacher | None |
+| Tennessee | ✅ tn.gov/education | ✅ lexisnexis.com/hottopics/tncode (free public access) | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | Texas | ✅ tea.texas.gov | ✅ statutes.capitol.texas | Subjects | Notice, Hours, Testing, Records, Teacher |
-| Utah | ✅ schools.utah.gov | ✅ le.utah.gov | Notice | Subjects, Hours, Testing, Records, Teacher |
+| Utah | Statute only (USBE homeschool page removed) | ✅ le.utah.gov | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | Vermont | ✅ education.vermont.gov | ✅ legislature.vermont.gov | Notice, Subjects, Hours, Testing, Records | Teacher |
 | Virginia | ✅ doe.virginia.gov | ✅ law.lis.virginia.gov | Notice, Subjects, Testing, Teacher | Hours, Records |
 | Washington | ✅ ospi.k12.wa.us | ✅ app.leg.wa.gov | Notice, Subjects, Hours, Testing, Records, Teacher | None |
@@ -470,18 +470,21 @@ This document records the verification of each state's homeschool requirements a
 **URLs Checked:**
 | Source | URL | Status |
 |--------|-----|--------|
-| Education Dept | https://msde.maryland.gov/academics-0/home-instruction/home-instruction-faqs | 🔗 HTTP 200 |
-| Statute/Regulation | https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01 (COMAR 13A.10.01) | 🔗 HTTP 200 |
+| Education Dept | https://msde.maryland.gov/academics-0/home-instruction | 🔗 HTTP 200 |
+| Regulation | https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01 | 🔗 HTTP 200 |
+| Regulation | https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05 | 🔗 HTTP 200 |
 
-**Field Verification:**
+**Field Verification (rechecked by hand against COMAR on 2026-11-29):**
 | Field | Status | Citation |
 |-------|--------|----------|
-| Notice | ✅ | Consent form required 15 days before starting |
-| Subjects | ✅ | English, math, science, social studies, art, music, health, PE |
-| Hours | ⚠️ | Not specifically defined ("regular basis" and "sufficient duration") |
-| Assessment | ✅ | Portfolio review (up to 3 per year) |
-| Records | ✅ | Portfolio required |
-| Teacher | ⚠️ | None required |
+| Notice | ✅ | .01B: state form to local superintendent at least 15 days before starting; annual verification before each school year |
+| Subjects | ✅ | .01C(1)(b): English, mathematics, science, social studies, art, music, health, physical education |
+| Hours | ✅ | .01C(1)(c): regular basis, sufficient duration; no minimum hours or days |
+| Assessment | ✅ | .01D(1)(c) and .01E: portfolio review at end of each semester, no more than three reviews per year; .02 testing optional on request |
+| Records | ✅ | .01D(1): portfolio of instructional materials and work samples |
+| Teacher | ✅ | No qualification in regulation |
+
+**Changes:** The previous text said reviews happen "two or three times per year (varies by county)". The regulation says reviews happen at the end of each semester with a cap of three per year, and .01F bars local systems from adding requirements. The second option was renamed to cover both church school and state approved nonpublic school supervision (.05), and the old dsd.maryland.gov link (404) was replaced.
 
 ---
 
@@ -616,18 +619,20 @@ This document records the verification of each state's homeschool requirements a
 **URLs Checked:**
 | Source | URL | Status |
 |--------|-----|--------|
-| Education Dept | https://www.education.ne.gov/fos/exempt-schools/ | 🔗 HTTP 200 |
-| Statute | https://www.nebraskalegislature.gov/laws/statutes.php?statute=79-1601 | 🔗 HTTP 200 |
+| Education Dept | https://www.education.ne.gov/fos/exempt-schools/ | 🔗 HTTP 200 (server occasionally returns a temporary 503 or 504) |
+| Statute | https://nebraskalegislature.gov/laws/statutes.php?statute=79-1601 | 🔗 HTTP 200 |
 
-**Field Verification:**
+**Field Verification (rechecked by hand against the Department page and the 2026/27 FAQ, current as of June 3, 2026):**
 | Field | Status | Citation |
 |-------|--------|----------|
-| Notice | ✅ | Form A by July 15 |
-| Subjects | ✅ | Language arts, math, science, social studies, health |
-| Hours | ✅ | 1,032 elementary/1,080 secondary |
-| Assessment | ⚠️ | Not required |
-| Records | ⚠️ | Specific requirements removed in 2026 revisions |
-| Teacher | ✅ | None specified beyond parental election |
+| Notice | ✅ | FAQ D1: Statement of Election and Assurances due July 15 each year (Rule 13, effective June 28, 2026) |
+| Subjects | ✅ | Language arts, mathematics, science, social studies, health |
+| Hours | ✅ | 1,032 elementary (K to 8) and 1,080 secondary (9 to 12); prorated mid-year |
+| Assessment | ✅ | FAQ F4: testing not required |
+| Records | ✅ | FAQ D22: not required by rule; attendance and transcript advised; immunization record kept by the school |
+| Teacher | ✅ | No certificate; 79-1601(5)(b) bars instructors with certain felony convictions (effective July 18, 2026) |
+
+**Changes:** The deadline was wrong (said "Form A by August 1"; correct is the Statement of Election and Assurances by July 15). Added the 2026 felony conviction rule for instructors and the advisory recordkeeping guidance. Department link moved from /fos/home-schools/ (404) to /fos/exempt-schools/.
 
 ---
 
@@ -656,20 +661,20 @@ This document records the verification of each state's homeschool requirements a
 **URLs Checked:**
 | Source | URL | Status |
 |--------|-----|--------|
-| Education Dept | https://www.education.nh.gov/education-pathways/home-education/home-education-rules-and-regulations | ⚠️ HTTP 403 |
-| Statute | https://gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm | 🔗 HTTP 200 |
+| Education Dept | https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education | 🔗 HTTP 200 |
+| Statute | https://www.gencourt.state.nh.us/rsa/html/xv/193-a/193-a-mrg.htm | 🔗 HTTP 200 |
 
-**Field Verification:**
+**Field Verification (rechecked by hand against RSA 193-A as amended by HB 1268, effective July 1, 2026):**
 | Field | Status | Citation |
 |-------|--------|----------|
-| Notice | ✅ | Optional, except when withdrawing from public school |
-| Subjects | ⚠️ | Not specified in current law |
-| Hours | ⚠️ | Not required to match district |
-| Assessment | ⚠️ | Repealed July 1, 2026 (RSA 193-A:6) |
-| Records | ⚠️ | Not required |
-| Teacher | ⚠️ | Not required |
+| Notice | ✅ | 193-A:3: optional declaration, required only on withdrawal from public school or to access public school programs |
+| Subjects | ✅ | No subject list in current law |
+| Hours | ✅ | 193-A:4 III: dates and hours need not match the district calendar |
+| Assessment | ✅ | 193-A:6 repealed July 1, 2026 |
+| Records | ✅ | None required |
+| Teacher | ✅ | None required |
 
-**Notes:** Major 2026 law changes repealed most oversight requirements.
+**Changes:** The data still described the pre-2026 law (notice within 5 business days, subject list, annual evaluation). It now reflects current law, the regulatory level changed from moderate to low, the participating nonpublic school option was removed, and the unverified flags were cleared. The old Department link returned 404 behind a 403.
 
 ---
 
@@ -701,17 +706,19 @@ This document records the verification of each state's homeschool requirements a
 | Source | URL | Status |
 |--------|-----|--------|
 | Education Dept | https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/ | 🔗 HTTP 200 |
-| Statute | https://nmonesource.com/nmos/nmsa/en/4368/1/document.do (Section 22-1-2.1) | 🔗 HTTP 200 |
+| Statute | https://nmonesource.com/nmos/nmsa/en/item/4368/index.do (Sections 22-1-2 and 22-1-2.1) | 🔗 HTTP 200 |
 
-**Field Verification:**
+**Field Verification (rechecked by hand against the PED page and its notification form, which quote the statutes):**
 | Field | Status | Citation |
 |-------|--------|----------|
-| Notice | ✅ | Within 30 days of establishment, then by August 1 annually |
-| Subjects | ✅ | Reading, language arts, mathematics, social studies, science |
-| Hours | ⚠️ | Not specified in statute for homeschools |
-| Assessment | ⚠️ | Not required |
-| Records | ✅ | Immunization records or waiver |
-| Teacher | ✅ | High school diploma or equivalent required |
+| Notice | ✅ | 22-1-2.1(A): register within 30 days of establishment, then by August 1 each year |
+| Subjects | ✅ | 22-1-2(E): reading, language arts, mathematics, social studies, science |
+| Hours | ✅ | No days or hours set in the home school statute |
+| Assessment | ✅ | Testing requirement repealed in 2001 |
+| Records | ✅ | 22-1-2.1(B): immunization records or waiver |
+| Teacher | ✅ | 22-1-2.1(C): high school diploma or equivalent |
+
+**Changes:** The data previously said 180 days, attendance records, and no teacher qualifications. All three were wrong and are corrected. The webnew.ped.state.nm.us addresses (including the one suggested in the earlier fixes list) do not respond from any network tested, so the current web.ped.nm.gov page is used instead.
 
 ---
 
@@ -966,20 +973,20 @@ This document records the verification of each state's homeschool requirements a
 **URLs Checked:**
 | Source | URL | Status |
 |--------|-----|--------|
-| Education Dept | https://schools.utah.gov/policy/_policy_/_resources_/_papersofinterest_/FrequentlyAskedQuestionsHomeSchool.pdf | 🔗 HTTP 200 |
-| Statute | https://le.utah.gov/xcode/Title53G/Chapter6/C53G-6-S204_2025050720250507.pdf | 🔗 HTTP 200 |
+| Statute | https://le.utah.gov/xcode/Title53G/Chapter6/53G-6-S204.html | 🔗 HTTP 200 |
+| Education Dept | (USBE homeschool page removed; link dropped) | n/a |
 
-**Field Verification:**
+**Field Verification (rechecked by hand against Utah Code 53G-6-204, effective May 7, 2025):**
 | Field | Status | Citation |
 |-------|--------|----------|
-| Notice | ✅ | One-time initial notification |
-| Subjects | ⚠️ | Not mandated by state |
-| Hours | ⚠️ | Not mandated by state |
-| Assessment | ⚠️ | Cannot be required by district |
-| Records | ⚠️ | Cannot be required by district |
-| Teacher | ⚠️ | Cannot be required by district |
+| Notice | ✅ | (3) to (5): one-time initial notification to the local school board; board acknowledges within 30 days; earlier affidavits count |
+| Subjects | ✅ | (2)(a): parent solely responsible for materials; no subject list |
+| Hours | ✅ | (2)(a)(ii): parent decides time, place, and method |
+| Assessment | ✅ | (2)(b)(iv): districts may not require testing |
+| Records | ✅ | (2)(b)(i): districts may not require records |
+| Teacher | ✅ | (2)(b)(ii): districts may not require credentials |
 
-**Notes:** Utah § 53G-6-204 explicitly prohibits districts from requiring attendance records, instructor credentials, facility inspections, or standardized testing.
+**Changes:** The data previously described an annual affidavit and a subject list with all other fields flagged unverified. It now matches the 2025 statute and the unverified flags were cleared.
 
 ---
 
@@ -1141,14 +1148,55 @@ Unverified fields have been marked in the data file for the following states usi
 - **Massachusetts**: subjects, instructionRequirement, assessmentRequirement, recordkeepingRequirement, teacherQualifications
 - **Michigan**: noticeRequirement, instructionRequirement, assessmentRequirement, recordkeepingRequirement
 - **Mississippi**: subjects, instructionRequirement, assessmentRequirement, recordkeepingRequirement, teacherQualifications
-- **New Hampshire**: subjects, instructionRequirement, assessmentRequirement, recordkeepingRequirement, teacherQualifications
 - **New Jersey**: instructionRequirement, assessmentRequirement, recordkeepingRequirement, teacherQualifications
 - **Oklahoma**: noticeRequirement, subjects, instructionRequirement, assessmentRequirement, recordkeepingRequirement, teacherQualifications
 - **Texas**: noticeRequirement, instructionRequirement, assessmentRequirement, recordkeepingRequirement, teacherQualifications
-- **Utah**: subjects, instructionRequirement, assessmentRequirement, recordkeepingRequirement, teacherQualifications
 
 Note: States with minimal requirements (like Alaska and Idaho) have all fields verified because "not required" is itself a verifiable status.
 
 ---
+
+## Manual Link and Field Review (2026-11-29)
+
+This section was added after a hand check of every link in `data.ts` with curl (following redirects, browser user agent). Where the detailed tables above list an older URL, this section and `data.ts` are current.
+
+### URL changes
+
+| State | Old URL | New URL | Reason |
+|-------|---------|---------|--------|
+| Alabama | alisondb.legislature.state.al.us/.../Coatoc.htm | alison.legislature.state.al.us/code-of-alabama?section=16-28-3 | Old host no longer resolves |
+| Alaska | akleg.gov/basis/statutes.asp#14.30.010 | akleg.gov/basis/statutes.asp?media=print&secStart=14.30.010&secEnd=14.30.010 | Direct link to the section |
+| Georgia | gadoe.org (duplicate of the department link) | lexisnexis.com/hottopics/gacode | Free public access to the official code |
+| Illinois | ilga.gov/.../ilcs3.asp?ActID=1005&ChapterID=17 | ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K26-1 | Direct link to 105 ILCS 5/26-1 |
+| Kansas | ksde.org/.../non-accredited-private-schools | ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools | 404 |
+| Maryland | dsd.maryland.gov/regulations/Pages/13A.10.01.01.aspx | regs.maryland.gov/us/md/exec/comar/13A.10.01.01 (plus .05) | 404 |
+| Mississippi | mdek12.org (duplicate of the department link) | lexisnexis.com/hottopics/mscode/ | Free public access to the official code |
+| Montana | leg.mt.gov/.../20-5-109 and opi.mt.gov/Families-Students/Home-School | mca.legmt.gov 20-5-109 and 20-5-111 | OPI page 404; statute moved hosts |
+| Nebraska | education.ne.gov/fos/home-schools/ | education.ne.gov/fos/exempt-schools/ | 404 |
+| New Hampshire | education.nh.gov/partners/education-outside-public-school/home-education | education.nh.gov/who-we-are/.../bureau-educational-opportunities/home-education | 404 |
+| New Jersey | nj.gov/education/families/homeschool/ | nj.gov/education/safety/nontraditional/faq_homeschool.shtml | 404 |
+| New Mexico | webnew.ped.state.nm.us/families/home-schools/ | web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/ | Old host does not respond |
+| North Dakota | nd.gov/dpi/families/home-education | nd.gov/dpi/familiescommunity/families/home-education | 404 |
+| Oklahoma | oklahoma.gov/.../Oklahoma%20Homeschool%20Laws.pdf | oscn.net/applications/oscn/DeliverDocument.asp?CiteID=90120 | 404; official 70 O.S. 10-105 text |
+| Oklahoma | oklahoma.gov/education/services/school-choice/home-school.html | oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html | Current page |
+| Oregon | oregon.gov/ode/students-and-family/Pages/Homeschooling.aspx | oregon.gov/ode/learning-options/homeschool/pages/default.aspx | 404 |
+| South Carolina | ed.sc.gov/educators/certification/homeschool/ | ed.sc.gov/districts-schools/state-accountability/home-schooling/ | 404 |
+| Tennessee | tn.gov/education/families/school-options/homeschool.html | lexisnexis.com/hottopics/tncode | 404; home-schooling-in-tn.html kept |
+| Utah | schools.utah.gov/schoolchoice/homeschool/ | (removed) | 404; statute link kept |
+| Virginia | doe.virginia.gov/parents-students/home-instruction | doe.virginia.gov/parents-students/for-parents/home-instruction | 404 (hidden behind a 403 for plain scripts) |
+| West Virginia | wvde.us/families/homeschool/ | wvde.us/academics/school-choice/homeschool-state-code | 404 |
+
+### Field rechecks
+
+Nebraska, Maryland, Utah, New Mexico, and New Hampshire were rechecked by hand against their official pages. See each state's section above for what changed.
+
+### Final link check
+
+Every URL in `data.ts` returns HTTP 200 except these, which are known script-only problems and open normally in a browser:
+
+- Arkansas (dese.ade.arkansas.gov), Connecticut (cga.ct.gov), Illinois (ilga.gov), New York (nysed.gov): servers send an incomplete certificate chain, so curl fails verification; the pages return 200 with verification skipped.
+- Alaska (akleg.gov): Cloudflare returns 526 intermittently.
+- Missouri (dese.mo.gov): the site returns 403 to scripts; the page loads in a browser and through other fetchers.
+- West Virginia (code.wvlegislature.gov): the code site did not respond from any network tested on 2026-11-29; kept as the official source. The wvde.us homeschool state code page is a working backup.
 
 *Last updated: 2026-11-29*
