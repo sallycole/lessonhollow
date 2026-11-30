@@ -717,6 +717,7 @@ const states: StateRequirement[] = [
         name: 'Competent Private Instruction, Option 2 (parent, no license)',
         description: 'Instruction by a parent, guardian, or custodian without a current Iowa teaching license.',
         noticeRequirement: 'No Form A is required unless you choose dual enrollment or optional reporting; then Form A is due September 1.',
+        instructionRequirement: 'At least 148 days a year, with at least 37 days each quarter.',
         assessmentRequirement: 'An annual evaluation applies only with dual enrollment or optional reporting.',
         teacherQualifications: 'No license required.'
       },
@@ -730,7 +731,7 @@ const states: StateRequirement[] = [
     ],
     noticeRequirement: 'Depends on the option. Form A is due September 1 for Competent Private Instruction with a licensed teacher, or with dual enrollment or optional reporting. Other options file nothing routinely.',
     subjects: ['Mathematics', 'Reading and Language Arts', 'Science', 'Social Studies (required for Independent Private Instruction)'],
-    instructionRequirement: 'Competent Private Instruction: at least 148 days a year, with at least 37 days each quarter.',
+    instructionRequirement: 'Competent Private Instruction, Option 1 and Option 2: at least 148 days a year, with at least 37 days each quarter. Independent Private Instruction has no minimum days or hours set by state law.',
     assessmentRequirement: 'An annual evaluation applies only to Competent Private Instruction under Option 2 with dual enrollment or optional reporting.',
     recordkeepingRequirement: 'Not confirmed on a linked official page.',
     teacherQualifications: 'Option 1 uses a licensed practitioner. Option 2 and Independent Private Instruction require no license.',
@@ -1486,7 +1487,7 @@ const states: StateRequirement[] = [
         description: 'Parents provide home instruction under state regulations with detailed reporting.',
         noticeRequirement: 'File a written notice of intent with the local superintendent by July 1 each school year (or within 14 days of starting mid-year). Submit an Individualized Home Instruction Plan (IHIP) within 4 weeks of receiving the district\'s materials, or by August 15, whichever is later.',
         subjects: ['Grades 1 to 6: arithmetic, reading, spelling, writing, the English language, geography, United States history, science, health education, music, visual arts, physical education, and bilingual education or English as a second language where needed', 'Grades 7 and 8: English, history and geography, science, mathematics, physical education, health education, art, music, practical arts, and library skills', 'Grades 9 to 12: English, social studies (including American history, participation in government, and economics), mathematics, science, art or music, health education, physical education, and electives', 'At least once in grades 1 to 8: United States and New York history and the United States and New York constitutions', 'All grades: patriotism and citizenship; health education on alcohol, drug, and tobacco misuse; highway safety and traffic regulation, including bicycle safety; and fire and arson prevention'],
-        instructionRequirement: '900 hours per year for grades 1-6; 990 hours per year for grades 7-12.',
+        instructionRequirement: 'The substantial equivalent of 180 days of instruction each school year, plus 900 hours per year for grades 1 to 6 and 990 hours per year for grades 7 to 12.',
         assessmentRequirement: 'Annual assessment required. Options: standardized test (every other year for grades 4-8, every year for grades 9-12) or alternative evaluation. File quarterly reports and annual assessment with the district.',
         recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
         teacherQualifications: 'Instruction must be given by a competent teacher; no specific credential is required.'
@@ -1494,7 +1495,7 @@ const states: StateRequirement[] = [
     ],
     noticeRequirement: 'File a written notice of intent with the local superintendent by July 1 each school year (or within 14 days of starting mid-year). Submit an Individualized Home Instruction Plan (IHIP) within 4 weeks of receiving the district\'s materials, or by August 15, whichever is later.',
     subjects: ['Grades 1 to 6: arithmetic, reading, spelling, writing, the English language, geography, United States history, science, health education, music, visual arts, physical education, and bilingual education or English as a second language where needed', 'Grades 7 and 8: English, history and geography, science, mathematics, physical education, health education, art, music, practical arts, and library skills', 'Grades 9 to 12: English, social studies (including American history, participation in government, and economics), mathematics, science, art or music, health education, physical education, and electives', 'At least once in grades 1 to 8: United States and New York history and the United States and New York constitutions', 'All grades: patriotism and citizenship; health education on alcohol, drug, and tobacco misuse; highway safety and traffic regulation, including bicycle safety; and fire and arson prevention'],
-    instructionRequirement: '900 hours for grades 1-6; 990 hours for grades 7-12 per year.',
+    instructionRequirement: 'The substantial equivalent of 180 days of instruction each school year, plus 900 hours per year for grades 1 to 6 and 990 hours per year for grades 7 to 12.',
     assessmentRequirement: 'Annual assessment required. File quarterly reports with school district.',
     recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
     teacherQualifications: 'Instruction must be given by a competent teacher; no specific credential is required.',
@@ -1503,7 +1504,7 @@ const states: StateRequirement[] = [
       {
         title: 'New York Codes, Rules and Regulations (NYCRR) Title 8 Section 100.10 Home Instruction',
         url: 'https://govt.westlaw.com/nycrr/Document/I3652de29c22211ddb29d8bee567fca9f?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)',
-        description: 'Home instruction regulation: notice, IHIP, subjects, hours, quarterly reports, annual assessment, and attendance records',
+        description: 'Home instruction regulation: notice, Individualized Home Instruction Plan (IHIP), subjects, 180 days, hours, quarterly reports, annual assessment, and attendance records',
         primary: true,
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
       },
@@ -2331,30 +2332,31 @@ const states: StateRequirement[] = [
         description: 'Parents provide a home-based educational program that follows a basic academic curriculum. Since July 1, 2025 (House Bill 46), the curriculum is no longer submitted to the local school board.',
         noticeRequirement: 'No annual filing is required by Section 21-4-102. If you withdraw a child under 18 without notifying the district of a home-based program, you must meet in person with a district counselor or administrator to consent to the withdrawal.',
         subjects: ['Reading', 'Writing', 'Mathematics', 'Civics', 'History', 'Literature', 'Science'],
-        instructionRequirement: 'Attendance each year during the entire time the local public schools are in session.',
+        instructionRequirement: 'No minimum days or hours are set by state law for a home-based educational program.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
     noticeRequirement: 'No annual filing is required by Section 21-4-102. If you withdraw a child under 18 without notifying the district of a home-based program, you must meet in person with a district counselor or administrator to consent to the withdrawal.',
     subjects: ['Reading', 'Writing', 'Mathematics', 'Civics', 'History', 'Literature', 'Science'],
-    instructionRequirement: 'Attendance each year during the entire time the local public schools are in session.',
+    instructionRequirement: 'No minimum days or hours are set by state law for a home-based educational program.',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     sources: [
       {
         title: 'Wyoming Statutes Title 21',
         url: 'https://wyoleg.gov/statutes/compress/title21.pdf',
-        description: 'Sections 21-4-101 and 21-4-102: basic academic program subjects, attendance period, and withdrawal',
+        description: 'Sections 21-4-101 and 21-4-102: basic academic program subjects, home-based program rule, and withdrawal',
         primary: true,
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement']
       },
       {
         title: 'Wyoming Department of Education Homeschooling',
         url: 'https://edu.wyoming.gov/parents/homeschooling/',
-        description: 'Official homeschooling page; notes that since July 1, 2025 the curriculum is no longer submitted to the district'
+        description: 'Official homeschooling page; basic academic curriculum, and no day or hour number; notes that since July 1, 2025 the curriculum is no longer submitted to the district',
+        supports: ['instructionRequirement']
       },
       {
         title: 'Wyoming House Bill 46 (2025), Enrolled Act',
