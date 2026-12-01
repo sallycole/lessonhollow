@@ -68,7 +68,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['recordkeepingRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement']
   },
   {
@@ -113,7 +113,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Explains correspondence programs and independent homeschooling'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Arizona',
@@ -148,7 +148,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Arkansas',
@@ -187,7 +187,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official list of the Arkansas acts that govern home schools'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -266,7 +266,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['instructionRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement']
   },
   {
@@ -321,7 +321,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Connecticut',
@@ -369,7 +369,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Delaware',
@@ -415,7 +415,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -464,7 +464,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home education page with district contacts'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Georgia',
@@ -510,7 +510,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Free public access to the Georgia Code; homeschool law is Section 20-2-690'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Hawaii',
@@ -551,7 +551,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory attendance and its exceptions'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['instructionRequirement', 'teacherQualifications']
   },
   {
@@ -598,7 +598,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official homeschool page'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['instructionRequirement']
   },
   {
@@ -651,7 +651,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['teacherQualifications']
   },
   {
@@ -697,7 +697,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Indiana Code compulsory attendance chapter (Sections 20-33-2-20 and 20-33-2-28)'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['subjects', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -751,7 +751,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Private instruction statute'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -797,7 +797,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Definition of a nonaccredited private elementary or secondary school'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement']
   },
   {
@@ -844,7 +844,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Courses and school calendar for certified private and parochial schools'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement']
   },
   {
@@ -888,7 +888,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home study page with both options'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Maine',
@@ -936,7 +936,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home instruction page and forms'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Maryland',
@@ -990,7 +990,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home instruction page and forms'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Massachusetts',
@@ -1039,7 +1039,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -1084,7 +1084,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
   },
   {
@@ -1132,7 +1132,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official nonpublic and home school page'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Mississippi',
@@ -1178,7 +1178,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -1224,7 +1224,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official homeschooling page'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['noticeRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -1265,7 +1265,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['assessmentRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['teacherQualifications']
   },
   {
@@ -1314,7 +1314,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects', 'noticeRequirement', 'instructionRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Nevada',
@@ -1354,7 +1354,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official homeschool page'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -1403,7 +1403,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home education page explaining that commencement and termination notices are no longer required'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'New Jersey',
@@ -1438,7 +1438,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -1479,7 +1479,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official New Mexico statutes (opens in the state\'s statute viewer)'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['instructionRequirement', 'assessmentRequirement']
   },
   {
@@ -1533,7 +1533,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'North Carolina',
@@ -1580,7 +1580,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Division home page'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'North Dakota',
@@ -1625,7 +1625,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home education page'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Ohio',
@@ -1671,38 +1671,38 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory attendance excuses (home education is exempt under 3321.042)'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Oklahoma',
     slug: 'oklahoma',
     abbreviation: 'OK',
-    summary: 'Oklahoma has minimal homeschool regulations. There is no registration, notification, or approval required. Parents must provide instruction in required subjects for the full term the public schools are in session.',
+    summary: 'Oklahoma has minimal homeschool regulations. There is no registration, notification, approval, or required subject list. Compulsory attendance law still requires other means of education for the full term the local public schools are in session.',
     legalOptions: [
       {
         name: 'Home School',
         description: 'Parents provide home instruction with minimal state oversight.',
         noticeRequirement: 'No notice is required by law. The State Department of Education suggests telling your local school principal that you plan to homeschool.',
-        subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Citizenship', 'U.S. Constitution', 'Health', 'Safety', 'Physical Education', 'Conservation'],
-        instructionRequirement: 'Education must be provided for the full term the local schools are in session. The Department describes this as the equivalent of 180 days a year.',
+        subjects: ['No subjects are required by law. The State Department of Education lists reading, writing, mathematics, science, citizenship, U.S. Constitution, health, safety, physical education, and conservation as recommended school subjects, and says those guidelines are not required by law.'],
+        instructionRequirement: 'Education must be provided for the full term the local schools are in session. The Department describes that term as the equivalent of 180 days a year and six hours a day, and says that figure is guidance rather than a separate mandate.',
         recordkeepingRequirement: 'No state-mandated recordkeeping.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
     noticeRequirement: 'No notice is required by law. The State Department of Education suggests telling your local school principal that you plan to homeschool.',
-    subjects: ['Reading', 'Writing', 'Mathematics', 'Science', 'Citizenship', 'U.S. Constitution', 'Health', 'Safety', 'Physical Education', 'Conservation'],
-    instructionRequirement: 'Education must be provided for the full term the local schools are in session. The Department describes this as the equivalent of 180 days a year.',
+    subjects: ['No subjects are required by law. The State Department of Education lists reading, writing, mathematics, science, citizenship, U.S. Constitution, health, safety, physical education, and conservation as recommended school subjects, and says those guidelines are not required by law.'],
+    instructionRequirement: 'Education must be provided for the full term the local schools are in session. The Department describes that term as the equivalent of 180 days a year and six hours a day, and says that figure is guidance rather than a separate mandate.',
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     programApproval: 'none',
-    additionalNotes: 'Oklahoma has no registration, approval, or testing requirements.',
+    additionalNotes: 'Oklahoma has no registration, approval, curriculum approval, or testing requirements. Homeschools are not regulated beyond the compulsory attendance rule that other means of education cover the full public school term.',
     sources: [
       {
         title: 'Oklahoma State Department of Education Home School',
         url: 'https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html',
-        description: 'Official page: required subjects, 180 day equivalent, and notification suggestions',
+        description: 'Official page: recommendations are not required by law; suggested notice, subject list, and 180 day guidance',
         primary: true,
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement']
       },
@@ -1713,7 +1713,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['instructionRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -1755,7 +1755,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home schooling page'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['subjects', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -1768,7 +1768,7 @@ const stateRecords: StateRequirementRecord[] = [
         name: 'Home Education Program',
         description: 'Parents operate a home education program with detailed documentation requirements.',
         noticeRequirement: 'Before starting, and every year by August 1, file a notarized affidavit or unsworn declaration with the superintendent, with an outline of educational objectives by subject and immunization and health records.',
-        subjects: ['Elementary (grades K to 6): English (spelling, reading, writing), arithmetic, geography, U.S. and Pennsylvania history, science, civics, safety and fire prevention, health and physical education, music, and art', 'Secondary (grades 7 to 12): art, English, health, mathematics, music, physical education, science, and social studies (civics, world history, U.S. and Pennsylvania history)'],
+        subjects: ['Elementary (grades K to 6): English (spelling, reading, and writing); arithmetic; science; geography; history of the United States and Pennsylvania; civics; safety education, including the dangers and prevention of fires; health and physiology; physical education; music; and art', 'Secondary (grades 7 to 12): English (language, literature, speech, and composition); science; geography; social studies (civics, world history, and history of the United States and Pennsylvania); mathematics (general mathematics, algebra, and geometry); art; music; physical education; health; and safety education, including the dangers and prevention of fires'],
         instructionRequirement: 'Either 180 days of instruction, or 900 hours (elementary) or 990 hours (secondary) each year.',
         assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
         recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
@@ -1782,7 +1782,7 @@ const stateRecords: StateRequirementRecord[] = [
       }
     ],
     noticeRequirement: 'Before starting, and every year by August 1, file a notarized affidavit or unsworn declaration with the superintendent, with an outline of educational objectives by subject and immunization and health records.',
-    subjects: ['Elementary (grades K to 6): English (spelling, reading, writing), arithmetic, geography, U.S. and Pennsylvania history, science, civics, safety and fire prevention, health and physical education, music, and art', 'Secondary (grades 7 to 12): art, English, health, mathematics, music, physical education, science, and social studies (civics, world history, U.S. and Pennsylvania history)'],
+    subjects: ['Elementary (grades K to 6): English (spelling, reading, and writing); arithmetic; science; geography; history of the United States and Pennsylvania; civics; safety education, including the dangers and prevention of fires; health and physiology; physical education; music; and art', 'Secondary (grades 7 to 12): English (language, literature, speech, and composition); science; geography; social studies (civics, world history, and history of the United States and Pennsylvania); mathematics (general mathematics, algebra, and geometry); art; music; physical education; health; and safety education, including the dangers and prevention of fires'],
     instructionRequirement: 'Either 180 days of instruction, or 900 hours (elementary) or 990 hours (secondary) each year.',
     assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
     recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
@@ -1805,11 +1805,12 @@ const stateRecords: StateRequirementRecord[] = [
       },
       {
         title: 'Pennsylvania Statutes Title 24 Section 13-1327.1',
-        url: 'https://www.legis.state.pa.us/cfdocs/legis/LI/uconsCheck.cfm?txtType=HTM&yr=1949&sessInd=0&smthLwInd=0&act=14&chpt=13&sctn=27&subsctn=1',
-        description: 'Home education program statute'
+        url: 'https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1949/0/0014.013.000.027.001..HTM',
+        description: 'Home education program statute: required elementary and secondary courses, days or hours, evaluation, and supervisor diploma',
+        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Rhode Island',
@@ -1852,7 +1853,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects', 'instructionRequirement', 'recordkeepingRequirement']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'South Carolina',
@@ -1910,7 +1911,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home schooling page'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'South Dakota',
@@ -1952,7 +1953,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Tennessee',
@@ -2012,7 +2013,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['assessmentRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['subjects']
   },
   {
@@ -2065,7 +2066,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory attendance exemption for private or parochial schools that teach good citizenship. It does not list the other subjects.'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -2102,7 +2103,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'Vermont',
@@ -2149,7 +2150,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['teacherQualifications']
   },
   {
@@ -2194,7 +2195,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home instruction page'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -2242,7 +2243,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home-based instruction page'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   },
   {
     state: 'West Virginia',
@@ -2282,7 +2283,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory school attendance and home instruction'
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -2324,7 +2325,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects', 'instructionRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -2372,7 +2373,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-11-30',
+    lastReviewed: '2026-12-01',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -2414,7 +2415,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'District of Columbia compulsory attendance law'
       }
     ],
-    lastReviewed: '2026-11-30'
+    lastReviewed: '2026-12-01'
   }
 ]
 
