@@ -1815,3 +1815,84 @@ The rule:
 Program approval is required in Massachusetts (the district must approve a home schooling plan before the family may begin) and Rhode Island (the local school committee must approve an at-home instruction plan before the family may begin). It applies under some options in Louisiana (the Board of Elementary and Secondary Education home study application, but not the nonpublic school option) and South Carolina (local district approval, but not the association options). Every other state is marked none.
 
 The index, state, compare, and common ground pages all use the computed label. Example state names in the regulation descriptions are also computed. The how-we-rate page lists every state's score and label.
+
+## December 2026 monthly review (2026-12-01)
+
+Reviewed all 50 states and the District of Columbia against official legislature, code, regulation, and education department sources after the 2026-11-30 pass. Existing state slugs were not changed. `lastReviewed` is set to 2026-12-01 on every entry. Connecticut Public Act 26-37 remains signed but not yet in effect for notice; the Connecticut notice mark stays none through the 2026-27 school year.
+
+Computed counts after this pass: required subjects move from 34 of 51 to 33 of 51 because Oklahoma's subject mark changes from required to none. Oklahoma's regulation score drops from 4 to 2 and stays low. No other `requires` marks changed.
+
+### State field changes
+
+#### Oklahoma
+
+- Changed: summary, subjects text, instruction wording, `requires.subjects` from required to none, additional notes, source descriptions
+- Why: The Oklahoma State Department of Education Home School page says its home instruction guidelines "are not required by law." The ten subject list sits inside those guidelines, so it is recommended only and must not be counted as required. Compulsory attendance in 70 O.S. 10-105 still requires other means of education for the full term the district schools are in session, so instruction stays required. The Department's 180 day and six hour figures remain described as guidance that explains that term.
+- Sources:
+  1. Oklahoma State Department of Education Home School (primary): https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html (backs: notice, subjects, instruction, assessment)
+  2. Oklahoma Statutes Title 70 Section 10-105: https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=90120 (backs: instruction)
+- Not confirmed by a linked source: recordkeeping, teacher qualifications
+
+#### Pennsylvania
+
+- Changed: elementary and secondary subject lists in the Home Education Program option and in the top-level summary; statute source URL and `supports` tags
+- Why: The prior subject lists did not match 24 P.S. 13-1327.1. Elementary had combined health and physical education and shortened safety education. Secondary omitted geography and safety education, and abbreviated English and mathematics. The lists now follow the statute and the May 2026 Department guide. The statute link now points to the HTML statute text that renders without depending on the unconsolidated viewer scripts.
+- Sources:
+  1. Pennsylvania Department of Education Home Education and Private Tutoring Guide (primary): https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/home-education-and-private-tutoring/home%20education%20and%20private%20tutoring%20guide.pdf (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. Pennsylvania Department of Education Basic Education Circular: Home Education Program: https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program (backs: notice, assessment)
+  3. Pennsylvania Statutes Title 24 Section 13-1327.1: https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1949/0/0014.013.000.027.001..HTM (backs: subjects, instruction, assessment, recordkeeping, teacher qualifications)
+- Not confirmed by a linked source: none
+
+### Checked, no tracked-field change
+
+- Connecticut: Public Act 26-37 notice rules still begin with the school year starting July 1, 2027 (annual October 1 form from July 1, 2028). Current notice mark remains none.
+- Tennessee: House Bill 1729 / Public Chapter 912 testing options are already reflected. The June 2026 Independent Home School Requirements PDF and the Department Home School page still match the entry.
+- New Hampshire: House Bill 1268 / 2026 Laws chapter 297 is already reflected.
+- Colorado: Senate Bill 26-023 governs part-time public programs for homeschool students, not the home-based education requirements in section 22-33-104.5.
+- Mississippi: State Board Rule 30.7 (July 2026 / posted October 2026) still sets the Certificate of Enrollment deadline at August 15.
+- Wyoming: Department page at edu.wyoming.gov/parents/homeschooling/ still matches House Bill 46 and the Title 21 subjects. The older /for-parents-students/home-school/ path now lands on the Department home page, so the current URL stays.
+- Idaho Senate Bill 1285 (homeschool diploma recognition for some vocational licenses) does not change the six tracked requirements.
+- Illinois House Bill 2827 and New Jersey Senate Bill 5013 are pending only. Neither is law, so Illinois and New Jersey entries were not changed.
+
+### Link check (2026-12-01)
+
+All 132 source links were requested with a browser user agent. Most returned 200. The following returned 403 or 502 to automated requests but opened with readable official content when fetched another way, so they are not treated as broken: California Legislative Information, Colorado Department of Education, Delaware Department of Education, Florida Department of Education, Hawaii Public Schools and Hawaii Legislature pages, Maryland State Department of Education, Missouri Department of Elementary and Secondary Education, Nebraska Department of Education (page and FAQ PDF), New Hampshire Department of Education, New Mexico Public Education Department (intermittent 502), New Mexico One Source, Westlaw New York Codes Rules and Regulations, New York Senate, Rhode Island Department of Education, Virginia Department of Education, and Wyoming Department of Education. Arkansas Division of Elementary and Secondary Education, Connecticut General Assembly, Illinois General Assembly, and New York State Education Department still need SSL verification skipped for scripted checks and return 200 that way. No source URL needed replacement for a hard 404 in this pass. The Pennsylvania statute URL was replaced with the HTML statute text URL as part of the Pennsylvania correction above.
+
+### Watch list (not yet in effect or not yet law)
+
+- Connecticut Public Act 26-37: switch notice toward some or required after July 1, 2027; annual form from the 2028-29 school year.
+- New Jersey Senate Bill 5013: Senate Education Committee advanced an annual reporting and wellness confirmation bill on November 30, 2026; not enacted.
+- Illinois House Bill 2827: still in House Rules; not enacted.
+
+### Follow-up from deeper source checks (2026-12-01)
+
+Research follow-up after the first December pass found three more wording fixes. No `requires` marks changed in this follow-up, so computed counts stay as after the Oklahoma subjects correction.
+
+#### Mississippi
+
+- Changed: notice text and the Department-posted statute PDF source description
+- Why: Senate Bill 2103 (2026), Chapter 477, amended Section 37-13-91 so the Certificate of Enrollment is due on or before August 15. Rule 30.7 matches. The earlier note that implied the statute still said September 15 was outdated; the Department-posted PDF may still show the old date.
+- Sources: Mississippi Department of Education Home School page; Rule 30.7; enrolled Senate Bill 2103 text
+
+#### Nebraska
+
+- Changed: notice text, additional notes, and a new statute source
+- Why: Section 28-711.01 (Legislative Bill 937, effective July 18, 2026) bars transfer or disenrollment for 14 days during an active child abuse or neglect investigation of a parent, guardian, or educational decision maker, and makes any new exempt school election invalid in that period. The Nebraska Department of Education exempt schools page already quotes the rule.
+- Sources:
+  1. Nebraska Revised Statute 28-711.01: https://nebraskalegislature.gov/laws/statutes.php?statute=28-711.01
+  2. Nebraska Department of Education Exempt School page: https://www.education.ne.gov/fos/exempt-schools/
+
+#### Tennessee
+
+- Changed: Independent Home School and top-level assessment text; House Bill 1729 source description; added House Amendment HA0714 source
+- Why: Public Chapter 912 rewrote the grades 5, 7, and 9 testing options (parent-selected nationally normed English language arts and mathematics test with a non-relative proctor, or the state board-approved public school tests) and deleted the former low-score remediation and forced-enrollment ladder. The Classic Learning Test belongs with ACT and SAT adjacent uses and CLT10 prep exam access, not as the grades 5, 7, and 9 Option 1 test itself. The June 2026 Independent Home School Requirements PDF matches the corrected wording.
+- Sources:
+  1. Tennessee Department of Education Home School page and Independent Home School Requirements PDF
+  2. https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1729&GA=114
+  3. https://www.capitol.tn.gov/Bills/114/Amend/HA0714.pdf
+
+#### Pennsylvania (wording polish)
+
+- Changed: safety education phrase to the statute's "regular and continuous instruction in the dangers and prevention of fires"
+- Why: Align the already corrected subject lists more closely with 24 P.S. 13-1327.1. The Act 14 "expires in 2026" banner on the statute viewer refers to Section 1218.1 (classroom monitors), not home education.
+
