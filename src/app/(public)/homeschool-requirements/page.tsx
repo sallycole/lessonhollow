@@ -162,7 +162,7 @@ export default function HomeschoolRequirementsPage() {
               <span className="regulatory-badge regulatory-high">High regulation</span>
             </dt>
             <dd>
-              States with significant requirements. Often require approval, detailed education plans, regular testing, and progress reports. Examples include New York, Massachusetts, and Pennsylvania.
+              States with significant requirements. Often require approval, detailed education plans, regular testing, and progress reports. Examples include New York, Massachusetts, Pennsylvania, and Rhode Island.
             </dd>
           </div>
         </dl>

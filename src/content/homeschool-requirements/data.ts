@@ -327,7 +327,7 @@ const states: StateRequirement[] = [
     slug: 'connecticut',
     abbreviation: 'CT',
     regulatoryLevel: 'low',
-    summary: 'Connecticut does not yet require notice before homeschooling. Instruction must cover the required subjects, with no testing or approval. Public Act 26-37 (2026) adds an in-person withdrawal form and a child welfare records check starting with the 2027-28 school year, and an annual form due October 1 starting with the 2028-29 school year.',
+    summary: 'Connecticut does not yet require notice before homeschooling. Instruction must cover the required subjects, with no testing or approval. Public Act 26-37 (2026) adds an in-person withdrawal form and a child welfare records check starting with the 2027-28 school year, and an annual form due October 1 starting with the 2028-29 school year. The low regulation label reflects the law now in effect, through the 2026-27 school year, and will be reviewed when the new rules take effect on July 1, 2027.',
     legalOptions: [
       {
         name: 'Home Instruction',
@@ -346,7 +346,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
-    additionalNotes: 'Public Act 26-37 (House Bill 5468), signed May 26, 2026, renames home instruction "parent-managed learning." Its withdrawal and records check rules start with the school year beginning July 1, 2027, and the annual October 1 form starts with the school year beginning July 1, 2028. The subject list does not change. The State Department of Education page does not yet reflect the new law.',
+    additionalNotes: 'Public Act 26-37 (House Bill 5468), signed May 26, 2026, renames home instruction "parent-managed learning." Its withdrawal and records check rules start with the school year beginning July 1, 2027, and the annual October 1 form starts with the school year beginning July 1, 2028. The subject list does not change. The State Department of Education page does not yet reflect the new law. This page keeps the low regulation label until the 2027-28 rules take effect.',
     sources: [
       {
         title: 'Connecticut State Department of Education Homeschooling in Connecticut',
@@ -1361,12 +1361,12 @@ const states: StateRequirement[] = [
     slug: 'new-hampshire',
     abbreviation: 'NH',
     regulatoryLevel: 'low',
-    summary: 'Since July 1, 2026, New Hampshire no longer requires home education notices, subjects, records, or annual evaluations. An optional declaration is needed only when withdrawing a child from public school or to use public school courses and programs.',
+    summary: 'Since July 1, 2026, New Hampshire no longer requires a general home education notice, subjects, records, or annual evaluations. A declaration is required only when withdrawing a child from public school or to use public school courses and programs.',
     legalOptions: [
       {
         name: 'Home Education',
         description: 'Parents direct their child\'s education at home under RSA 193-A.',
-        noticeRequirement: 'No notice required. An optional declaration of home education is required only when withdrawing from a public school or to access public school courses and programs (RSA 193-A:3).',
+        noticeRequirement: 'No notice is required to start a home education program. A declaration of home education is required only when withdrawing from a public school or to access public school courses and programs (New Hampshire Revised Statutes Annotated (RSA) 193-A:3).',
         subjects: ['No specific subjects required by state law.'],
         instructionRequirement: 'No minimum hours or days. Dates and hours do not need to match the district calendar.',
         assessmentRequirement: 'No evaluation or testing required.',
@@ -1374,26 +1374,32 @@ const states: StateRequirement[] = [
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No notice required. A declaration is needed only when withdrawing from public school or to access public school programs.',
+    noticeRequirement: 'No notice is required to start a home education program. A declaration is required only when withdrawing a child from public school or to access public school courses and programs.',
     subjects: ['No specific subjects required by state law.'],
     instructionRequirement: 'No minimum hours or days specified.',
     assessmentRequirement: 'No evaluation or testing required (annual evaluation repealed July 1, 2026).',
     recordkeepingRequirement: 'No records required.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
-    additionalNotes: 'HB 1268 (2026) repealed the notice, subject, record, and annual evaluation requirements effective July 1, 2026. Parents may file an optional certificate of completion with the Department of Education.',
+    additionalNotes: 'House Bill 1268 (2026), also called the Home Education Freedom Act and chaptered as 2026 New Hampshire Laws chapter 297, was signed on July 10, 2026, and its home education provisions took effect on July 1, 2026. It repealed the earlier general notice, subject, record, and annual evaluation requirements. Parents may file an optional certificate of completion with the Department of Education.',
     sources: [
       {
         title: 'New Hampshire Revised Statutes Annotated (RSA) Chapter 193-A',
-        url: 'https://www.gencourt.state.nh.us/rsa/html/xv/193-a/193-a-mrg.htm',
-        description: 'Home education law: optional declaration and no evaluation requirement',
+        url: 'https://www.gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm',
+        description: 'Current home education law, as amended effective July 1, 2026: optional declaration and no required subjects, records, or evaluations',
         primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'New Hampshire House Bill 1268, chaptered as 2026 New Hampshire Laws chapter 297',
+        url: 'https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=1715&sy=2026&txtFormat=html',
+        description: 'Home Education Freedom Act: signed July 10, 2026, with home education provisions effective July 1, 2026',
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'New Hampshire Department of Education Home Education',
         url: 'https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education',
-        description: 'Official home education page'
+        description: 'Official home education page explaining that commencement and termination notices are no longer required'
       }
     ],
     lastReviewed: '2026-11-30'
@@ -1808,7 +1814,7 @@ const states: StateRequirement[] = [
     state: 'Rhode Island',
     slug: 'rhode-island',
     abbreviation: 'RI',
-    regulatoryLevel: 'moderate',
+    regulatoryLevel: 'high',
     summary: 'Rhode Island requires approval of an at-home instruction plan by the local school committee. The parent and committee agree on how progress will be evaluated.',
     legalOptions: [
       {
