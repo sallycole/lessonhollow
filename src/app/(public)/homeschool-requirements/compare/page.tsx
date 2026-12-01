@@ -15,7 +15,6 @@ import { JsonLd } from '@/components/json-ld'
 import { renderSourceList, renderSourceRefs } from '@/components/homeschool-sources'
 import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
 import { StatePicker } from './state-picker'
-import { CopyCompareLink } from './copy-compare-link'
 
 type Props = {
   searchParams: Promise<CompareSearchParams>
@@ -215,10 +214,6 @@ export default async function ComparePage({ searchParams }: Props) {
 
       {pair ? (
         <>
-          <section className="compare-share" aria-label="Share this comparison">
-            <CopyCompareLink state1={pair.state1.slug} state2={pair.state2.slug} />
-          </section>
-
           <section className="compare-disclaimer">
             <details>
               <summary>Important legal notice</summary>
