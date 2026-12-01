@@ -1809,7 +1809,7 @@ The rule:
 
 - Each of the six tracked requirements is worth 2 points if it is required, 1 point if it applies only under some legal options, and 0 points if it is not required by state law. Recommendations do not count.
 - Program approval is a separate mark. It is true only when a state or local public authority must approve the family's homeschool program itself, not merely receive a notice or affidavit. Joining a private cover school, umbrella school, or association does not, by itself, count. Required program approval is worth 4 points. Approval that applies only under some legal options is worth 2 points.
-- A total of 0 to 4 points is low regulation. A total of 5 to 9 points is moderate regulation. A total of 10 or more points is high regulation.
+- A total of 0 to 5 points is low regulation. A total of 6 to 10 points is moderate regulation. A total of 11 or more points is high regulation. The highest possible score is 16.
 - There are no per-state exceptions. If a label looks surprising, the next step is to recheck the requirement marks against official sources, not to override the label.
 
 Program approval is required in Massachusetts (the district must approve a home schooling plan before the family may begin) and Rhode Island (the local school committee must approve an at-home instruction plan before the family may begin). It applies under some options in Louisiana (the Board of Elementary and Secondary Education home study application, but not the nonpublic school option) and South Carolina (local district approval, but not the association options). Every other state is marked none.
