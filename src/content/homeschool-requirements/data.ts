@@ -1143,13 +1143,13 @@ const stateRecords: StateRequirementRecord[] = [
       {
         name: 'Home Instruction',
         description: 'Parents provide home instruction with minimal state oversight.',
-        noticeRequirement: 'Return a Certificate of Enrollment to the local school attendance officer every year, on or before August 15 under the current State Board of Education rule. (The statute copy the Department posts still says September 15.)',
+        noticeRequirement: 'Return a Certificate of Enrollment to the local school attendance officer every year on or before August 15.',
         instructionRequirement: 'No minimum hours or days specified.',
         recordkeepingRequirement: 'No records are required. The Department advises keeping a copy of the enrollment form.',
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'Return a Certificate of Enrollment to the local school attendance officer every year, on or before August 15 under the current State Board of Education rule. (The statute copy the Department posts still says September 15.)',
+    noticeRequirement: 'Return a Certificate of Enrollment to the local school attendance officer every year on or before August 15. Senate Bill 2103 (2026) (Chapter 477) moved the statutory deadline from September 15 to August 15, and State Board Rule 30.7 matches that date.',
     subjects: ['No specific subjects mandated by statute.'],
     instructionRequirement: 'No minimum hours or days specified.',
     assessmentRequirement: 'No testing or assessment required.',
@@ -1174,8 +1174,7 @@ const stateRecords: StateRequirementRecord[] = [
       {
         title: 'Mississippi Code Section 37-13-91 (PDF posted by the Department)',
         url: 'https://mdek12.org/sites/default/files/documents/OAE/OCSA/Docs/home-school---ms-code-37-13-91%20(1).pdf',
-        description: 'Compulsory attendance statute text',
-        supports: ['noticeRequirement']
+        description: 'Department-posted statute PDF; may still show the pre-2026 September 15 deadline, which Senate Bill 2103 changed to August 15'
       }
     ],
     lastReviewed: '2026-12-01',
@@ -1277,14 +1276,14 @@ const stateRecords: StateRequirementRecord[] = [
       {
         name: 'Exempt School (Home School)',
         description: 'Parents operate a home school as an exempt school, which Nebraska treats as a private school that is not state approved or accredited.',
-        noticeRequirement: 'File the Statement of Election and Assurances with the Nebraska Department of Education, online or by mail, by July 15 each year. Families who move to Nebraska or leave an approved or accredited school after July 15 file when they begin (Rule 13).',
+        noticeRequirement: 'File the Statement of Election and Assurances with the Nebraska Department of Education, online or by mail, by July 15 each year. Families who move to Nebraska or leave an approved or accredited school after July 15 file when they begin (Rule 13). During an active child abuse or neglect investigation of a parent, guardian, or educational decision maker, a new exempt school election is invalid for 14 days after the Department of Health and Human Services notice, or until further notice from that Department (section 28-711.01).',
         subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Health'],
         instructionRequirement: 'At least 1,032 hours per year for elementary grades (K to 8) and 1,080 hours per year for secondary grades (9 to 12). Hours may be prorated for a mid-year start.',
         recordkeepingRequirement: 'No state-mandated recordkeeping. The Department advises keeping attendance records and a transcript, and immunization records or an exemption should be kept on file.',
         teacherQualifications: 'No teaching certificate or diploma required. Since July 18, 2026, people providing or monitoring instruction must not have been convicted of certain felony offenses listed in section 79-1601.'
       }
     ],
-    noticeRequirement: 'File the Statement of Election and Assurances with the Nebraska Department of Education by July 15 each year.',
+    noticeRequirement: 'File the Statement of Election and Assurances with the Nebraska Department of Education by July 15 each year. During an active child abuse or neglect investigation of a parent, guardian, or educational decision maker, section 28-711.01 bars transfer or disenrollment for 14 days after notice (or until further Department of Health and Human Services notice), and any new exempt school election filed in that period is invalid.',
     subjects: ['Language Arts', 'Mathematics', 'Science', 'Social Studies', 'Health'],
     instructionRequirement: '1,032 hours per year for elementary grades (K to 8); 1,080 hours per year for secondary grades (9 to 12).',
     assessmentRequirement: 'No testing or assessment required.',
@@ -1292,12 +1291,12 @@ const stateRecords: StateRequirementRecord[] = [
     teacherQualifications: 'No teaching certificate or diploma required. Instructors must not have certain felony convictions (section 79-1601, effective July 18, 2026).',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
     programApproval: 'none',
-    additionalNotes: 'The Department of Education no longer collects curriculum information (LB 1027, 2024). Rule 13 governing exempt schools took effect June 28, 2026.',
+    additionalNotes: 'The Department of Education no longer collects curriculum information (LB 1027, 2024). Rule 13 governing exempt schools took effect June 28, 2026. Legislative Bill 937 (2026) added the instructor felony bar in section 79-1601 and the 14 day investigation hold in section 28-711.01, both effective July 18, 2026.',
     sources: [
       {
         title: 'Nebraska Department of Education Exempt School (Home School) Program',
         url: 'https://www.education.ne.gov/fos/exempt-schools/',
-        description: 'Official exempt school page and forms',
+        description: 'Official exempt school page and forms, including the July 2026 statute notes',
         primary: true,
         supports: ['noticeRequirement']
       },
@@ -1312,6 +1311,12 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://nebraskalegislature.gov/laws/statutes.php?statute=79-1601',
         description: 'Exempt school statute: basic skills in language arts, mathematics, science, social studies, and health',
         supports: ['subjects', 'noticeRequirement', 'instructionRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'Nebraska Revised Statute 28-711.01',
+        url: 'https://nebraskalegislature.gov/laws/statutes.php?statute=28-711.01',
+        description: 'During an active abuse or neglect investigation, transfer or disenrollment is barred for 14 days and a new exempt school election is invalid',
+        supports: ['noticeRequirement']
       }
     ],
     lastReviewed: '2026-12-01'
@@ -1768,7 +1773,7 @@ const stateRecords: StateRequirementRecord[] = [
         name: 'Home Education Program',
         description: 'Parents operate a home education program with detailed documentation requirements.',
         noticeRequirement: 'Before starting, and every year by August 1, file a notarized affidavit or unsworn declaration with the superintendent, with an outline of educational objectives by subject and immunization and health records.',
-        subjects: ['Elementary (grades K to 6): English (spelling, reading, and writing); arithmetic; science; geography; history of the United States and Pennsylvania; civics; safety education, including the dangers and prevention of fires; health and physiology; physical education; music; and art', 'Secondary (grades 7 to 12): English (language, literature, speech, and composition); science; geography; social studies (civics, world history, and history of the United States and Pennsylvania); mathematics (general mathematics, algebra, and geometry); art; music; physical education; health; and safety education, including the dangers and prevention of fires'],
+        subjects: ['Elementary (grades K to 6): English (spelling, reading, and writing); arithmetic; science; geography; history of the United States and Pennsylvania; civics; safety education, including regular and continuous instruction in the dangers and prevention of fires; health and physiology; physical education; music; and art', 'Secondary (grades 7 to 12): English (language, literature, speech, and composition); science; geography; social studies (civics, world history, and history of the United States and Pennsylvania); mathematics (general mathematics, algebra, and geometry); art; music; physical education; health; and safety education, including regular and continuous instruction in the dangers and prevention of fires'],
         instructionRequirement: 'Either 180 days of instruction, or 900 hours (elementary) or 990 hours (secondary) each year.',
         assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
         recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
@@ -1782,7 +1787,7 @@ const stateRecords: StateRequirementRecord[] = [
       }
     ],
     noticeRequirement: 'Before starting, and every year by August 1, file a notarized affidavit or unsworn declaration with the superintendent, with an outline of educational objectives by subject and immunization and health records.',
-    subjects: ['Elementary (grades K to 6): English (spelling, reading, and writing); arithmetic; science; geography; history of the United States and Pennsylvania; civics; safety education, including the dangers and prevention of fires; health and physiology; physical education; music; and art', 'Secondary (grades 7 to 12): English (language, literature, speech, and composition); science; geography; social studies (civics, world history, and history of the United States and Pennsylvania); mathematics (general mathematics, algebra, and geometry); art; music; physical education; health; and safety education, including the dangers and prevention of fires'],
+    subjects: ['Elementary (grades K to 6): English (spelling, reading, and writing); arithmetic; science; geography; history of the United States and Pennsylvania; civics; safety education, including regular and continuous instruction in the dangers and prevention of fires; health and physiology; physical education; music; and art', 'Secondary (grades 7 to 12): English (language, literature, speech, and composition); science; geography; social studies (civics, world history, and history of the United States and Pennsylvania); mathematics (general mathematics, algebra, and geometry); art; music; physical education; health; and safety education, including regular and continuous instruction in the dangers and prevention of fires'],
     instructionRequirement: 'Either 180 days of instruction, or 900 hours (elementary) or 990 hours (secondary) each year.',
     assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
     recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
@@ -1966,7 +1971,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'The parent is the teacher of record and files with the local school district.',
         noticeRequirement: 'Notice of intent before the start of each school year.',
         instructionRequirement: 'At least 4 hours a day for the number of instructional days required of public schools (180 days).',
-        assessmentRequirement: 'Standardized test in grades 5, 7, and 9.',
+        assessmentRequirement: 'In grades 5, 7, and 9, a parent-selected nationally normed standardized test in English language arts and mathematics (proctored by someone not related to the student) or the same state board-approved standardized assessment required of public school students (not a grade 9 end-of-course exam).',
         recordkeepingRequirement: 'Keep attendance records, open to inspection by the local director of schools, and submit them to the director at the end of each school year.',
         teacherQualifications: 'High school diploma or approved equivalency credential.'
       },
@@ -1982,7 +1987,7 @@ const stateRecords: StateRequirementRecord[] = [
     noticeRequirement: 'Independent home school: submit a notice of intent to the local school district before the start of each school year. Church-related umbrella schools need no Intent to Home School form.',
     subjects: ['No specific subjects required by state law.'],
     instructionRequirement: 'Independent home school: at least 4 hours a day for the number of instructional days required of public schools (180 days). Umbrella schools set their own schedules.',
-    assessmentRequirement: 'Independent home school students in grades 5, 7, and 9 take a nationally normed standardized achievement test or the state assessment. House Bill 1729 (2026) (Public Chapter 912) also accepts the Classic Learning Test and removed the rule that let a district require a student with low scores to enroll in a public or private school.',
+    assessmentRequirement: 'Independent home school students in grades 5, 7, and 9 take a parent-selected nationally normed standardized test in English language arts and mathematics, or the same state board-approved assessment required of public school students. Public Chapter 912 (House Bill 1729), effective May 1, 2026, deleted the former low-score consultation, remediation, and forced-enrollment rules. The Classic Learning Test is recognized alongside the ACT and SAT for certain statewide purposes, and CLT10 is among the preparatory exams home school students may take at a public school if space is available.',
     recordkeepingRequirement: 'Independent home school: keep attendance records, open to inspection by the local director of schools, and submit them to the director at the end of each school year. For umbrella schools, the church-related school keeps records.',
     teacherQualifications: 'Independent home school: the parent must hold a high school diploma or an approved equivalency credential.',
     requires: { noticeRequirement: 'some', subjects: 'none', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
@@ -2003,13 +2008,19 @@ const stateRecords: StateRequirementRecord[] = [
       {
         title: 'Tennessee Department of Education Independent Home School Requirements',
         url: 'https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf',
-        description: 'Official summary of Section 49-6-3050: 4 hours a day for 180 days, and attendance records submitted each year',
-        supports: ['instructionRequirement', 'recordkeepingRequirement']
+        description: 'Official summary: 4 hours a day for 180 days, attendance records, and the two testing options for grades 5, 7, and 9',
+        supports: ['instructionRequirement', 'recordkeepingRequirement', 'assessmentRequirement']
       },
       {
-        title: 'Tennessee House Bill 1729 (2026)',
+        title: 'Tennessee House Bill 1729 / Public Chapter 912 (2026)',
         url: 'https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1729&GA=114',
-        description: 'Accepts the Classic Learning Test and removes low-score remediation penalties for independent home schools',
+        description: 'As enacted May 1, 2026: parent-selected nationally normed grades 5, 7, and 9 testing option; deletes former low-score remediation and forced-enrollment rules; CLT and CLT10 for ACT and SAT adjacent and prep exam access',
+        supports: ['assessmentRequirement']
+      },
+      {
+        title: 'Tennessee HB 1729 House Amendment 1 (HA0714)',
+        url: 'https://www.capitol.tn.gov/Bills/114/Amend/HA0714.pdf',
+        description: 'Enacted substitute text: rewritten Section 49-6-3050(b)(5) testing options and deletion of (b)(6)',
         supports: ['assessmentRequirement']
       }
     ],

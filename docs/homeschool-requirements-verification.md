@@ -1863,3 +1863,36 @@ All 132 source links were requested with a browser user agent. Most returned 200
 - Connecticut Public Act 26-37: switch notice toward some or required after July 1, 2027; annual form from the 2028-29 school year.
 - New Jersey Senate Bill 5013: Senate Education Committee advanced an annual reporting and wellness confirmation bill on November 30, 2026; not enacted.
 - Illinois House Bill 2827: still in House Rules; not enacted.
+
+### Follow-up from deeper source checks (2026-12-01)
+
+Research follow-up after the first December pass found three more wording fixes. No `requires` marks changed in this follow-up, so computed counts stay as after the Oklahoma subjects correction.
+
+#### Mississippi
+
+- Changed: notice text and the Department-posted statute PDF source description
+- Why: Senate Bill 2103 (2026), Chapter 477, amended Section 37-13-91 so the Certificate of Enrollment is due on or before August 15. Rule 30.7 matches. The earlier note that implied the statute still said September 15 was outdated; the Department-posted PDF may still show the old date.
+- Sources: Mississippi Department of Education Home School page; Rule 30.7; enrolled Senate Bill 2103 text
+
+#### Nebraska
+
+- Changed: notice text, additional notes, and a new statute source
+- Why: Section 28-711.01 (Legislative Bill 937, effective July 18, 2026) bars transfer or disenrollment for 14 days during an active child abuse or neglect investigation of a parent, guardian, or educational decision maker, and makes any new exempt school election invalid in that period. The Nebraska Department of Education exempt schools page already quotes the rule.
+- Sources:
+  1. Nebraska Revised Statute 28-711.01: https://nebraskalegislature.gov/laws/statutes.php?statute=28-711.01
+  2. Nebraska Department of Education Exempt School page: https://www.education.ne.gov/fos/exempt-schools/
+
+#### Tennessee
+
+- Changed: Independent Home School and top-level assessment text; House Bill 1729 source description; added House Amendment HA0714 source
+- Why: Public Chapter 912 rewrote the grades 5, 7, and 9 testing options (parent-selected nationally normed English language arts and mathematics test with a non-relative proctor, or the state board-approved public school tests) and deleted the former low-score remediation and forced-enrollment ladder. The Classic Learning Test belongs with ACT and SAT adjacent uses and CLT10 prep exam access, not as the grades 5, 7, and 9 Option 1 test itself. The June 2026 Independent Home School Requirements PDF matches the corrected wording.
+- Sources:
+  1. Tennessee Department of Education Home School page and Independent Home School Requirements PDF
+  2. https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=HB1729&GA=114
+  3. https://www.capitol.tn.gov/Bills/114/Amend/HA0714.pdf
+
+#### Pennsylvania (wording polish)
+
+- Changed: safety education phrase to the statute's "regular and continuous instruction in the dangers and prevention of fires"
+- Why: Align the already corrected subject lists more closely with 24 P.S. 13-1327.1. The Act 14 "expires in 2026" banner on the statute viewer refers to Section 1218.1 (classroom monitors), not home education.
+
