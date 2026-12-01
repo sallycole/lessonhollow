@@ -57,17 +57,17 @@ describe('regulation scoring rule', () => {
   })
 
   it('uses the published thresholds', () => {
-    expect(MODERATE_SCORE_AT).toBe(6)
-    expect(HIGH_SCORE_AT).toBe(11)
+    expect(MODERATE_SCORE_AT).toBe(5)
+    expect(HIGH_SCORE_AT).toBe(10)
     expect(computeRegulatoryLevel(0)).toBe('low')
-    expect(computeRegulatoryLevel(5)).toBe('low')
-    expect(computeRegulatoryLevel(6)).toBe('moderate')
-    expect(computeRegulatoryLevel(10)).toBe('moderate')
-    expect(computeRegulatoryLevel(11)).toBe('high')
+    expect(computeRegulatoryLevel(4)).toBe('low')
+    expect(computeRegulatoryLevel(5)).toBe('moderate')
+    expect(computeRegulatoryLevel(9)).toBe('moderate')
+    expect(computeRegulatoryLevel(10)).toBe('high')
     expect(computeRegulatoryLevel(16)).toBe('high')
   })
 
-  it('adds required program approval to a three-requirement state for a total of 10, which is moderate', () => {
+  it('rates a Massachusetts-like state high because of required program approval', () => {
     const score = regulationScoreFromParts(
       requiresWith({
         noticeRequirement: 'required',
@@ -77,7 +77,7 @@ describe('regulation scoring rule', () => {
       'required',
     )
     expect(score).toBe(10)
-    expect(computeRegulatoryLevel(score)).toBe('moderate')
+    expect(computeRegulatoryLevel(score)).toBe('high')
   })
 
   it('rates a four-requirement state with required program approval as high', () => {
@@ -118,8 +118,7 @@ describe('regulation scoring rule', () => {
     }
     const first = withComputedRegulation(record)
     const second = withComputedRegulation({ ...record, state: 'Another Name', slug: 'another' })
-    expect(first.regulationScore).toBe(10)
-    expect(first.regulatoryLevel).toBe('moderate')
+    expect(first.regulatoryLevel).toBe('high')
     expect(second.regulatoryLevel).toBe(first.regulatoryLevel)
     expect(second.regulationScore).toBe(first.regulationScore)
   })
@@ -157,12 +156,13 @@ describe('live state data under the rule', () => {
     }
   })
 
-  it('places Pennsylvania and Rhode Island in high and New York and Massachusetts in moderate under the current thresholds', () => {
-    const byName = Object.fromEntries(states.map((s) => [s.state, s.regulatoryLevel]))
-    expect(byName['Pennsylvania']).toBe('high')
-    expect(byName['Rhode Island']).toBe('high')
-    expect(byName['New York']).toBe('moderate')
-    expect(byName['Massachusetts']).toBe('moderate')
+  it('keeps New York, Pennsylvania, Massachusetts, and Rhode Island high', () => {
+    const high = new Set(
+      states.filter((s) => s.regulatoryLevel === 'high').map((s) => s.state),
+    )
+    for (const name of ['New York', 'Pennsylvania', 'Massachusetts', 'Rhode Island']) {
+      expect(high.has(name), `${name} should be high`).toBe(true)
+    }
   })
 })
 

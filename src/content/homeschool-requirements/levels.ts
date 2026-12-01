@@ -26,10 +26,10 @@ export const APPROVAL_POINTS: Record<RequirementStatus, number> = {
 }
 
 /** A score at or above this number is moderate regulation (below it is low). */
-export const MODERATE_SCORE_AT = 6
+export const MODERATE_SCORE_AT = 5
 
 /** A score at or above this number is high regulation. */
-export const HIGH_SCORE_AT = 11
+export const HIGH_SCORE_AT = 10
 
 export const HOW_WE_RATE_PATH = '/homeschool-requirements/how-we-rate'
 
