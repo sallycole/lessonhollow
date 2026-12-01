@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { getAllStates, homeschoolData } from '@/content/homeschool-requirements'
+import { getAllStates, homeschoolData, getRegulatoryLevelLabel, getRegulatoryLevelColor, HOW_WE_RATE_PATH } from '@/content/homeschool-requirements'
 import type { StateRequirement } from '@/content/homeschool-requirements'
 import {
   COMPARE_PATH,
@@ -63,21 +63,6 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   }
 }
 
-function getRegulatoryLevelLabel(level: 'low' | 'moderate' | 'high'): string {
-  switch (level) {
-    case 'low': return 'Low regulation'
-    case 'moderate': return 'Moderate regulation'
-    case 'high': return 'High regulation'
-  }
-}
-
-function getRegulatoryLevelColor(level: 'low' | 'moderate' | 'high'): string {
-  switch (level) {
-    case 'low': return 'regulatory-low'
-    case 'moderate': return 'regulatory-moderate'
-    case 'high': return 'regulatory-high'
-  }
-}
 
 function StateColumn({ state }: { state: StateRequirement }) {
   // Each column spells out acronyms on their first use in that column.
@@ -90,9 +75,12 @@ function StateColumn({ state }: { state: StateRequirement }) {
         <h2>
           <Link href={`/homeschool-requirements/${state.slug}`}>{state.state}</Link>
         </h2>
-        <span className={`regulatory-badge ${getRegulatoryLevelColor(state.regulatoryLevel)}`}>
+        <Link
+          href={HOW_WE_RATE_PATH}
+          className={`regulatory-badge ${getRegulatoryLevelColor(state.regulatoryLevel)}`}
+        >
           {getRegulatoryLevelLabel(state.regulatoryLevel)}
-        </span>
+        </Link>
       </header>
 
       <div className="compare-sources">
@@ -270,6 +258,9 @@ export default async function ComparePage({ searchParams }: Props) {
           </li>
           <li>
             <Link href="/homeschool-requirements/common-ground">What most states have in common</Link>
+          </li>
+          <li>
+            <Link href={HOW_WE_RATE_PATH}>How we rate regulation</Link>
           </li>
         </ul>
       </section>

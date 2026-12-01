@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { homeschoolData, getAllStates, getCommonRequirementCounts, getSubjectCounts, getCivicsCount, getJurisdictionCount } from '@/content/homeschool-requirements'
+import { homeschoolData, getAllStates, getCommonRequirementCounts, getSubjectCounts, getCivicsCount, getJurisdictionCount, HOW_WE_RATE_PATH } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
 import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
@@ -85,7 +85,7 @@ export default function CommonGroundPage() {
       <section className="regulatory-breakdown">
         <h2>Regulatory landscape</h2>
         <p>
-          States fall into three general categories based on their level of homeschool regulation:
+          States fall into three general categories based on their level of homeschool regulation. These labels are calculated from each state&apos;s legal requirements. See <Link href={HOW_WE_RATE_PATH}>how we rate homeschool regulation</Link>.
         </p>
         <dl className="regulatory-counts">
           <div>
@@ -195,6 +195,9 @@ export default function CommonGroundPage() {
           </li>
           <li>
             <Link href="/homeschool-requirements/compare">Compare two states</Link>
+          </li>
+          <li>
+            <Link href={HOW_WE_RATE_PATH}>How we rate regulation</Link>
           </li>
         </ul>
       </section>

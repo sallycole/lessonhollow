@@ -90,6 +90,12 @@ const STATIC_PAGES: Array<{ title: string; path: string; description: string }> 
     description:
       'What most states require for homeschooling. Find curriculum sequences that meet common state standards.',
   },
+  {
+    title: 'How We Rate Homeschool Regulation',
+    path: '/homeschool-requirements/how-we-rate',
+    description:
+      'The published point system Lesson Hollow uses to label each state as low, moderate, or high regulation, based on state law.',
+  },
 ]
 
 function generateLlmsTxt(): string {

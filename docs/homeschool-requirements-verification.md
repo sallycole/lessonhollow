@@ -1800,3 +1800,18 @@ A later review compared Rhode Island's regulation label, New Hampshire's current
 #### Iowa (checked, no change)
 
 - Official Iowa Code chapter 299A and the Iowa Department of Education private instruction materials confirm that notice depends on the option. Competent Private Instruction Option 1 requires Form A. Competent Private Instruction Option 2 requires Form A only with dual enrollment or optional reporting. Independent Private Instruction has no routine filing; a report is due only if the superintendent or the Department asks in writing. The existing `requires.noticeRequirement` mark of some is correct, so the Iowa entry was not changed.
+
+## Regulation labels computed from a published rule (2026-11-30)
+
+State regulation labels (low, moderate, and high) are no longer set by hand. They are calculated in `src/content/homeschool-requirements/levels.ts` from the same `requires` marks used for the counts, plus one extra field, `programApproval`. The rule is also published on the site at /homeschool-requirements/how-we-rate. Existing state slugs were not changed.
+
+The rule:
+
+- Each of the six tracked requirements is worth 2 points if it is required, 1 point if it applies only under some legal options, and 0 points if it is not required by state law. Recommendations do not count.
+- Program approval is a separate mark. It is true only when a state or local public authority must approve the family's homeschool program itself, not merely receive a notice or affidavit. Joining a private cover school, umbrella school, or association does not, by itself, count. Required program approval is worth 4 points. Approval that applies only under some legal options is worth 2 points.
+- A total of 0 to 4 points is low regulation. A total of 5 to 9 points is moderate regulation. A total of 10 or more points is high regulation.
+- There are no per-state exceptions. If a label looks surprising, the next step is to recheck the requirement marks against official sources, not to override the label.
+
+Program approval is required in Massachusetts (the district must approve a home schooling plan before the family may begin) and Rhode Island (the local school committee must approve an at-home instruction plan before the family may begin). It applies under some options in Louisiana (the Board of Elementary and Secondary Education home study application, but not the nonpublic school option) and South Carolina (local district approval, but not the association options). Every other state is marked none.
+
+The index, state, compare, and common ground pages all use the computed label. Example state names in the regulation descriptions are also computed. The how-we-rate page lists every state's score and label.

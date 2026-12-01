@@ -8222,3 +8222,76 @@ html {
 .pico .planning-tips li {
   margin-bottom: 0.75rem;
 }
+
+/* How we rate regulation */
+.pico a.regulatory-badge {
+  text-decoration: none;
+}
+.pico a.regulatory-badge:hover {
+  filter: brightness(0.97);
+}
+.pico .rating-rules,
+.pico .rating-current {
+  margin-bottom: 2.5rem;
+}
+.pico .rating-rules h2,
+.pico .rating-current h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.pico .rating-rules p,
+.pico .rating-current p {
+  font-size: 1.125rem;
+  max-width: 48rem;
+}
+.pico .rating-field-list,
+.pico .rating-threshold-list {
+  font-size: 1.125rem;
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+.pico .rating-threshold-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.pico .rating-threshold-list .regulatory-badge {
+  font-size: 0.9375rem;
+}
+.pico .rating-table-wrap {
+  overflow-x: auto;
+  margin: 1.5rem 0 1rem;
+}
+.pico .rating-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.0625rem;
+}
+.pico .rating-table caption {
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.125rem;
+  margin-bottom: 0.75rem;
+}
+.pico .rating-table th,
+.pico .rating-table td {
+  padding: 0.75rem 0.85rem;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+}
+.pico .rating-table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--pico-background-color);
+  z-index: 1;
+  font-size: 1rem;
+}
+.pico .rating-table tbody th {
+  font-weight: 600;
+}
+.pico .rating-table .regulatory-badge {
+  font-size: 0.875rem;
+}

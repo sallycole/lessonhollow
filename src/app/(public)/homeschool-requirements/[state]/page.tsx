@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { getAllStates, getStateBySlug, homeschoolData } from '@/content/homeschool-requirements'
+import { getAllStates, getStateBySlug, homeschoolData, getRegulatoryLevelLabel, getRegulatoryLevelColor, HOW_WE_RATE_PATH } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
 import { renderSourceList, renderSourceRefs } from '@/components/homeschool-sources'
@@ -55,21 +55,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 }
 
-function getRegulatoryLevelLabel(level: 'low' | 'moderate' | 'high'): string {
-  switch (level) {
-    case 'low': return 'Low regulation'
-    case 'moderate': return 'Moderate regulation'
-    case 'high': return 'High regulation'
-  }
-}
-
-function getRegulatoryLevelColor(level: 'low' | 'moderate' | 'high'): string {
-  switch (level) {
-    case 'low': return 'regulatory-low'
-    case 'moderate': return 'regulatory-moderate'
-    case 'high': return 'regulatory-high'
-  }
-}
 
 export default async function StateHomeschoolPage({ params }: Props) {
   const { state: slug } = await params
@@ -116,9 +101,12 @@ export default async function StateHomeschoolPage({ params }: Props) {
           <p className="state-summary">{x(state.summary)}</p>
         </hgroup>
         <div className="state-meta">
-          <span className={`regulatory-badge ${getRegulatoryLevelColor(state.regulatoryLevel)}`}>
+          <Link
+            href={HOW_WE_RATE_PATH}
+            className={`regulatory-badge ${getRegulatoryLevelColor(state.regulatoryLevel)}`}
+          >
             {getRegulatoryLevelLabel(state.regulatoryLevel)}
-          </span>
+          </Link>
           <span className="last-reviewed">Last reviewed: {state.lastReviewed}</span>
         </div>
       </section>
@@ -297,6 +285,9 @@ export default async function StateHomeschoolPage({ params }: Props) {
           </li>
           <li>
             <Link href="/homeschool-requirements/common-ground">What most states have in common</Link>
+          </li>
+          <li>
+            <Link href={HOW_WE_RATE_PATH}>How we rate regulation</Link>
           </li>
         </ul>
       </section>
