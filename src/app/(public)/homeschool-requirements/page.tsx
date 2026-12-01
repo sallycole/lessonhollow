@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { getAllStates, homeschoolData, getCommonRequirementCounts, countRequirement, getJurisdictionCount } from '@/content/homeschool-requirements'
+import { getAllStates, homeschoolData, getCommonRequirementCounts, countRequirement, getJurisdictionCount, getRegulatoryLevelLabel, getRegulatoryLevelColor, exampleStatesForLevel, formatNameList, HOW_WE_RATE_PATH } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
 import { createAcronymExpander } from '@/content/homeschool-requirements/acronyms'
@@ -31,21 +31,6 @@ export const metadata: Metadata = {
   },
 }
 
-function getRegulatoryLevelLabel(level: 'low' | 'moderate' | 'high'): string {
-  switch (level) {
-    case 'low': return 'Low regulation'
-    case 'moderate': return 'Moderate regulation'
-    case 'high': return 'High regulation'
-  }
-}
-
-function getRegulatoryLevelColor(level: 'low' | 'moderate' | 'high'): string {
-  switch (level) {
-    case 'low': return 'regulatory-low'
-    case 'moderate': return 'regulatory-moderate'
-    case 'high': return 'regulatory-high'
-  }
-}
 
 export default function HomeschoolRequirementsPage() {
   const states = getAllStates()
@@ -53,6 +38,10 @@ export default function HomeschoolRequirementsPage() {
   const total = getJurisdictionCount()
   const commonCounts = getCommonRequirementCounts()
   const testing = countRequirement('assessmentRequirement')
+  const lowExamples = formatNameList(exampleStatesForLevel(states, 'low'))
+  const moderateExamples = formatNameList(exampleStatesForLevel(states, 'moderate'))
+  const highExamples = formatNameList(exampleStatesForLevel(states, 'high'))
+
 
   const faqData = {
     '@context': 'https://schema.org',
@@ -63,7 +52,7 @@ export default function HomeschoolRequirementsPage() {
         name: 'Which states have the least homeschool regulations?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'States with minimal homeschool regulation include Alaska, Idaho, Texas, and several others. These states typically require little to no notice, have no testing requirements, and do not mandate specific teacher qualifications.',
+          text: `States with low regulation include ${lowExamples}. These states typically require little to no notice, have no testing requirements, and do not mandate specific teacher qualifications.`,
         },
       },
       {
@@ -114,6 +103,9 @@ export default function HomeschoolRequirementsPage() {
           <li>
             <Link href="/homeschool-requirements/common-ground">What most states have in common</Link>
           </li>
+          <li>
+            <Link href={HOW_WE_RATE_PATH}>How we rate regulation</Link>
+          </li>
         </ul>
       </section>
 
@@ -146,7 +138,7 @@ export default function HomeschoolRequirementsPage() {
               <span className="regulatory-badge regulatory-low">Low regulation</span>
             </dt>
             <dd>
-              States with minimal requirements. Typically no or simple notification, no testing, no approval needed. Examples include Texas, Alaska, and Idaho.
+              States with minimal requirements. Typically no or simple notification, no testing, and no program approval. Examples include {lowExamples}.
             </dd>
           </div>
           <div>
@@ -154,7 +146,7 @@ export default function HomeschoolRequirementsPage() {
               <span className="regulatory-badge regulatory-moderate">Moderate regulation</span>
             </dt>
             <dd>
-              States with some oversight. May require notification, testing at certain grades, or basic recordkeeping. Examples include Florida, Colorado, and Virginia.
+              States with some oversight. May require notification, testing at certain grades, or basic recordkeeping. Examples include {moderateExamples}.
             </dd>
           </div>
           <div>
@@ -162,10 +154,13 @@ export default function HomeschoolRequirementsPage() {
               <span className="regulatory-badge regulatory-high">High regulation</span>
             </dt>
             <dd>
-              States with significant requirements. Often require approval, detailed education plans, regular testing, and progress reports. Examples include New York, Massachusetts, and Pennsylvania.
+              States with significant requirements. Often require approval, detailed education plans, regular testing, and progress reports. Examples include {highExamples}.
             </dd>
           </div>
         </dl>
+        <p>
+          These labels are calculated from each state&apos;s legal requirements. See <Link href={HOW_WE_RATE_PATH}>how we rate homeschool regulation</Link>.
+        </p>
       </section>
 
       <section className="homeschool-common-reqs">

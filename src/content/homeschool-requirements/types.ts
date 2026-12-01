@@ -14,6 +14,9 @@ export type RequirementField =
  */
 export type RequirementStatus = 'required' | 'some' | 'none'
 
+/** Low, moderate, or high regulation, always computed from the scoring rule. */
+export type RegulatoryLevel = 'low' | 'moderate' | 'high'
+
 export type LegalOption = {
   name: string
   description: string
@@ -35,11 +38,10 @@ export type StateSource = {
   supports?: RequirementField[]
 }
 
-export type StateRequirement = {
+export type StateRequirementRecord = {
   state: string
   slug: string
   abbreviation: string
-  regulatoryLevel: 'low' | 'moderate' | 'high'
   summary: string
   legalOptions: LegalOption[]
   noticeRequirement: string
@@ -49,6 +51,14 @@ export type StateRequirement = {
   recordkeepingRequirement: string
   teacherQualifications: string
   requires: Record<RequirementField, RequirementStatus>
+  /**
+   * Whether a state or local public authority must approve the family's
+   * homeschool program itself, not merely receive a notice or affidavit.
+   * required: applies to the usual option (or every option).
+   * some: applies only under some legal options.
+   * none: not required by state law.
+   */
+  programApproval: RequirementStatus
   additionalNotes?: string
   sources: StateSource[]
   lastReviewed: string
@@ -64,4 +74,10 @@ export type HomeschoolData = {
     category: string
     description: string
   }[]
+}
+
+/** A state entry after the regulation score and label have been computed. */
+export type StateRequirement = StateRequirementRecord & {
+  regulationScore: number
+  regulatoryLevel: RegulatoryLevel
 }

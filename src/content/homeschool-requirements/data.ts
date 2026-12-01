@@ -1,11 +1,11 @@
-import type { StateRequirement, HomeschoolData } from './types'
+import type { StateRequirementRecord, HomeschoolData, StateRequirement } from './types'
+import { withComputedRegulation } from './levels'
 
-const states: StateRequirement[] = [
+const stateRecords: StateRequirementRecord[] = [
   {
     state: 'Alabama',
     slug: 'alabama',
     abbreviation: 'AL',
-    regulatoryLevel: 'low',
     summary: 'Alabama has no separate homeschool law. Most families homeschool by enrolling in a church school (often called a cover school) that oversees their home instruction. The parent teaches at home, and the cover school keeps attendance and signs off on the enrollment paperwork filed with the local superintendent. A smaller number of families use a private tutor who holds an Alabama teaching certificate.',
     legalOptions: [
       {
@@ -34,6 +34,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Church school (cover school): the cover school keeps the attendance register and the family reports attendance to it. Private tutor: keep a daily register of instruction hours and attendance.',
     teacherQualifications: 'Church school (cover school): none set by state law; the parent teaches. Private tutor: must hold a certificate issued by the State Superintendent of Education.',
     requires: { noticeRequirement: 'required', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
+    programApproval: 'none',
     additionalNotes: 'A "church school" or "cover school" in Alabama is not a building your child attends. It is the legal umbrella for homeschooling: the parent chooses the curriculum and teaches at home, and the cover school provides oversight and keeps the records the law requires. Cover schools vary in cost, religious affiliation, and services, so compare a few before enrolling.',
     sources: [
       {
@@ -74,7 +75,6 @@ const states: StateRequirement[] = [
     state: 'Alaska',
     slug: 'alaska',
     abbreviation: 'AK',
-    regulatoryLevel: 'low',
     summary: 'Alaska has minimal homeschool regulations. Parents may homeschool without filing notice, using any curriculum, and without testing requirements. Alaska also offers correspondence study programs through the public school system.',
     legalOptions: [
       {
@@ -98,6 +98,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping for independent homeschoolers.',
     teacherQualifications: 'No qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Alaska Statutes Section 14.30.010',
@@ -118,7 +119,6 @@ const states: StateRequirement[] = [
     state: 'Arizona',
     slug: 'arizona',
     abbreviation: 'AZ',
-    regulatoryLevel: 'low',
     summary: 'Arizona requires a one-time affidavit of intent filed with the county school superintendent within 30 days of starting. Homeschools must teach reading, grammar, mathematics, social studies, and science. There is no testing requirement.',
     legalOptions: [
       {
@@ -138,6 +138,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Arizona Revised Statutes Section 15-802',
@@ -153,7 +154,6 @@ const states: StateRequirement[] = [
     state: 'Arkansas',
     slug: 'arkansas',
     abbreviation: 'AR',
-    regulatoryLevel: 'low',
     summary: 'Arkansas requires parents to submit a Notice of Intent to homeschool each school year. The deadline for the coming school year is August 15.',
     legalOptions: [
       {
@@ -172,6 +172,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Arkansas Department of Education Home School Notice of Intent',
@@ -193,7 +194,6 @@ const states: StateRequirement[] = [
     state: 'California',
     slug: 'california',
     abbreviation: 'CA',
-    regulatoryLevel: 'moderate',
     summary: 'California offers multiple homeschool options including filing as a private school, enrolling in a private school satellite program, or using a public school independent study program. The private school affidavit option is most common for homeschoolers.',
     legalOptions: [
       {
@@ -233,6 +233,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Maintain attendance records. Keep faculty and course of study records on file.',
     teacherQualifications: 'Private school: capable of teaching (no credential required). Private tutor: credential required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'some' },
+    programApproval: 'none',
     sources: [
       {
         title: 'California Department of Education Homeschooling',
@@ -272,7 +273,6 @@ const states: StateRequirement[] = [
     state: 'Colorado',
     slug: 'colorado',
     abbreviation: 'CO',
-    regulatoryLevel: 'moderate',
     summary: 'Colorado requires parents to submit a notice of intent to homeschool and to have students tested or evaluated at grades 3, 5, 7, 9, and 11. Families may instead enroll in an independent or parochial school that offers a home-based program, or have a licensed teacher instruct the child.',
     legalOptions: [
       {
@@ -306,6 +306,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep permanent records, including attendance, test and evaluation results, and immunization records.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Colorado Department of Education Homeschool Information',
@@ -326,8 +327,7 @@ const states: StateRequirement[] = [
     state: 'Connecticut',
     slug: 'connecticut',
     abbreviation: 'CT',
-    regulatoryLevel: 'low',
-    summary: 'Connecticut does not yet require notice before homeschooling. Instruction must cover the required subjects, with no testing or approval. Public Act 26-37 (2026) adds an in-person withdrawal form and a child welfare records check starting with the 2027-28 school year, and an annual form due October 1 starting with the 2028-29 school year.',
+    summary: 'Connecticut does not yet require notice before homeschooling. Instruction must cover the required subjects, with no testing or approval. Public Act 26-37 (2026) adds an in-person withdrawal form and a child welfare records check starting with the 2027-28 school year, and an annual form due October 1 starting with the 2028-29 school year. The low regulation label reflects the law now in effect, through the 2026-27 school year, and will be reviewed when the new rules take effect on July 1, 2027.',
     legalOptions: [
       {
         name: 'Home Instruction',
@@ -346,7 +346,8 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
-    additionalNotes: 'Public Act 26-37 (House Bill 5468), signed May 26, 2026, renames home instruction "parent-managed learning." Its withdrawal and records check rules start with the school year beginning July 1, 2027, and the annual October 1 form starts with the school year beginning July 1, 2028. The subject list does not change. The State Department of Education page does not yet reflect the new law.',
+    programApproval: 'none',
+    additionalNotes: 'Public Act 26-37 (House Bill 5468), signed May 26, 2026, renames home instruction "parent-managed learning." Its withdrawal and records check rules start with the school year beginning July 1, 2027, and the annual October 1 form starts with the school year beginning July 1, 2028. The subject list does not change. The State Department of Education page does not yet reflect the new law. This page keeps the low regulation label until the 2027-28 rules take effect.',
     sources: [
       {
         title: 'Connecticut State Department of Education Homeschooling in Connecticut',
@@ -374,7 +375,6 @@ const states: StateRequirement[] = [
     state: 'Delaware',
     slug: 'delaware',
     abbreviation: 'DE',
-    regulatoryLevel: 'moderate',
     summary: 'Delaware treats homeschools as nonpublic schools. Single-family and multi-family homeschools report enrollment and attendance to the Delaware Department of Education each year.',
     legalOptions: [
       {
@@ -399,6 +399,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Report enrollment and attendance each year. The Department recommends keeping an academic portfolio (grades, attendance, test scores).',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Delaware Department of Education Homeschools and Private Schools',
@@ -421,7 +422,6 @@ const states: StateRequirement[] = [
     state: 'Florida',
     slug: 'florida',
     abbreviation: 'FL',
-    regulatoryLevel: 'moderate',
     summary: 'Florida offers two main homeschool options: registering with the local school superintendent or enrolling in a private school. Registered homeschoolers must provide annual evaluation of student progress.',
     legalOptions: [
       {
@@ -448,6 +448,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Maintain a portfolio of records for two years. Submit annual evaluation to superintendent.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     additionalNotes: 'File notice of termination with superintendent when homeschool program ends.',
     sources: [
       {
@@ -469,7 +470,6 @@ const states: StateRequirement[] = [
     state: 'Georgia',
     slug: 'georgia',
     abbreviation: 'GA',
-    regulatoryLevel: 'moderate',
     summary: 'Georgia requires homeschool parents to submit a declaration of intent and provide instruction in required subjects. Students must take a standardized test every three years starting at the end of third grade.',
     legalOptions: [
       {
@@ -490,6 +490,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep standardized test scores, and write an annual progress assessment report for each student in each required subject.',
     teacherQualifications: 'Parent must have a high school diploma or GED.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Georgia Department of Education Home School Overview',
@@ -515,7 +516,6 @@ const states: StateRequirement[] = [
     state: 'Hawaii',
     slug: 'hawaii',
     abbreviation: 'HI',
-    regulatoryLevel: 'moderate',
     summary: 'Hawaii requires a notice of intent to the local school principal, a record of the planned curriculum, an annual progress report, and standardized tests in grades 3, 5, 8, and 10.',
     legalOptions: [
       {
@@ -536,6 +536,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep a record of the planned curriculum: start and end dates, hours of instruction per week, subjects, how mastery is measured, and materials used.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Hawaii State Department of Education Homeschool',
@@ -557,7 +558,6 @@ const states: StateRequirement[] = [
     state: 'Idaho',
     slug: 'idaho',
     abbreviation: 'ID',
-    regulatoryLevel: 'low',
     summary: 'Idaho requires instruction in the subjects commonly and usually taught in public schools. There is no notice, reporting, state testing, or teaching license requirement.',
     legalOptions: [
       {
@@ -577,6 +577,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state records requirement. The Department recommends keeping your own attendance and work records.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Idaho Department of Education Home School FAQ',
@@ -604,7 +605,6 @@ const states: StateRequirement[] = [
     state: 'Illinois',
     slug: 'illinois',
     abbreviation: 'IL',
-    regulatoryLevel: 'low',
     summary: 'Illinois treats homeschools as private schools. There is no registration, notification, or approval required. Instruction must be provided in English in the branches of education taught in public schools.',
     legalOptions: [
       {
@@ -624,6 +624,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No recordkeeping is required. The State Board strongly encourages keeping good records.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Illinois State Board of Education Homeschooling Guide',
@@ -657,7 +658,6 @@ const states: StateRequirement[] = [
     state: 'Indiana',
     slug: 'indiana',
     abbreviation: 'IN',
-    regulatoryLevel: 'low',
     summary: 'Indiana treats homeschools as private schools. Reporting enrollment is optional. Instruction must be in English and equivalent to public school instruction, and parents keep daily attendance records.',
     legalOptions: [
       {
@@ -676,6 +676,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep an accurate daily attendance record, provided on request of the Secretary of Education or the local superintendent.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Indiana Department of Education Homeschool Information',
@@ -703,7 +704,6 @@ const states: StateRequirement[] = [
     state: 'Iowa',
     slug: 'iowa',
     abbreviation: 'IA',
-    regulatoryLevel: 'moderate',
     summary: 'Iowa offers Competent Private Instruction, with or without a licensed teacher, and Independent Private Instruction. Filing Form A and annual evaluations apply only to some options, and Independent Private Instruction must cover mathematics, reading and language arts, science, and social studies.',
     legalOptions: [
       {
@@ -736,6 +736,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Not confirmed on a linked official page.',
     teacherQualifications: 'Option 1 uses a licensed practitioner. Option 2 and Independent Private Instruction require no license.',
     requires: { noticeRequirement: 'some', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'none', teacherQualifications: 'some' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Iowa Department of Education Homeschooling (Private Instruction)',
@@ -757,7 +758,6 @@ const states: StateRequirement[] = [
     state: 'Kansas',
     slug: 'kansas',
     abbreviation: 'KS',
-    regulatoryLevel: 'low',
     summary: 'Kansas treats homeschools as nonaccredited private schools. Parents register the school name and address with the State Board of Education, courses must be taught by competent instructors, and instruction time must be substantially equivalent to public school.',
     legalOptions: [
       {
@@ -776,6 +776,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No state license required, but courses must be taught by competent instructors.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Kansas State Department of Education Nonaccredited Private Schools',
@@ -803,7 +804,6 @@ const states: StateRequirement[] = [
     state: 'Kentucky',
     slug: 'kentucky',
     abbreviation: 'KY',
-    regulatoryLevel: 'low',
     summary: 'Kentucky requires parents to notify the local superintendent every year, within the first two weeks of the school year, and to keep attendance records and scholarship reports. The Department recommends, but the law does not set, subjects and a school term for non-certified homeschools.',
     legalOptions: [
       {
@@ -823,6 +823,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep attendance records and scholarship reports (courses completed and grades), open to inspection by the local Director of Pupil Personnel.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Kentucky Department of Education Homeschool Information Packet',
@@ -850,7 +851,6 @@ const states: StateRequirement[] = [
     state: 'Louisiana',
     slug: 'louisiana',
     abbreviation: 'LA',
-    regulatoryLevel: 'moderate',
     summary: 'Louisiana families usually homeschool through a BESE (Board of Elementary and Secondary Education) approved home study program, which needs an application within 15 days of starting and a renewal each year with evidence of progress, or through a nonpublic school not seeking state approval.',
     legalOptions: [
       {
@@ -873,6 +873,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep enough of the year\'s work (subjects outline, materials list, work samples, or test scores) to provide the renewal documentation.',
     teacherQualifications: 'No teaching certification required; a parent or tutor may teach.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'none' },
+    programApproval: 'some',
     sources: [
       {
         title: 'Louisiana Department of Education BESE Approved Home Study Guidelines',
@@ -893,7 +894,6 @@ const states: StateRequirement[] = [
     state: 'Maine',
     slug: 'maine',
     abbreviation: 'ME',
-    regulatoryLevel: 'moderate',
     summary: 'Maine requires parents to notify the local school superintendent annually and provide instruction in required subjects. Parents must provide annual assessment through one of several approved methods.',
     legalOptions: [
       {
@@ -921,6 +921,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep the information you file until the home instruction program ends, and make it available to the Commissioner on request.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Maine Revised Statutes Title 20-A Section 5001-A',
@@ -941,7 +942,6 @@ const states: StateRequirement[] = [
     state: 'Maryland',
     slug: 'maryland',
     abbreviation: 'MD',
-    regulatoryLevel: 'moderate',
     summary: 'Maryland requires parents to notify the local superintendent at least 15 days before starting home instruction and to teach eight subject areas. Families either keep a portfolio that the local school system may review up to three times a year, or homeschool under an umbrella school (a church school or state-approved nonpublic school that oversees the family\'s home instruction).',
     legalOptions: [
       {
@@ -969,6 +969,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Maintain a portfolio of instructional materials and work samples.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Code of Maryland Regulations (COMAR) 13A.10.01.01 Home Instruction Program',
@@ -995,7 +996,6 @@ const states: StateRequirement[] = [
     state: 'Massachusetts',
     slug: 'massachusetts',
     abbreviation: 'MA',
-    regulatoryLevel: 'high',
     summary: 'Massachusetts requires parents to obtain approval from the local school committee or superintendent before beginning homeschool. Parents must submit an education plan and provide for periodic evaluation.',
     legalOptions: [
       {
@@ -1016,6 +1016,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Not confirmed on a linked official page; set by each district\'s approval terms.',
     teacherQualifications: 'Districts may consider the competency of the parent when approving the plan.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'required',
     additionalNotes: 'Massachusetts requires advance approval by the local school district. Requirements vary by district per the Charles case ruling. Contact local superintendent for specific requirements.',
     sources: [
       {
@@ -1045,7 +1046,6 @@ const states: StateRequirement[] = [
     state: 'Michigan',
     slug: 'michigan',
     abbreviation: 'MI',
-    regulatoryLevel: 'low',
     summary: 'Michigan allows homeschooling without registration or notification to the state. Parents must provide instruction in required subjects, but there are no testing, approval, or teacher qualification requirements.',
     legalOptions: [
       {
@@ -1068,6 +1068,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No minimum qualifications, except that the teacher must be the child\'s parent or legal guardian.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Michigan Department of Education Home School Exemption (f)',
@@ -1090,7 +1091,6 @@ const states: StateRequirement[] = [
     state: 'Minnesota',
     slug: 'minnesota',
     abbreviation: 'MN',
-    regulatoryLevel: 'moderate',
     summary: 'Minnesota requires an initial report to the superintendent and a letter of intent by October 1 each year, instruction in required subjects, and an annual standardized test for every child. Instructors must meet one of five qualification options.',
     legalOptions: [
       {
@@ -1111,6 +1111,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep documentation that the required subjects are taught and that the annual test was given, including class schedules, copies of instructional materials, and descriptions of how achievement is assessed. Provide test scores if the child enrolls full time in public school.',
     teacherQualifications: 'Each instructor must meet one of five requirements: a Minnesota teaching license, supervision by a licensed teacher, an accredited or recognized school, a bachelor\'s degree, or being the parent of a child who is assessed each year.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Minnesota Statutes Section 120A.22',
@@ -1137,7 +1138,6 @@ const states: StateRequirement[] = [
     state: 'Mississippi',
     slug: 'mississippi',
     abbreviation: 'MS',
-    regulatoryLevel: 'low',
     summary: 'Mississippi requires parents to return a Certificate of Enrollment to the local school attendance officer each year.',
     legalOptions: [
       {
@@ -1156,6 +1156,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No records are required. The Department advises keeping a copy of the enrollment form.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Mississippi Department of Education Home School',
@@ -1184,7 +1185,6 @@ const states: StateRequirement[] = [
     state: 'Missouri',
     slug: 'missouri',
     abbreviation: 'MO',
-    regulatoryLevel: 'low',
     summary: 'Missouri requires 1,000 hours of instruction a year, including 600 hours in core subjects, and records such as a plan book, work samples, and evaluations of progress.',
     legalOptions: [
       {
@@ -1204,6 +1204,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep a plan book, diary, or other written record of subjects taught and activities; a portfolio of work samples; and a record of evaluations of academic progress (or equivalent evidence). These requirements do not apply to students 16 or older.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Missouri Revised Statutes Section 167.012',
@@ -1230,7 +1231,6 @@ const states: StateRequirement[] = [
     state: 'Montana',
     slug: 'montana',
     abbreviation: 'MT',
-    regulatoryLevel: 'low',
     summary: 'Montana requires a yearly notice to the county superintendent, attendance records, the minimum instruction hours set for public schools, and an organized course of study in the subjects required of public schools.',
     legalOptions: [
       {
@@ -1249,6 +1249,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep pupil attendance records and make them available to the county superintendent on request.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Montana Code Annotated Section 20-5-109',
@@ -1271,7 +1272,6 @@ const states: StateRequirement[] = [
     state: 'Nebraska',
     slug: 'nebraska',
     abbreviation: 'NE',
-    regulatoryLevel: 'low',
     summary: 'Nebraska requires parents to file a Statement of Election and Assurances with the Nebraska Department of Education by July 15 each year to operate an exempt (home) school. There is no testing, curriculum approval, or teaching certificate requirement, but people who teach or monitor instruction must not have certain felony convictions.',
     legalOptions: [
       {
@@ -1291,6 +1291,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping. Keeping attendance, transcript, and immunization records is advised.',
     teacherQualifications: 'No teaching certificate or diploma required. Instructors must not have certain felony convictions (section 79-1601, effective July 18, 2026).',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     additionalNotes: 'The Department of Education no longer collects curriculum information (LB 1027, 2024). Rule 13 governing exempt schools took effect June 28, 2026.',
     sources: [
       {
@@ -1319,7 +1320,6 @@ const states: StateRequirement[] = [
     state: 'Nevada',
     slug: 'nevada',
     abbreviation: 'NV',
-    regulatoryLevel: 'moderate',
     summary: 'Nevada requires a notice of intent to the local superintendent that includes an educational plan in English language arts, mathematics, science, and social studies.',
     legalOptions: [
       {
@@ -1339,6 +1339,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No records are required beyond the educational plan, which the parent must be ready to present to a court if required.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Nevada Revised Statutes Chapter 388D',
@@ -1360,13 +1361,12 @@ const states: StateRequirement[] = [
     state: 'New Hampshire',
     slug: 'new-hampshire',
     abbreviation: 'NH',
-    regulatoryLevel: 'low',
-    summary: 'Since July 1, 2026, New Hampshire no longer requires home education notices, subjects, records, or annual evaluations. An optional declaration is needed only when withdrawing a child from public school or to use public school courses and programs.',
+    summary: 'Since July 1, 2026, New Hampshire no longer requires a general home education notice, subjects, records, or annual evaluations. A declaration is required only when withdrawing a child from public school or to use public school courses and programs.',
     legalOptions: [
       {
         name: 'Home Education',
         description: 'Parents direct their child\'s education at home under RSA 193-A.',
-        noticeRequirement: 'No notice required. An optional declaration of home education is required only when withdrawing from a public school or to access public school courses and programs (RSA 193-A:3).',
+        noticeRequirement: 'No notice is required to start a home education program. A declaration of home education is required only when withdrawing from a public school or to access public school courses and programs (New Hampshire Revised Statutes Annotated (RSA) 193-A:3).',
         subjects: ['No specific subjects required by state law.'],
         instructionRequirement: 'No minimum hours or days. Dates and hours do not need to match the district calendar.',
         assessmentRequirement: 'No evaluation or testing required.',
@@ -1374,26 +1374,33 @@ const states: StateRequirement[] = [
         teacherQualifications: 'No specific qualifications required.'
       }
     ],
-    noticeRequirement: 'No notice required. A declaration is needed only when withdrawing from public school or to access public school programs.',
+    noticeRequirement: 'No notice is required to start a home education program. A declaration is required only when withdrawing a child from public school or to access public school courses and programs.',
     subjects: ['No specific subjects required by state law.'],
     instructionRequirement: 'No minimum hours or days specified.',
     assessmentRequirement: 'No evaluation or testing required (annual evaluation repealed July 1, 2026).',
     recordkeepingRequirement: 'No records required.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
-    additionalNotes: 'HB 1268 (2026) repealed the notice, subject, record, and annual evaluation requirements effective July 1, 2026. Parents may file an optional certificate of completion with the Department of Education.',
+    programApproval: 'none',
+    additionalNotes: 'House Bill 1268 (2026), also called the Home Education Freedom Act and chaptered as 2026 New Hampshire Laws chapter 297, was signed on July 10, 2026, and its home education provisions took effect on July 1, 2026. It repealed the earlier general notice, subject, record, and annual evaluation requirements. Parents may file an optional certificate of completion with the Department of Education.',
     sources: [
       {
         title: 'New Hampshire Revised Statutes Annotated (RSA) Chapter 193-A',
-        url: 'https://www.gencourt.state.nh.us/rsa/html/xv/193-a/193-a-mrg.htm',
-        description: 'Home education law: optional declaration and no evaluation requirement',
+        url: 'https://www.gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm',
+        description: 'Current home education law, as amended effective July 1, 2026: optional declaration and no required subjects, records, or evaluations',
         primary: true,
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+      },
+      {
+        title: 'New Hampshire House Bill 1268, chaptered as 2026 New Hampshire Laws chapter 297',
+        url: 'https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=1715&sy=2026&txtFormat=html',
+        description: 'Home Education Freedom Act: signed July 10, 2026, with home education provisions effective July 1, 2026',
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
       },
       {
         title: 'New Hampshire Department of Education Home Education',
         url: 'https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education',
-        description: 'Official home education page'
+        description: 'Official home education page explaining that commencement and termination notices are no longer required'
       }
     ],
     lastReviewed: '2026-11-30'
@@ -1402,7 +1409,6 @@ const states: StateRequirement[] = [
     state: 'New Jersey',
     slug: 'new-jersey',
     abbreviation: 'NJ',
-    regulatoryLevel: 'low',
     summary: 'New Jersey does not require parents to notify the state before homeschooling. Instruction must be equivalent to public school education, but there are no testing, curriculum approval, or teacher qualification requirements.',
     legalOptions: [
       {
@@ -1422,6 +1428,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No teaching certification required.',
     requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'New Jersey Department of Education Homeschooling Questions and Answers',
@@ -1438,7 +1445,6 @@ const states: StateRequirement[] = [
     state: 'New Mexico',
     slug: 'new-mexico',
     abbreviation: 'NM',
-    regulatoryLevel: 'low',
     summary: 'New Mexico requires parents to register a home school with the Public Education Department within 30 days of starting and by August 1 each year after. Instruction must cover five core subjects and be given by someone with at least a high school diploma or equivalent. There is no testing requirement.',
     legalOptions: [
       {
@@ -1458,6 +1464,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Maintain immunization records or a waiver for each student.',
     teacherQualifications: 'High school diploma or equivalent required for the instructor.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'New Mexico Public Education Department Home Schooling',
@@ -1479,7 +1486,6 @@ const states: StateRequirement[] = [
     state: 'New York',
     slug: 'new-york',
     abbreviation: 'NY',
-    regulatoryLevel: 'high',
     summary: 'New York has detailed requirements including an annual notice of intent, individualized home instruction plan, quarterly reports, and annual assessment. Parents must teach required subjects and submit detailed documentation to the local school district.',
     legalOptions: [
       {
@@ -1500,6 +1506,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
     teacherQualifications: 'Instruction must be given by a competent teacher; no specific credential is required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'New York Codes, Rules and Regulations (NYCRR) Title 8 Section 100.10 Home Instruction',
@@ -1532,7 +1539,6 @@ const states: StateRequirement[] = [
     state: 'North Carolina',
     slug: 'north-carolina',
     abbreviation: 'NC',
-    regulatoryLevel: 'low',
     summary: 'North Carolina requires parents to file a notice of intent with the state and maintain attendance and immunization records. Annual standardized testing is required, and records must be available for state inspection.',
     legalOptions: [
       {
@@ -1553,6 +1559,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Maintain attendance and immunization records. Keep test records for at least one year.',
     teacherQualifications: 'Parent must have a high school diploma or equivalent.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'North Carolina Division of Non-Public Education Home School Requirements',
@@ -1579,7 +1586,6 @@ const states: StateRequirement[] = [
     state: 'North Dakota',
     slug: 'north-dakota',
     abbreviation: 'ND',
-    regulatoryLevel: 'moderate',
     summary: 'North Dakota requires a yearly statement of intent, instruction in the subjects taught in public schools for 4 hours a day and 175 days a year, and standardized tests in grades 4, 6, 8, and 10 unless the parent qualifies for an exemption.',
     legalOptions: [
       {
@@ -1604,6 +1610,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep an annual record of courses taken and academic progress assessments, including any test results.',
     teacherQualifications: 'The parent must hold a high school diploma or GED (General Educational Development) diploma, or be monitored by a licensed teacher for the first two years.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'North Dakota Century Code Chapter 15.1-23',
@@ -1624,7 +1631,6 @@ const states: StateRequirement[] = [
     state: 'Ohio',
     slug: 'ohio',
     abbreviation: 'OH',
-    regulatoryLevel: 'low',
     summary: 'Since October 2023, Ohio requires only a notice to the local superintendent with an assurance of instruction in English language arts, mathematics, science, history, government, and social studies. There are no hour, testing, or teacher requirements in the home education law.',
     legalOptions: [
       {
@@ -1645,6 +1651,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No records required by the home education law.',
     teacherQualifications: 'No qualifications required by the home education law.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Ohio Revised Code Section 3321.042',
@@ -1670,7 +1677,6 @@ const states: StateRequirement[] = [
     state: 'Oklahoma',
     slug: 'oklahoma',
     abbreviation: 'OK',
-    regulatoryLevel: 'low',
     summary: 'Oklahoma has minimal homeschool regulations. There is no registration, notification, or approval required. Parents must provide instruction in required subjects for the full term the public schools are in session.',
     legalOptions: [
       {
@@ -1690,6 +1696,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     additionalNotes: 'Oklahoma has no registration, approval, or testing requirements.',
     sources: [
       {
@@ -1713,7 +1720,6 @@ const states: StateRequirement[] = [
     state: 'Oregon',
     slug: 'oregon',
     abbreviation: 'OR',
-    regulatoryLevel: 'moderate',
     summary: 'Oregon requires parents to notify the local education service district (ESD) in writing and to have students tested at grades 3, 5, 8, and 10.',
     legalOptions: [
       {
@@ -1734,6 +1740,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Oregon Revised Statutes Chapter 339 (Section 339.035)',
@@ -1755,7 +1762,6 @@ const states: StateRequirement[] = [
     state: 'Pennsylvania',
     slug: 'pennsylvania',
     abbreviation: 'PA',
-    regulatoryLevel: 'high',
     summary: 'Pennsylvania has detailed requirements including an affidavit of intent, educational objectives, annual portfolio review by an approved evaluator, and standardized testing at certain grades.',
     legalOptions: [
       {
@@ -1782,6 +1788,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
     teacherQualifications: 'The supervising parent must have a high school diploma or its equivalent.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Pennsylvania Department of Education Home Education and Private Tutoring Guide',
@@ -1808,7 +1815,6 @@ const states: StateRequirement[] = [
     state: 'Rhode Island',
     slug: 'rhode-island',
     abbreviation: 'RI',
-    regulatoryLevel: 'moderate',
     summary: 'Rhode Island requires approval of an at-home instruction plan by the local school committee. The parent and committee agree on how progress will be evaluated.',
     legalOptions: [
       {
@@ -1829,6 +1835,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep attendance registers like those of public schools and return them as required.',
     teacherQualifications: 'No minimum education requirement for parents.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'required',
     additionalNotes: 'Requirements may vary by school district. Contact the local school committee for specific procedures.',
     sources: [
       {
@@ -1851,7 +1858,6 @@ const states: StateRequirement[] = [
     state: 'South Carolina',
     slug: 'south-carolina',
     abbreviation: 'SC',
-    regulatoryLevel: 'moderate',
     summary: 'South Carolina offers three home schooling options: approval by the local school district, membership in the South Carolina Association of Independent Home Schools, or membership in another home school association with at least 50 members.',
     legalOptions: [
       {
@@ -1889,6 +1895,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Options 1 and 3: keep a plan book or diary, a portfolio of work samples, and progress records, with a semiannual progress report (submitted to the district under Option 1).',
     teacherQualifications: 'The parent must hold at least a high school diploma or GED (General Educational Development) certificate. Option 1 also accepts a bachelor\'s degree.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'required' },
+    programApproval: 'some',
     sources: [
       {
         title: 'South Carolina Code Sections 59-65-40, 59-65-45, and 59-65-47',
@@ -1909,7 +1916,6 @@ const states: StateRequirement[] = [
     state: 'South Dakota',
     slug: 'south-dakota',
     abbreviation: 'SD',
-    regulatoryLevel: 'low',
     summary: 'South Dakota requires a one-time Alternative Instruction Notification for each child. Instruction must cover the basic skills of language arts and mathematics, and the instructor does not need to be certified.',
     legalOptions: [
       {
@@ -1930,6 +1936,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No records are required by Section 13-27-3.',
     teacherQualifications: 'The instructor is not required to be certified.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'South Dakota Codified Laws Section 13-27-3',
@@ -1951,7 +1958,6 @@ const states: StateRequirement[] = [
     state: 'Tennessee',
     slug: 'tennessee',
     abbreviation: 'TN',
-    regulatoryLevel: 'moderate',
     summary: 'Tennessee families homeschool independently, with a notice of intent to the local district before each school year, or through a church-related umbrella school, where the parent still teaches at home and the umbrella school handles records and testing. Families can also choose an accredited online school.',
     legalOptions: [
       {
@@ -1979,6 +1985,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Independent home school: keep attendance records, open to inspection by the local director of schools, and submit them to the director at the end of each school year. For umbrella schools, the church-related school keeps records.',
     teacherQualifications: 'Independent home school: the parent must hold a high school diploma or an approved equivalency credential.',
     requires: { noticeRequirement: 'some', subjects: 'none', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Tennessee Department of Education Home Schooling in Tennessee',
@@ -2012,7 +2019,6 @@ const states: StateRequirement[] = [
     state: 'Texas',
     slug: 'texas',
     abbreviation: 'TX',
-    regulatoryLevel: 'low',
     summary: 'Texas treats homeschools as private schools. There is no registration, notification, approval, or testing required. Parents must pursue a course of study that includes good citizenship and the basic subjects.',
     legalOptions: [
       {
@@ -2032,6 +2038,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     additionalNotes: 'Texas homeschool law rests on the 1994 Texas Supreme Court decision in Texas Education Agency v. Leeper, which recognized bona fide home schools as private schools. The Texas Education Agency does not regulate, monitor, approve, or register homeschools.',
     sources: [
       {
@@ -2065,7 +2072,6 @@ const states: StateRequirement[] = [
     state: 'Utah',
     slug: 'utah',
     abbreviation: 'UT',
-    regulatoryLevel: 'low',
     summary: 'Utah requires only a one-time notification to the local school board when a parent withdraws a child from school or chooses not to enroll. State law bars districts from requiring records, instructor credentials, facility inspections, or testing.',
     legalOptions: [
       {
@@ -2085,6 +2091,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Districts may not require records of instruction or attendance.',
     teacherQualifications: 'Districts may not require instructor credentials.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     additionalNotes: 'Utah Code 53G-6-204 (as amended in 2025) replaced the annual affidavit with a one-time notification and prohibits districts from requiring attendance records, instructor credentials, facility inspections, or testing. On request, the local school board must share recommended grade level knowledge and skills.',
     sources: [
       {
@@ -2101,7 +2108,6 @@ const states: StateRequirement[] = [
     state: 'Vermont',
     slug: 'vermont',
     abbreviation: 'VT',
-    regulatoryLevel: 'moderate',
     summary: 'Vermont requires a Notice of Intent or Annual Notice to the Agency of Education, the equivalent of 175 days of instruction, and an end-of-year assessment that families keep on file.',
     legalOptions: [
       {
@@ -2122,6 +2128,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep your Minimum Course of Study and documentation of each student\'s progress.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Vermont Agency of Education Home Study',
@@ -2149,7 +2156,6 @@ const states: StateRequirement[] = [
     state: 'Virginia',
     slug: 'virginia',
     abbreviation: 'VA',
-    regulatoryLevel: 'moderate',
     summary: 'Virginia offers multiple homeschool options. The standard option requires annual notice, instruction by a qualified person, and annual assessment. Religious exemptions and other options have different requirements.',
     legalOptions: [
       {
@@ -2173,6 +2179,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'The parent must meet one of four options: hold a high school diploma, be a teacher with Board-prescribed qualifications, provide a program of study or curriculum, or show the ability to provide an adequate education.',
     requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Code of Virginia Section 22.1-254.1',
@@ -2194,7 +2201,6 @@ const states: StateRequirement[] = [
     state: 'Washington',
     slug: 'washington',
     abbreviation: 'WA',
-    regulatoryLevel: 'moderate',
     summary: 'Washington requires parents to file an annual declaration of intent and to have students tested or assessed annually. Parents must either be supervised by a certified teacher, have college credits, or complete a home-based instruction course.',
     legalOptions: [
       {
@@ -2215,6 +2221,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep test scores or annual assessments and immunization records, and forward them (with any other instructional records) if your child transfers to a school.',
     teacherQualifications: 'The parent must be supervised by a certificated person, have 45 college quarter credit hours (or the semester equivalent), complete a course in home-based instruction, or be deemed qualified by the local superintendent.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Revised Code of Washington 28A.200.010',
@@ -2241,7 +2248,6 @@ const states: StateRequirement[] = [
     state: 'West Virginia',
     slug: 'west-virginia',
     abbreviation: 'WV',
-    regulatoryLevel: 'moderate',
     summary: 'West Virginia requires a one-time notice of intent, instruction in five core subjects, an annual academic assessment, and an instructor with a high school diploma or equivalent.',
     legalOptions: [
       {
@@ -2261,6 +2267,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No specific state requirements, but records are recommended.',
     teacherQualifications: 'The instructor must submit evidence of a high school diploma or equivalent, or a post-secondary degree or certificate.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'West Virginia Department of Education Homeschool State Code',
@@ -2282,7 +2289,6 @@ const states: StateRequirement[] = [
     state: 'Wisconsin',
     slug: 'wisconsin',
     abbreviation: 'WI',
-    regulatoryLevel: 'low',
     summary: 'Wisconsin requires parents to file an annual enrollment statement with the Department of Public Instruction. Instruction must be provided in required subjects, but there are no testing or teacher qualification requirements.',
     legalOptions: [
       {
@@ -2302,6 +2308,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Wisconsin Department of Public Instruction Home-Based Private Educational Programs',
@@ -2324,7 +2331,6 @@ const states: StateRequirement[] = [
     state: 'Wyoming',
     slug: 'wyoming',
     abbreviation: 'WY',
-    regulatoryLevel: 'low',
     summary: 'Wyoming requires a home-based educational program to teach a basic academic program of reading, writing, mathematics, civics, history, literature, and science. No yearly curriculum filing is required.',
     legalOptions: [
       {
@@ -2344,6 +2350,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
     requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Wyoming Statutes Title 21',
@@ -2372,7 +2379,6 @@ const states: StateRequirement[] = [
     state: 'District of Columbia',
     slug: 'district-of-columbia',
     abbreviation: 'DC',
-    regulatoryLevel: 'moderate',
     summary: 'The District of Columbia requires a Notification of Intent to Homeschool at least 15 business days before starting and a continuation notice by August 15 each year. Instruction must cover eight subject areas, parents keep a portfolio for at least one year, and the instructing parent needs a high school diploma or equivalent, or a waiver.',
     legalOptions: [
       {
@@ -2393,6 +2399,7 @@ const states: StateRequirement[] = [
     recordkeepingRequirement: 'Keep a portfolio of the student\'s work and materials for at least one year and make it available for review on request.',
     teacherQualifications: 'The parent must have a high school diploma or its equivalent, or petition for a waiver.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    programApproval: 'none',
     sources: [
       {
         title: 'Office of the State Superintendent of Education Homeschooling',
@@ -2446,6 +2453,8 @@ const commonRequirements: HomeschoolData['commonRequirements'] = [
 ]
 
 const disclaimer = `The information provided on this page is for general informational purposes only and does not constitute legal advice. Homeschool laws and regulations change frequently, and requirements may vary by local school district. Always verify current requirements with your state department of education and consult the official statutes and regulations. Consider consulting with a qualified attorney or homeschool organization for guidance specific to your situation. Lesson Hollow is not responsible for any errors or omissions in this information.`
+
+const states: StateRequirement[] = stateRecords.map(withComputedRegulation)
 
 export const homeschoolData: HomeschoolData = {
   states,

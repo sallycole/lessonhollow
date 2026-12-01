@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/homeschool-requirements`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${SITE_URL}/homeschool-requirements/compare`, changeFrequency: 'monthly', priority: 0.6 },
     { url: `${SITE_URL}/homeschool-requirements/common-ground`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${SITE_URL}/homeschool-requirements/how-we-rate`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE_URL}/press`, changeFrequency: 'monthly', priority: 0.5 },
   ]
 

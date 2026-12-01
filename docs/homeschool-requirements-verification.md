@@ -50,7 +50,7 @@ This document records the verification of each state's homeschool requirements a
 | Montana | ✅ mca.legmt.gov 20-5-111 (OPI page removed) | ✅ mca.legmt.gov 20-5-109 | Notice, Subjects, Hours, Records | Testing, Teacher |
 | Nebraska | ✅ education.ne.gov/fos/exempt-schools | ✅ nebraskalegislature.gov | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | Nevada | ✅ doe.nv.gov | ✅ leg.state.nv.us | Notice, Subjects | Hours, Testing, Records, Teacher |
-| New Hampshire | ✅ education.nh.gov (new URL) | ✅ gencourt.state.nh.us | Notice, Subjects, Hours, Testing, Records, Teacher (all repealed or optional as of July 1, 2026) | None |
+| New Hampshire | ✅ education.nh.gov (new URL) | ✅ gc.nh.gov | Notice, Subjects, Hours, Testing, Records, Teacher (all repealed or optional as of July 1, 2026) | None |
 | New Jersey | ✅ nj.gov/education | ⚠️ Gateway search | Equivalent instruction | Hours, Testing, Records, Teacher |
 | New Mexico | ✅ web.ped.nm.gov | ✅ nmonesource.com | Notice, Subjects, Hours, Testing, Records, Teacher | None |
 | New York | ✅ nysed.gov | ✅ nysenate.gov | Notice, Subjects, Testing, Records | Hours, Teacher |
@@ -662,9 +662,9 @@ This document records the verification of each state's homeschool requirements a
 | Source | URL | Status |
 |--------|-----|--------|
 | Education Dept | https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education | 🔗 HTTP 200 |
-| Statute | https://www.gencourt.state.nh.us/rsa/html/xv/193-a/193-a-mrg.htm | 🔗 HTTP 200 |
+| Statute | https://www.gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm | 🔗 HTTP 200 |
 
-**Field Verification (rechecked by hand against RSA 193-A as amended by HB 1268, effective July 1, 2026):**
+**Field Verification (rechecked by hand against New Hampshire Revised Statutes Annotated (RSA) 193-A as amended by House Bill 1268, effective July 1, 2026). The official current text is on gc.nh.gov; the older gencourt.state.nh.us copy still shows the pre-2026 law:**
 | Field | Status | Citation |
 |-------|--------|----------|
 | Notice | ✅ | 193-A:3: optional declaration, required only on withdrawal from public school or to access public school programs |
@@ -1499,7 +1499,7 @@ This pass started from a question about Texas: the statute we had labeled as the
 - Changed: no field changes
 - Why: Fields were rechecked in the previous pass; this pass added per-field source links.
 - Sources:
-  1. New Hampshire Revised Statutes Annotated (RSA) Chapter 193-A (primary): https://www.gencourt.state.nh.us/rsa/html/xv/193-a/193-a-mrg.htm (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  1. New Hampshire Revised Statutes Annotated (RSA) Chapter 193-A (primary): https://www.gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
   2. New Hampshire Department of Education Home Education: https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education (backs: background only)
 - Not confirmed by a linked source: none
 
@@ -1771,3 +1771,47 @@ The live computed count for minimum days or hours had been 23 of 51 (19 required
 - Changed: instruction text in the Home-Based Educational Program option and in the top-level summary; `requires.instructionRequirement` from required to none
 - Why: The entry said attendance must run the entire time local public schools are in session. That wording is in Wyoming Statutes 21-4-102(a), which covers attendance at a public or private school. Section 21-4-102(b) and the Wyoming Department of Education page require a home-based educational program to provide a basic academic curriculum and do not state a day or hour number.
 - Sources: the same Wyoming Statutes Title 21 PDF and Wyoming Department of Education Homeschooling page already listed on the state page.
+
+## Rhode Island level, New Hampshire sources, and Connecticut upcoming-law wording (2026-11-30)
+
+A later review compared Rhode Island's regulation label, New Hampshire's current law after House Bill 1268, and Connecticut's wording about Public Act 26-37 with official sources. State slugs were not changed. The `lastReviewed` date on Rhode Island, New Hampshire, and Connecticut remains 2026-11-30. Requirement marks did not change, so the computed requirement counts are unchanged. The common ground page computes the high, moderate, and low regulation counts from each state's `regulatoryLevel`, so the high regulation count moves from 3 to 4 when Rhode Island is updated.
+
+#### Rhode Island
+
+- Changed: `regulatoryLevel` from moderate to high. The index page high regulation examples now also name Rhode Island.
+- Why: Rhode Island requires five of the six tracked items (notice, subjects, days or hours, assessment, and records). Only parent qualifications are not required. The law also requires local school committee approval of an at-home instruction plan. That is as many required marks as New York, and it matches the high regulation description (approval, a plan, evaluation, and records). The requirement text was already correct.
+- Sources: the same Rhode Island Department of Education Homeschooling page and Rhode Island General Laws Section 16-19-2 already listed on the state page.
+
+#### New Hampshire
+
+- Changed: source URLs and wording only. `requires` marks stay none for all six fields, and `regulatoryLevel` stays low.
+- Why: House Bill 1268, chaptered as 2026 New Hampshire Laws chapter 297, was signed on July 10, 2026, and its home education provisions took effect on July 1, 2026. Current RSA 193-A:3 says a declaration of home education shall not be required except to obtain access to public school programs under RSA 193:1-c or upon withdrawal from a public school. RSA 193-A:6 (records and annual evaluation) was repealed. The current chapter has no required subject list and no minimum days or hours. That matches the existing none marks. The previous primary link, gencourt.state.nh.us, still shows the pre-2026 law (notice within five business days, a subject list, a portfolio, and an annual evaluation), so it did not contain the current rules. The primary source is now the current statute on gc.nh.gov, with the chaptered House Bill 1268 text added as a second official source. A declaration only upon withdrawal from public school or to use public school programs is explained in the notice text but is not counted as a general notice requirement, which is the same approach used for Wyoming and for Connecticut under current law.
+- Sources:
+  1. New Hampshire Revised Statutes Annotated (RSA) Chapter 193-A (primary): https://www.gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  2. New Hampshire House Bill 1268, chaptered as 2026 New Hampshire Laws chapter 297: https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=1715&sy=2026&txtFormat=html (backs: notice, subjects, instruction, assessment, recordkeeping, teacher qualifications)
+  3. New Hampshire Department of Education Home Education: https://www.education.nh.gov/who-we-are/division-of-education-and-analytic-resources/bureau-educational-opportunities/home-education (backs: background only)
+
+#### Connecticut
+
+- Changed: summary and additional notes only. `requires` marks and `regulatoryLevel` stay as they are (notice none; low regulation).
+- Why: Public Act 26-37 is signed but is not yet in effect for notice. The withdrawal form and child welfare records check begin with the school year starting July 1, 2027, and the annual October 1 form begins with the school year starting July 1, 2028. The page already described those dates. The wording now states that the low regulation label reflects the law now in effect, through the 2026-27 school year, and will be reviewed when the 2027-28 rules take effect. The label should not move to high before July 1, 2027.
+- Sources: the same Connecticut Public Act 26-37, Connecticut General Statutes Section 10-184, and State Department of Education page already listed on the state page.
+
+#### Iowa (checked, no change)
+
+- Official Iowa Code chapter 299A and the Iowa Department of Education private instruction materials confirm that notice depends on the option. Competent Private Instruction Option 1 requires Form A. Competent Private Instruction Option 2 requires Form A only with dual enrollment or optional reporting. Independent Private Instruction has no routine filing; a report is due only if the superintendent or the Department asks in writing. The existing `requires.noticeRequirement` mark of some is correct, so the Iowa entry was not changed.
+
+## Regulation labels computed from a published rule (2026-11-30)
+
+State regulation labels (low, moderate, and high) are no longer set by hand. They are calculated in `src/content/homeschool-requirements/levels.ts` from the same `requires` marks used for the counts, plus one extra field, `programApproval`. The rule is also published on the site at /homeschool-requirements/how-we-rate. Existing state slugs were not changed.
+
+The rule:
+
+- Each of the six tracked requirements is worth 2 points if it is required, 1 point if it applies only under some legal options, and 0 points if it is not required by state law. Recommendations do not count.
+- Program approval is a separate mark. It is true only when a state or local public authority must approve the family's homeschool program itself, not merely receive a notice or affidavit. Joining a private cover school, umbrella school, or association does not, by itself, count. Required program approval is worth 4 points. Approval that applies only under some legal options is worth 2 points.
+- A total of 0 to 4 points is low regulation. A total of 5 to 9 points is moderate regulation. A total of 10 or more points is high regulation. The highest possible score is 16.
+- There are no per-state exceptions. If a label looks surprising, the next step is to recheck the requirement marks against official sources, not to override the label.
+
+Program approval is required in Massachusetts (the district must approve a home schooling plan before the family may begin) and Rhode Island (the local school committee must approve an at-home instruction plan before the family may begin). It applies under some options in Louisiana (the Board of Elementary and Secondary Education home study application, but not the nonpublic school option) and South Carolina (local district approval, but not the association options). Every other state is marked none.
+
+The index, state, compare, and common ground pages all use the computed label. Example state names in the regulation descriptions are also computed. The how-we-rate page lists every state's score and label.
