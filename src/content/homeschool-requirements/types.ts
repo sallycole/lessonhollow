@@ -5,6 +5,7 @@ export type RequirementField =
   | 'assessmentRequirement'
   | 'recordkeepingRequirement'
   | 'teacherQualifications'
+  | 'submissionForReview'
 
 /**
  * How a state treats one requirement, used to compute the counts on the index and common ground pages.
@@ -26,6 +27,7 @@ export type LegalOption = {
   assessmentRequirement?: string
   recordkeepingRequirement?: string
   teacherQualifications?: string
+  submissionForReview?: string
 }
 
 export type StateSource = {
@@ -50,6 +52,12 @@ export type StateRequirementRecord = {
   assessmentRequirement: string
   recordkeepingRequirement: string
   teacherQualifications: string
+  /**
+   * Whether the family must submit plans, progress reports, portfolios, test
+   * results, or evaluations to a public official or school district for review.
+   * Filing a plain notice of intent or enrollment form alone does not count.
+   */
+  submissionForReview: string
   requires: Record<RequirementField, RequirementStatus>
   /**
    * Whether a state or local public authority must approve the family's

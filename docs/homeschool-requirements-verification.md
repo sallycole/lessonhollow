@@ -1896,3 +1896,72 @@ Research follow-up after the first December pass found three more wording fixes.
 - Changed: safety education phrase to the statute's "regular and continuous instruction in the dangers and prevention of fires"
 - Why: Align the already corrected subject lists more closely with 24 P.S. 13-1327.1. The Act 14 "expires in 2026" banner on the statute viewer refers to Section 1218.1 (classroom monitors), not home education.
 
+
+---
+
+## 2026-12-02: Submission for official review and rescoring
+
+**Verification Date:** 2026-12-02  
+**Verified by:** Cloud agent research against official statutes and state education department pages
+
+### Why this pass
+
+The prior scoring treated six ordinary requirements equally (2 points each) plus program approval (4 points), with high regulation at 10 or more. That put North Carolina in the high band with New York even though North Carolina parents keep annual test results at home, while New York families must file an Individualized Home Instruction Plan (IHIP), quarterly reports, and an annual assessment with the district.
+
+### New tracked field
+
+Added `submissionForReview` (`required` / `some` / `none`) for all 50 states and the District of Columbia:
+
+- **required:** the usual option must submit plans, progress reports, portfolios, test results, or evaluations to a public official or school district for review
+- **some:** only under some legal options
+- **none:** no routine filing for review (plain notice of intent does not count; records kept at home and provided only on request do not count)
+
+Each state page shows the field with numbered source refs. Sources listed under `supports` include `submissionForReview` only when the linked page or statute actually states the filing rule or the absence of one.
+
+### New weights and cutoffs
+
+| Item | Required | Some |
+|------|----------|------|
+| Notice, subjects, instruction time, recordkeeping, teacher qualifications | 1 | 0.5 |
+| Testing or assessment | 3 | 1.5 |
+| Program approval | 5 | 2.5 |
+| Submission for official review | 5 | 2.5 |
+
+Labels: low 0 to 6, moderate 7 to 11, high 12 or more. Labels remain computed from data only.
+
+### Counts before and after
+
+| Level | Before (equal-weight rule) | After |
+|-------|----------------------------|-------|
+| Low | 22 | 32 |
+| Moderate | 16 | 13 |
+| High | 13 | 6 |
+
+High after this pass: Maine, Massachusetts, New York, North Dakota, Pennsylvania, Rhode Island.
+
+### States that changed level
+
+- Alabama, California, Iowa, Missouri, Montana, Nebraska, New Mexico, Tennessee, Wisconsin, District of Columbia: moderate to low
+- Colorado, Georgia, Minnesota, North Carolina, South Carolina, Vermont, Washington: high to moderate
+- Maine, New York, North Dakota, Pennsylvania remain high under the new rule; Massachusetts and Rhode Island remain high
+
+(Exact before/after pairs are listed in the pull request report.)
+
+### Notable research notes
+
+- **North Carolina:** Division of Non-Public Education and G.S. 115C-564 require annual testing with results kept at least one year and provided on request. Marked `submissionForReview: none`. Level moves to moderate.
+- **Vermont:** Agency of Education home study page and Act 66 (2023) changes: Minimum Course of Study and end-of-year assessment are kept by the family and are no longer submitted to the Agency. Marked `none`. Level moves to moderate.
+- **Colorado:** C.R.S. 22-33-104.5(3)(f) and the CDE FAQ require filing test or evaluation results with the notice district or a Colorado independent or parochial school under the home-based statute. Umbrella enrollment is outside that rule. Marked `some`.
+- **Minnesota:** Minn. Stat. 120A.22 and 120A.24 require agreeing on the annual test and keeping documentation; scores are not filed yearly for routine review. Marked `none`.
+- **Oregon:** ORS 339.035 requires testing, with scores submitted to the education service district only upon superintendent request. Marked `none`.
+- **Florida, Hawaii, Maine, New York, Pennsylvania, West Virginia:** routine filing of evaluations, progress reports, assessments, or plans to officials. Marked `required` (or `some` where a second legal path avoids filing).
+
+### Home School Legal Defense Association (HSLDA) comparison (confirmed where possible)
+
+From hslda.org/legal map legend and state pages, plus the October 2026 summary table that reports HSLDA tiers:
+
+- HSLDA high: Massachusetts, New York, Pennsylvania, Rhode Island (matches our high set for those four)
+- HSLDA rates North Carolina moderate (matches our new moderate label)
+- HSLDA rates Vermont moderate (matches our new moderate label after the 2023 law change)
+- Our high set also includes Maine and North Dakota; HSLDA's published four-tier summary places those in moderate. We did not hand-adjust scores to force an HSLDA match.
+

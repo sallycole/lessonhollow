@@ -2,9 +2,11 @@ import { describe, expect, it } from 'vitest'
 import { getAllStates } from './data'
 import {
   APPROVAL_POINTS,
+  ASSESSMENT_POINTS,
   HIGH_SCORE_AT,
   MODERATE_SCORE_AT,
-  REQUIREMENT_POINTS,
+  PAPERWORK_POINTS,
+  SUBMISSION_POINTS,
   computeRegulatoryLevel,
   countStatesByLevel,
   exampleStatesForLevel,
@@ -21,6 +23,7 @@ const noneRequires: StateRequirementRecord['requires'] = {
   assessmentRequirement: 'none',
   recordkeepingRequirement: 'none',
   teacherQualifications: 'none',
+  submissionForReview: 'none',
 }
 
 function requiresWith(
@@ -30,10 +33,10 @@ function requiresWith(
 }
 
 describe('regulation scoring rule', () => {
-  it('scores two points for required and one point for some on each field', () => {
-    expect(REQUIREMENT_POINTS.required).toBe(2)
-    expect(REQUIREMENT_POINTS.some).toBe(1)
-    expect(REQUIREMENT_POINTS.none).toBe(0)
+  it('scores ordinary paperwork at one point required and half a point for some', () => {
+    expect(PAPERWORK_POINTS.required).toBe(1)
+    expect(PAPERWORK_POINTS.some).toBe(0.5)
+    expect(PAPERWORK_POINTS.none).toBe(0)
     expect(
       regulationScoreFromParts(
         requiresWith({
@@ -42,56 +45,78 @@ describe('regulation scoring rule', () => {
         }),
         'none',
       ),
+    ).toBe(1.5)
+  })
+
+  it('scores assessment higher than ordinary paperwork', () => {
+    expect(ASSESSMENT_POINTS.required).toBe(3)
+    expect(ASSESSMENT_POINTS.some).toBe(1.5)
+    expect(
+      regulationScoreFromParts(
+        requiresWith({ assessmentRequirement: 'required' }),
+        'none',
+      ),
     ).toBe(3)
   })
 
-  it('adds four points for required program approval and two points for some options', () => {
-    expect(APPROVAL_POINTS.required).toBe(4)
-    expect(APPROVAL_POINTS.some).toBe(2)
+  it('scores program approval and submission for review most heavily', () => {
+    expect(APPROVAL_POINTS.required).toBe(5)
+    expect(APPROVAL_POINTS.some).toBe(2.5)
+    expect(SUBMISSION_POINTS.required).toBe(5)
+    expect(SUBMISSION_POINTS.some).toBe(2.5)
     expect(
-      regulationScoreFromParts(requiresWith({ noticeRequirement: 'required' }), 'required'),
-    ).toBe(6)
+      regulationScoreFromParts(
+        requiresWith({ submissionForReview: 'required' }),
+        'required',
+      ),
+    ).toBe(10)
     expect(
-      regulationScoreFromParts(requiresWith({ noticeRequirement: 'required' }), 'some'),
-    ).toBe(4)
+      regulationScoreFromParts(
+        requiresWith({ submissionForReview: 'some' }),
+        'some',
+      ),
+    ).toBe(5)
   })
 
   it('uses the published thresholds', () => {
-    expect(MODERATE_SCORE_AT).toBe(5)
-    expect(HIGH_SCORE_AT).toBe(10)
+    expect(MODERATE_SCORE_AT).toBe(7)
+    expect(HIGH_SCORE_AT).toBe(12)
     expect(computeRegulatoryLevel(0)).toBe('low')
-    expect(computeRegulatoryLevel(4)).toBe('low')
-    expect(computeRegulatoryLevel(5)).toBe('moderate')
-    expect(computeRegulatoryLevel(9)).toBe('moderate')
-    expect(computeRegulatoryLevel(10)).toBe('high')
-    expect(computeRegulatoryLevel(16)).toBe('high')
+    expect(computeRegulatoryLevel(6.5)).toBe('low')
+    expect(computeRegulatoryLevel(7)).toBe('moderate')
+    expect(computeRegulatoryLevel(11.5)).toBe('moderate')
+    expect(computeRegulatoryLevel(12)).toBe('high')
+    expect(computeRegulatoryLevel(18)).toBe('high')
   })
 
-  it('rates a Massachusetts-like state high because of required program approval', () => {
+  it('rates a Massachusetts-like state high because of approval and submission', () => {
     const score = regulationScoreFromParts(
       requiresWith({
         noticeRequirement: 'required',
         subjects: 'required',
         assessmentRequirement: 'required',
+        submissionForReview: 'required',
       }),
       'required',
     )
-    expect(score).toBe(10)
+    expect(score).toBe(15)
     expect(computeRegulatoryLevel(score)).toBe('high')
   })
 
-  it('rates a four-requirement state with required program approval as high', () => {
+  it('rates a North Carolina-like state moderate when scores stay at home', () => {
     const score = regulationScoreFromParts(
       requiresWith({
         noticeRequirement: 'required',
-        subjects: 'required',
+        instructionRequirement: 'required',
         assessmentRequirement: 'required',
         recordkeepingRequirement: 'required',
+        teacherQualifications: 'required',
+        submissionForReview: 'none',
       }),
-      'required',
+      'none',
     )
-    expect(score).toBe(12)
-    expect(computeRegulatoryLevel(score)).toBe('high')
+    expect(score).toBe(7)
+    expect(computeRegulatoryLevel(score)).toBe('moderate')
   })
 
   it('has no per-state exception: the same inputs always produce the same label', () => {
@@ -107,14 +132,16 @@ describe('regulation scoring rule', () => {
       assessmentRequirement: 'None',
       recordkeepingRequirement: 'None',
       teacherQualifications: 'None',
+      submissionForReview: 'None',
       requires: requiresWith({
         noticeRequirement: 'required',
         subjects: 'required',
         assessmentRequirement: 'required',
+        submissionForReview: 'required',
       }),
       programApproval: 'required',
       sources: [],
-      lastReviewed: '2026-11-30',
+      lastReviewed: '2026-12-02',
     }
     const first = withComputedRegulation(record)
     const second = withComputedRegulation({ ...record, state: 'Another Name', slug: 'another' })
@@ -135,6 +162,11 @@ describe('live state data under the rule', () => {
         regulationScoreFromParts(state.requires, state.programApproval),
       )
       expect(state.regulatoryLevel).toBe(computeRegulatoryLevel(state.regulationScore))
+      expect(state.submissionForReview.length).toBeGreaterThan(0)
+      expect(['required', 'some', 'none']).toContain(state.requires.submissionForReview)
+      expect(
+        state.sources.some((source) => source.supports?.includes('submissionForReview')),
+      ).toBe(true)
     }
   })
 
@@ -163,6 +195,19 @@ describe('live state data under the rule', () => {
     for (const name of ['New York', 'Pennsylvania', 'Massachusetts', 'Rhode Island']) {
       expect(high.has(name), `${name} should be high`).toBe(true)
     }
+  })
+
+  it('rates North Carolina moderate because test results stay at home', () => {
+    const nc = states.find((s) => s.state === 'North Carolina')
+    expect(nc?.requires.submissionForReview).toBe('none')
+    expect(nc?.regulatoryLevel).toBe('moderate')
+  })
+
+  it('has fewer high regulation states than under the prior equal-weight rule', () => {
+    const counts = countStatesByLevel(states)
+    expect(counts.high).toBeLessThan(13)
+    expect(counts.high).toBeGreaterThan(0)
+    expect(counts.low + counts.moderate + counts.high).toBe(51)
   })
 })
 

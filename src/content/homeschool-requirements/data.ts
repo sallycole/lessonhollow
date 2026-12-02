@@ -33,7 +33,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing requirement in state law for either option.',
     recordkeepingRequirement: 'Church school (cover school): the cover school keeps the attendance register and the family reports attendance to it. Private tutor: keep a daily register of instruction hours and attendance.',
     teacherQualifications: 'Church school (cover school): none set by state law; the parent teaches. Private tutor: must hold a certificate issued by the State Superintendent of Education.',
-    requires: { noticeRequirement: 'required', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
+    submissionForReview: 'No routine submission of plans, progress reports, portfolios, or test results to a public official for review. Church school enrollment forms and private tutor statements are notice filings only.',
+    requires: { noticeRequirement: 'required', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'some', teacherQualifications: 'some', submissionForReview: 'none' },
     programApproval: 'none',
     additionalNotes: 'A "church school" or "cover school" in Alabama is not a building your child attends. It is the legal umbrella for homeschooling: the parent chooses the curriculum and teaches at home, and the cover school provides oversight and keeps the records the law requires. Cover schools vary in cost, religious affiliation, and services, so compare a few before enrolling.',
     sources: [
@@ -42,7 +43,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://instructional-services.alsde.edu/homeschool',
         description: 'Official page listing the legal options and the Code of Alabama sections for each',
         primary: true,
-        supports: ['noticeRequirement']
+        supports: ['noticeRequirement', 'submissionForReview']
       },
       {
         title: 'Code of Alabama Section 16-28-3',
@@ -53,13 +54,13 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Code of Alabama Section 16-28-5 (Private Tutor)',
         url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-5',
         description: 'Private tutor certificate, subjects, hours, notice, and register',
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Code of Alabama Section 16-28-7 (Report of Enrollment)',
         url: 'https://alison.legislature.state.al.us/code-of-alabama?section=16-28-7',
         description: 'Church school enrollment and attendance form filed with the local superintendent',
-        supports: ['noticeRequirement']
+        supports: ['noticeRequirement', 'submissionForReview']
       },
       {
         title: 'Code of Alabama Section 16-28-8 (Attendance Register)',
@@ -68,7 +69,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['recordkeepingRequirement']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement']
   },
   {
@@ -97,7 +98,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing required for independent homeschoolers.',
     recordkeepingRequirement: 'No state-mandated recordkeeping for independent homeschoolers.',
     teacherQualifications: 'No qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official for independent homeschooling.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -105,7 +107,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.akleg.gov/basis/statutes.asp?media=print&secStart=14.30.010&secEnd=14.30.010',
         description: 'Compulsory attendance; exemption for a child educated at home by a parent or legal guardian',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Alaska Department of Education and Early Development Alternative Schooling Options',
@@ -113,7 +115,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Explains correspondence programs and independent homeschooling'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Arizona',
@@ -137,7 +139,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond the one-time affidavit of intent.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -145,10 +148,10 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.azleg.gov/ars/15/00802.htm',
         description: 'Compulsory attendance, homeschool definition, required subjects, and the affidavit of intent',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Arkansas',
@@ -171,7 +174,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond the annual Notice of Intent.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -179,7 +183,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://dese.ade.arkansas.gov/Offices/office-of-school-choice-and-parent-empowerment/home-schools/notice-of-intent',
         description: 'Official Notice of Intent deadlines and filing steps',
         primary: true,
-        supports: ['noticeRequirement']
+        supports: ['noticeRequirement', 'submissionForReview']
       },
       {
         title: 'Arkansas Department of Education Home School Rules and Laws',
@@ -187,7 +191,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official list of the Arkansas acts that govern home schools'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -232,7 +236,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing required for private school or PSP options.',
     recordkeepingRequirement: 'Maintain attendance records. Keep faculty and course of study records on file.',
     teacherQualifications: 'Private school: capable of teaching (no credential required). Private tutor: credential required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'some' },
+    submissionForReview: 'No submission of plans, progress reports, portfolios, or test results to a public official for review. The Private School Affidavit is a notice filing only.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'some', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'some', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -245,13 +250,13 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'California Education Code Section 33190',
         url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=33190&lawCode=EDC',
         description: 'Private school affidavit filed between October 1 and 15',
-        supports: ['noticeRequirement']
+        supports: ['noticeRequirement', 'submissionForReview']
       },
       {
         title: 'California Education Code Section 48222',
         url: 'https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48222&lawCode=EDC',
         description: 'Private school exemption: capable teachers, required branches of study, attendance register',
-        supports: ['recordkeepingRequirement', 'teacherQualifications']
+        supports: ['recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'California Education Code Section 51210',
@@ -266,7 +271,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['instructionRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement']
   },
   {
@@ -302,10 +307,11 @@ const stateRecords: StateRequirementRecord[] = [
     noticeRequirement: 'Submit written notice of intent 14 days before starting and annually thereafter.',
     subjects: ['Reading', 'Writing', 'Speaking', 'Mathematics', 'History', 'Civics', 'Literature', 'Science', 'U.S. Constitution'],
     instructionRequirement: 'At least 172 days per year, averaging 4 hours per day.',
-    assessmentRequirement: 'Students must be tested or evaluated at grades 3, 5, 7, 9, and 11.',
+    assessmentRequirement: 'Students must be tested or evaluated at grades 3, 5, 7, 9, and 11. Under the home-based education statute, results are submitted to the school district or to a Colorado independent or parochial school.',
     recordkeepingRequirement: 'Keep permanent records, including attendance, test and evaluation results, and immunization records.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Under the home-based education statute, test or evaluation results at grades 3, 5, 7, 9, and 11 must be submitted to the school district that received the notice of intent, or to a Colorado independent or parochial school (with the school name given to the district). Families enrolled in an independent or parochial umbrella school are not under that filing rule.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'some' },
     programApproval: 'none',
     sources: [
       {
@@ -315,13 +321,19 @@ const stateRecords: StateRequirementRecord[] = [
         primary: true
       },
       {
+        title: 'Colorado Department of Education Homeschool Frequently Asked Questions',
+        url: 'https://ed.cde.state.co.us/choice/homeschool-faq',
+        description: 'Official FAQ: notice, 172 days, subjects, records, and submitting test or evaluation results to the district or an independent or parochial school',
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'submissionForReview']
+      },
+      {
         title: 'Colorado Revised Statutes Title 22 (section 22-33-104.5)',
         url: 'https://leg.colorado.gov/sites/default/files/images/olls/crs2023-title-22.pdf',
         description: 'Home-based education statute, in the 2023 Title 22 printout (search for 22-33-104.5)',
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Connecticut',
@@ -345,7 +357,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No records required by statute. As best practice, the Department suggests an attendance log and a portfolio for each child.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official under current law.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     additionalNotes: 'Public Act 26-37 (House Bill 5468), signed May 26, 2026, renames home instruction "parent-managed learning." Its withdrawal and records check rules start with the school year beginning July 1, 2027, and the annual October 1 form starts with the school year beginning July 1, 2028. The subject list does not change. The State Department of Education page does not yet reflect the new law. This page keeps the low regulation label until the 2027-28 rules take effect.',
     sources: [
@@ -360,7 +373,7 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Connecticut General Statutes Section 10-184',
         url: 'https://www.cga.ct.gov/current/pub/chap_168.htm#sec_10-184',
         description: 'Duties of parents: required subjects and equivalent instruction',
-        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Connecticut Public Act 26-37 (Substitute House Bill 5468)',
@@ -369,7 +382,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Delaware',
@@ -398,15 +411,16 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No standardized testing required for single-family or multi-family schools.',
     recordkeepingRequirement: 'Report enrollment and attendance each year. The Department recommends keeping an academic portfolio (grades, attendance, test scores).',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, portfolios, or assessments for review. Annual enrollment and attendance reporting is registration only.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
         title: 'Delaware Department of Education Homeschools and Private Schools',
         url: 'https://education.delaware.gov/families/k12/homeschools-and-private-schools/',
-        description: 'Official page: homeschool types, annual enrollment and attendance reporting, curriculum, and records guidance',
+        description: 'Official page: homeschool types, annual enrollment and attendance reporting, curriculum, and records guidance; no portfolio or assessment filing for review',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'subjects', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Delaware Code Title 14 Section 2703A',
@@ -415,7 +429,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -447,7 +461,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Annual evaluation required through one of several approved methods.',
     recordkeepingRequirement: 'Maintain a portfolio of records for two years. Submit annual evaluation to superintendent.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Home education families must file a copy of the annual educational evaluation with the district school superintendent each year. The portfolio is kept at home and produced only if the superintendent requests inspection.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'required' },
     programApproval: 'none',
     additionalNotes: 'File notice of termination with superintendent when homeschool program ends.',
     sources: [
@@ -456,7 +471,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.41.html',
         description: 'Home education programs: notice, portfolio, and annual evaluation',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Florida Department of Education Home Education',
@@ -464,7 +479,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home education page with district contacts'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Georgia',
@@ -489,15 +504,16 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Standardized test every three years starting at end of third grade. Parents retain results.',
     recordkeepingRequirement: 'Keep standardized test scores, and write an annual progress assessment report for each student in each required subject.',
     teacherQualifications: 'Parent must have a high school diploma or GED.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'Parents retain standardized test scores and write an annual progress assessment; state law does not require those materials to be submitted to a public official.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
         title: 'Georgia Department of Education Home School Overview',
         url: 'https://url.gadoe.org/intqf',
-        description: 'Official guidance: Declaration of Intent, subjects, 180 days of 4.5 hours, testing, progress reports, and parent diploma',
+        description: 'Official guidance: Declaration of Intent, subjects, 180 days of 4.5 hours, testing (parents retain results), progress reports, and parent diploma',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Georgia Department of Education Home School Information',
@@ -510,7 +526,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Free public access to the Georgia Code; homeschool law is Section 20-2-690'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Hawaii',
@@ -535,7 +551,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Submit an annual progress report. Standardized tests are required in grades 3, 5, 8, and 10; test scores may serve as the progress report for that year.',
     recordkeepingRequirement: 'Keep a record of the planned curriculum: start and end dates, hours of instruction per week, subjects, how mastery is measured, and materials used.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Families must submit an annual progress report to the local public school principal. Standardized test scores in grades 3, 5, 8, and 10 may serve as that report for those years.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'required' },
     programApproval: 'none',
     sources: [
       {
@@ -543,7 +560,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://hawaiipublicschools.org/enrolling-in-school/homeschool/',
         description: 'Official homeschool page: notice, curriculum record, progress reports, and tested grades',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'assessmentRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'subjects', 'assessmentRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Hawaii Revised Statutes Section 302A-1132',
@@ -551,7 +568,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory attendance and its exceptions'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['instructionRequirement', 'teacherQualifications']
   },
   {
@@ -576,7 +593,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state records requirement. The Department recommends keeping your own attendance and work records.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -590,7 +608,7 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Idaho Code Section 33-202',
         url: 'https://legislature.idaho.gov/statutesrules/idstat/Title33/T33CH2/SECT33-202/',
         description: 'Compulsory attendance: instruction in subjects commonly and usually taught in public schools',
-        supports: ['subjects']
+        supports: ['subjects', 'submissionForReview']
       },
       {
         title: 'Idaho Department of Education Home School',
@@ -598,7 +616,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official homeschool page'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['instructionRequirement']
   },
   {
@@ -623,7 +641,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No recordkeeping is required. The State Board strongly encourages keeping good records.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -642,7 +661,7 @@ const stateRecords: StateRequirementRecord[] = [
         title: '105 ILCS 5/26-1',
         url: 'https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K26-1',
         description: 'Compulsory attendance exemption: branches of education taught in public schools, in English',
-        supports: ['subjects', 'instructionRequirement']
+        supports: ['subjects', 'instructionRequirement', 'submissionForReview']
       },
       {
         title: '105 ILCS 5/27-1',
@@ -651,7 +670,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['teacherQualifications']
   },
   {
@@ -675,21 +694,22 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'Keep an accurate daily attendance record, provided on request of the Secretary of Education or the local superintendent.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'No routine submission of plans, reports, portfolios, or assessments. Attendance records are kept and provided on request.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
         title: 'Indiana Department of Education Homeschool Information',
         url: 'https://www.in.gov/doe/students/homeschool-information/',
-        description: 'Official page: optional enrollment reporting and English language instruction',
+        description: 'Official page: optional enrollment reporting and English language instruction; no plan or assessment filing for review',
         primary: true,
-        supports: ['noticeRequirement', 'instructionRequirement']
+        supports: ['noticeRequirement', 'instructionRequirement', 'submissionForReview']
       },
       {
         title: 'Indiana Department of Education Homeschool Frequently Asked Questions',
         url: 'https://drive.google.com/file/d/1B9uAu9is8KSmxfiIRyYu-lMSA4Z2hE9t/view',
-        description: 'Official FAQ linked from the Department page: attendance records, equivalent instruction, 180 days',
-        supports: ['instructionRequirement', 'recordkeepingRequirement']
+        description: 'Official FAQ linked from the Department page: attendance records kept and provided on request, equivalent instruction, 180 days',
+        supports: ['instructionRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Indiana Code Title 20',
@@ -697,7 +717,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Indiana Code compulsory attendance chapter (Sections 20-33-2-20 and 20-33-2-28)'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['subjects', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -735,7 +755,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'An annual evaluation applies only to Competent Private Instruction under Option 2 with dual enrollment or optional reporting.',
     recordkeepingRequirement: 'Not confirmed on a linked official page.',
     teacherQualifications: 'Option 1 uses a licensed practitioner. Option 2 and Independent Private Instruction require no license.',
-    requires: { noticeRequirement: 'some', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'none', teacherQualifications: 'some' },
+    submissionForReview: 'Competent Private Instruction with dual enrollment or optional reporting files an annual assessment with the district. Independent Private Instruction and other paths that file nothing routinely do not submit plans or assessments for review.',
+    requires: { noticeRequirement: 'some', subjects: 'some', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'none', teacherQualifications: 'some', submissionForReview: 'some' },
     programApproval: 'none',
     sources: [
       {
@@ -743,7 +764,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://educateiowa.gov/pk-12/educational-choice/homeschooling',
         description: 'Official page: private instruction options, Form A, 148 days, and Independent Private Instruction subjects',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Iowa Code Chapter 299A',
@@ -751,7 +772,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Private instruction statute'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -775,7 +796,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No state license required, but courses must be taught by competent instructors.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond registering the school name and address.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -783,7 +805,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.ksde.gov/student-success/learning-alternatives/nonaccredited-private-schools',
         description: 'Official homeschool page: registration, competent instructors, hours of instruction, and curriculum',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Kansas Statutes Section 72-3120',
@@ -797,7 +819,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Definition of a nonaccredited private elementary or secondary school'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement']
   },
   {
@@ -822,15 +844,16 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'Keep attendance records and scholarship reports (courses completed and grades), open to inspection by the local Director of Pupil Personnel.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, portfolios, or assessments for review. Attendance and scholarship reports are kept and open to inspection, not routinely filed for academic review.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
         title: 'Kentucky Department of Education Homeschool Information Packet',
         url: 'https://www.education.ky.gov/federal/Documents/Kentucky%20Homeschool%20Information%20Packet.pdf',
-        description: 'Official packet: notification, school term, records, and curriculum',
+        description: 'Official packet: notification, school term, records kept for inspection (not routinely filed for academic review), and curriculum',
         primary: true,
-        supports: ['noticeRequirement', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Kentucky Department of Education Nonpublic Information Packet',
@@ -844,7 +867,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Courses and school calendar for certified private and parochial schools'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement']
   },
   {
@@ -872,7 +895,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No state testing required. Each renewal needs one form of evidence: a curriculum packet, standardized test scores, or a statement from a certified teacher.',
     recordkeepingRequirement: 'Keep enough of the year\'s work (subjects outline, materials list, work samples, or test scores) to provide the renewal documentation.',
     teacherQualifications: 'No teaching certification required; a parent or tutor may teach.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'none' },
+    submissionForReview: 'Board of Elementary and Secondary Education (BESE) approved home study renewals require a curriculum packet, standardized test scores, or a certified teacher statement. The nonpublic school not seeking state approval path does not file that renewal evidence.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'none', submissionForReview: 'some' },
     programApproval: 'some',
     sources: [
       {
@@ -880,7 +904,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://doe.louisiana.gov/docs/default-source/nonpublic-schools/bese-approved-home-study-guidelines-and-instructions.pdf?sfvrsn=6ce0b233_5',
         description: 'Official guidelines: application deadlines, curriculum standard, 180 days, renewal evidence, and teaching',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Louisiana Department of Education Home Study',
@@ -888,7 +912,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home study page with both options'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Maine',
@@ -920,7 +944,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'An annual assessment of academic progress, using one of the forms listed in the statute (such as a standardized achievement test), filed with the September 1 letter.',
     recordkeepingRequirement: 'Keep the information you file until the home instruction program ends, and make it available to the Commissioner on request.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Each subsequent year, the letter of intent filed with local school officials and the Commissioner of Education must enclose one of the statute\'s forms of annual assessment of academic progress.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'required' },
     programApproval: 'none',
     sources: [
       {
@@ -928,7 +953,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://legislature.maine.gov/statutes/20-A/title20-Asec5001-A.html',
         description: 'Home instruction law: notice, 175 days, subjects, annual assessment, and records',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Maine Department of Education Home Instruction',
@@ -936,7 +961,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home instruction page and forms'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Maryland',
@@ -968,7 +993,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Portfolio review by the local school system, usually at the end of each semester and no more than three times per school year, unless supervised by a church school or approved nonpublic school.',
     recordkeepingRequirement: 'Maintain a portfolio of instructional materials and work samples.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Under the local school system path, the portfolio is reviewed by the local school system each semester (no more than three reviews a year). Families supervised by a church school or approved nonpublic school are not under that local portfolio review.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'some' },
     programApproval: 'none',
     sources: [
       {
@@ -976,13 +1002,13 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://regs.maryland.gov/us/md/exec/comar/13A.10.01.01',
         description: 'Home instruction regulation: notice, subjects, regular and thorough instruction, and portfolio review',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Code of Maryland Regulations (COMAR) 13A.10.01.05 Home Instruction Under Supervision',
         url: 'https://regs.maryland.gov/us/md/exec/comar/13A.10.01.05',
         description: 'Home instruction supervised by a church school or approved nonpublic school',
-        supports: ['noticeRequirement', 'assessmentRequirement']
+        supports: ['noticeRequirement', 'assessmentRequirement', 'submissionForReview']
       },
       {
         title: 'Maryland State Department of Education Homeschooling',
@@ -990,7 +1016,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home instruction page and forms'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Massachusetts',
@@ -1015,7 +1041,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'The district reviews the plan, including its method of evaluation; evaluation terms are set by each district\'s approval.',
     recordkeepingRequirement: 'Not confirmed on a linked official page; set by each district\'s approval terms.',
     teacherQualifications: 'Districts may consider the competency of the parent when approving the plan.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'The family must submit a home schooling plan for advance approval by the superintendent or school committee. Evaluation terms are set in that approval.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'required' },
     programApproval: 'required',
     additionalNotes: 'Massachusetts requires advance approval by the local school district. Requirements vary by district per the Charles case ruling. Contact local superintendent for specific requirements.',
     sources: [
@@ -1024,7 +1051,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.doe.mass.edu/homeschool/',
         description: 'Official page: advance district approval, the thoroughness standard, and what districts consider',
         primary: true,
-        supports: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Massachusetts General Laws Chapter 76 Section 1',
@@ -1039,7 +1066,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -1067,7 +1094,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No minimum qualifications, except that the teacher must be the child\'s parent or legal guardian.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official for the home education exemption.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1081,10 +1109,10 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Michigan Compiled Laws Section 380.1561',
         url: 'https://www.legislature.mi.gov/Laws/MCL?objectName=MCL-380-1561',
         description: 'Compulsory attendance and its exemptions, including home education',
-        supports: ['subjects']
+        supports: ['subjects', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
   },
   {
@@ -1110,7 +1138,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Every child ages 7 through 16 must take a nationally norm-referenced standardized achievement test each year, agreed with the superintendent.',
     recordkeepingRequirement: 'Keep documentation that the required subjects are taught and that the annual test was given, including class schedules, copies of instructional materials, and descriptions of how achievement is assessed. Provide test scores if the child enrolls full time in public school.',
     teacherQualifications: 'Each instructor must meet one of five requirements: a Minnesota teaching license, supervision by a licensed teacher, an accredited or recognized school, a bachelor\'s degree, or being the parent of a child who is assessed each year.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'Parents must agree with the superintendent on the annual nationally norm-referenced test and keep documentation that the test was given. Test scores are maintained by the family and provided on transfer or when a compulsory-attendance case begins, not filed each year for routine review.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1118,13 +1147,13 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.revisor.mn.gov/statutes/cite/120A.22',
         description: 'Compulsory instruction: subjects, instructor requirements, and annual assessment',
         primary: true,
-        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Minnesota Statutes Section 120A.24',
         url: 'https://www.revisor.mn.gov/statutes/cite/120A.24',
         description: 'Reports to the superintendent: initial report and annual letter of intent',
-        supports: ['noticeRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Minnesota Department of Education Homeschool',
@@ -1132,7 +1161,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official nonpublic and home school page'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Mississippi',
@@ -1155,15 +1184,16 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No records are required. The Department advises keeping a copy of the enrollment form.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond the annual Certificate of Enrollment.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
         title: 'Mississippi Department of Education Home School',
         url: 'https://mdek12.org/ocsa/home-school/',
-        description: 'Official page: yearly enrollment form due August 15, and recommendations',
+        description: 'Official page: yearly enrollment form due August 15, and recommendations; no plan or assessment filing for review',
         primary: true,
-        supports: ['noticeRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Mississippi State Board of Education Rule 30.7 Home School Guidelines',
@@ -1177,7 +1207,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Department-posted statute PDF; may still show the pre-2026 September 15 deadline, which Senate Bill 2103 changed to August 15'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -1202,7 +1232,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing required.',
     recordkeepingRequirement: 'Keep a plan book, diary, or other written record of subjects taught and activities; a portfolio of work samples; and a record of evaluations of academic progress (or equivalent evidence). These requirements do not apply to students 16 or older.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Parents keep a plan book, portfolio, and progress evaluations at home. No routine submission to a public official for review.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1210,7 +1241,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://revisor.mo.gov/main/OneSection.aspx?section=167.012',
         description: 'Home school definition, 1,000 hours, subjects, and records',
         primary: true,
-        supports: ['subjects', 'instructionRequirement', 'recordkeepingRequirement']
+        supports: ['subjects', 'instructionRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Missouri Revised Statutes Section 167.031',
@@ -1223,7 +1254,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official homeschooling page'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['noticeRequirement', 'assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -1247,7 +1278,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'Keep pupil attendance records and make them available to the county superintendent on request.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, portfolios, or assessments for review. Attendance records are kept and made available to the county superintendent on request.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1255,16 +1287,16 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0090/0200-0050-0010-0090.html',
         description: 'Home school requirements: notice, attendance records, instruction hours, and course of study',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Montana Code Annotated Section 20-5-111',
         url: 'https://mca.legmt.gov/bills/mca/title_0200/chapter_0050/part_0010/section_0110/0200-0050-0010-0110.html',
         description: 'Parent responsibilities: curriculum, time, method, and evaluation',
-        supports: ['assessmentRequirement']
+        supports: ['assessmentRequirement', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['teacherQualifications']
   },
   {
@@ -1289,7 +1321,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping. Keeping attendance, transcript, and immunization records is advised.',
     teacherQualifications: 'No teaching certificate or diploma required. Instructors must not have certain felony convictions (section 79-1601, effective July 18, 2026).',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond the annual Statement of Election and Assurances.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     additionalNotes: 'The Department of Education no longer collects curriculum information (LB 1027, 2024). Rule 13 governing exempt schools took effect June 28, 2026. Legislative Bill 937 (2026) added the instructor felony bar in section 79-1601 and the 14 day investigation hold in section 28-711.01, both effective July 18, 2026.',
     sources: [
@@ -1298,7 +1331,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.education.ne.gov/fos/exempt-schools/',
         description: 'Official exempt school page and forms, including the July 2026 statute notes',
         primary: true,
-        supports: ['noticeRequirement']
+        supports: ['noticeRequirement', 'submissionForReview']
       },
       {
         title: 'Nebraska Department of Education Exempt School Frequently Asked Questions',
@@ -1310,7 +1343,7 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Nebraska Revised Statute 79-1601',
         url: 'https://nebraskalegislature.gov/laws/statutes.php?statute=79-1601',
         description: 'Exempt school statute: basic skills in language arts, mathematics, science, social studies, and health',
-        supports: ['subjects', 'noticeRequirement', 'instructionRequirement', 'teacherQualifications']
+        supports: ['subjects', 'noticeRequirement', 'instructionRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Nebraska Revised Statute 28-711.01',
@@ -1319,7 +1352,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Nevada',
@@ -1343,7 +1376,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No standardized testing required.',
     recordkeepingRequirement: 'No records are required beyond the educational plan, which the parent must be ready to present to a court if required.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'The notice of intent includes an educational plan that the parent must be ready to present to a court if required. That plan is not submitted for routine official review, and there is no progress or score filing.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1351,7 +1385,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.leg.state.nv.us/nrs/NRS-388D.html',
         description: 'Homeschool law: notice of intent (388D.020) and educational plan subjects (388D.050)',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Nevada Department of Education Homeschool Information',
@@ -1359,7 +1393,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official homeschool page'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement', 'teacherQualifications']
   },
   {
@@ -1385,7 +1419,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No evaluation or testing required (annual evaluation repealed July 1, 2026).',
     recordkeepingRequirement: 'No records required.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments. Annual evaluation requirements were repealed effective July 1, 2026.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     additionalNotes: 'House Bill 1268 (2026), also called the Home Education Freedom Act and chaptered as 2026 New Hampshire Laws chapter 297, was signed on July 10, 2026, and its home education provisions took effect on July 1, 2026. It repealed the earlier general notice, subject, record, and annual evaluation requirements. Parents may file an optional certificate of completion with the Department of Education.',
     sources: [
@@ -1394,13 +1429,13 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.gc.nh.gov/rsa/html/XV/193-A/193-A-mrg.htm',
         description: 'Current home education law, as amended effective July 1, 2026: optional declaration and no required subjects, records, or evaluations',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'New Hampshire House Bill 1268, chaptered as 2026 New Hampshire Laws chapter 297',
         url: 'https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=1715&sy=2026&txtFormat=html',
         description: 'Home Education Freedom Act: signed July 10, 2026, with home education provisions effective July 1, 2026',
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'New Hampshire Department of Education Home Education',
@@ -1408,7 +1443,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home education page explaining that commencement and termination notices are no longer required'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'New Jersey',
@@ -1432,7 +1467,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No state or district standardized test is required, and the local board does not review the program.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No teaching certification required.',
-    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments. The local board does not review the program.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1440,10 +1476,10 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.nj.gov/education/safety/nontraditional/faq_homeschool.shtml',
         description: 'Official Q and A: equivalent instruction (quoting N.J.S.A. 18A:38-25), notice, curriculum, testing, and teachers',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -1468,7 +1504,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No standardized testing required.',
     recordkeepingRequirement: 'Maintain immunization records or a waiver for each student.',
     teacherQualifications: 'High school diploma or equivalent required for the instructor.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond annual registration with the Public Education Department.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1476,7 +1513,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://web.ped.nm.gov/bureaus/options-for-parents-and-families/home-schooling/',
         description: 'Official page quoting Sections 22-1-2 and 22-1-2.1: notification, subjects, immunization records, and instructor diploma',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'New Mexico Statutes Sections 22-1-2 and 22-1-2.1',
@@ -1484,7 +1521,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official New Mexico statutes (opens in the state\'s statute viewer)'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['instructionRequirement', 'assessmentRequirement']
   },
   {
@@ -1510,7 +1547,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Annual assessment required. File quarterly reports with school district.',
     recordkeepingRequirement: 'Keep attendance records for each student and file quarterly reports with the district.',
     teacherQualifications: 'Instruction must be given by a competent teacher; no specific credential is required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Families must submit an Individualized Home Instruction Plan (IHIP), quarterly reports, and the annual assessment to the local school district.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'required' },
     programApproval: 'none',
     sources: [
       {
@@ -1518,13 +1556,13 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://govt.westlaw.com/nycrr/Document/I3652de29c22211ddb29d8bee567fca9f?viewType=FullText&originationContext=documenttoc&transitionType=CategoryPageItem&contextData=(sc.Default)',
         description: 'Home instruction regulation: notice, Individualized Home Instruction Plan (IHIP), subjects, 180 days, hours, quarterly reports, annual assessment, and attendance records',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'New York State Education Department Home Instruction Questions and Answers',
         url: 'https://www.nysed.gov/nonpublic-schools/home-instruction-questions-and-answers',
         description: 'Official Q and A: timelines, IHIP, quarterly reports, attendance records',
-        supports: ['noticeRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'New York State Education Department Home Instruction',
@@ -1538,7 +1576,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['teacherQualifications']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'North Carolina',
@@ -1563,7 +1601,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Each student takes a nationally standardized achievement test every academic year. Keep results for at least one year and provide them to the Division if requested.',
     recordkeepingRequirement: 'Maintain attendance and immunization records. Keep test records for at least one year.',
     teacherQualifications: 'Parent must have a high school diploma or equivalent.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'Annual nationally standardized test results are kept by the parent for at least one year and provided to the Division of Non-Public Education only if requested. There is no routine filing of plans, reports, portfolios, or scores for review.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1571,13 +1610,13 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.doa.nc.gov/divisions/non-public-education/home-schools/requirements-recommendations',
         description: 'Official page: Notice of Intent, nine months, immunization and attendance records, annual testing, and teacher diploma',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'North Carolina General Statute 115C-564',
         url: 'https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/BySection/Chapter_115C/GS_115C-564.pdf',
         description: 'Home school qualifications: annual testing and the instructor\'s high school diploma',
-        supports: ['assessmentRequirement', 'teacherQualifications']
+        supports: ['assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'North Carolina Division of Non-Public Education',
@@ -1585,7 +1624,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Division home page'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'North Dakota',
@@ -1614,7 +1653,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Standardized achievement test in grades 4, 6, 8, and 10, unless the parent is licensed or approved to teach, holds a bachelor\'s degree, passed a national teacher exam, or files a philosophical, moral, or religious objection.',
     recordkeepingRequirement: 'Keep an annual record of courses taken and academic progress assessments, including any test results.',
     teacherQualifications: 'The parent must hold a high school diploma or GED (General Educational Development) diploma, or be monitored by a licensed teacher for the first two years.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'When a standardized achievement test is required in grades 4, 6, 8, or 10, the parent must file the results with the local superintendent (or county superintendent). Parents who qualify for a statutory testing exemption do not file scores.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'required' },
     programApproval: 'none',
     sources: [
       {
@@ -1622,7 +1662,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.ndlegis.gov/cencode/t15-1c23.pdf',
         description: 'Home education law: statement of intent, subjects, hours, records, testing, and parent qualifications',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'North Dakota Department of Public Instruction Home Education',
@@ -1630,7 +1670,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home education page'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Ohio',
@@ -1655,7 +1695,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No assessment required by the home education law.',
     recordkeepingRequirement: 'No records required by the home education law.',
     teacherQualifications: 'No qualifications required by the home education law.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments under the home education law.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1663,7 +1704,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://codes.ohio.gov/ohio-revised-code/section-3321.042',
         description: 'Home education law (House Bill 33, 2023): notice, subjects, and exemption from rules',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Ohio Department of Education and Workforce Home Schooling',
@@ -1676,7 +1717,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory attendance excuses (home education is exempt under 3321.042)'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Oklahoma',
@@ -1700,7 +1741,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official.',
+    requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     additionalNotes: 'Oklahoma has no registration, approval, curriculum approval, or testing requirements. Homeschools are not regulated beyond the compulsory attendance rule that other means of education cover the full public school term.',
     sources: [
@@ -1709,7 +1751,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://oklahoma.gov/education/services/school-governance/osde-compliance-services/school-choice/home-school.html',
         description: 'Official page: recommendations are not required by law; suggested notice, subject list, and 180 day guidance',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'submissionForReview']
       },
       {
         title: 'Oklahoma Statutes Title 70 Section 10-105',
@@ -1718,7 +1760,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['instructionRequirement']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -1744,7 +1786,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Your child must take an approved comprehensive exam in grades 3, 5, 8, and 10, given by a qualified neutral person.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'Approved comprehensive exams are required in grades 3, 5, 8, and 10, but scores are retained by the family and submitted to the education service district only upon request of the superintendent.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1752,7 +1795,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.oregonlegislature.gov/bills_laws/ors/ors339.html',
         description: 'Section 339.035: written notice to the ESD and testing in grades 3, 5, 8, and 10',
         primary: true,
-        supports: ['noticeRequirement', 'assessmentRequirement']
+        supports: ['noticeRequirement', 'assessmentRequirement', 'submissionForReview']
       },
       {
         title: 'Oregon Department of Education Home Schooling',
@@ -1760,7 +1803,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home schooling page'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['subjects', 'instructionRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -1792,7 +1835,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'A written evaluation of each student by a qualified evaluator, submitted to the district by June 30 each year. Students in grades 3, 5, and 8 take the statewide tests or an approved standardized test.',
     recordkeepingRequirement: 'Keep a portfolio with a log of reading materials, work samples, and any test results, which the evaluator reviews.',
     teacherQualifications: 'The supervising parent must have a high school diploma or its equivalent.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'A written evaluation of each student by a qualified evaluator must be submitted to the district superintendent by June 30 each year. The evaluator reviews the portfolio, and in grades 3, 5, and 8 the portfolio includes required test results.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'required' },
     programApproval: 'none',
     sources: [
       {
@@ -1800,22 +1844,22 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/home-education-and-private-tutoring/home%20education%20and%20private%20tutoring%20guide.pdf',
         description: 'Official guide: affidavit, subjects, 180 days or 900 and 990 hours, evaluation, testing, portfolio, and supervisor diploma',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Pennsylvania Department of Education Basic Education Circular: Home Education Program',
         url: 'https://www.pa.gov/agencies/education/resources/policies-acts-and-laws/basic-education-circulars-becs/purdons-statutes/home-education-program',
         description: 'Department circular: August 1 affidavit, June 30 evaluation, and grade 3, 5, and 8 tests',
-        supports: ['noticeRequirement', 'assessmentRequirement']
+        supports: ['noticeRequirement', 'assessmentRequirement', 'submissionForReview']
       },
       {
         title: 'Pennsylvania Statutes Title 24 Section 13-1327.1',
         url: 'https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/1949/0/0014.013.000.027.001..HTM',
         description: 'Home education program statute: required elementary and secondary courses, days or hours, evaluation, and supervisor diploma',
-        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Rhode Island',
@@ -1840,7 +1884,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'The parent and school committee agree on how progress will be evaluated, which may include testing at regular intervals.',
     recordkeepingRequirement: 'Keep attendance registers like those of public schools and return them as required.',
     teacherQualifications: 'No minimum education requirement for parents.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'The at-home instruction plan must be approved by the local school committee before instruction begins, and attendance registers are returned as required. Progress evaluation methods are agreed with the school committee.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'required' },
     programApproval: 'required',
     additionalNotes: 'Requirements may vary by school district. Contact the local school committee for specific procedures.',
     sources: [
@@ -1849,16 +1894,16 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://ride.ri.gov/students-families/education-programs/home-schooling',
         description: 'Official page: local approval, requirements, evaluation, and parent qualifications',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Rhode Island General Laws Section 16-19-2',
         url: 'https://webserver.rilegislature.gov/statutes/TITLE16/16-19/16-19-2.htm',
         description: 'Approval requirements: attendance period, registers, and required subjects',
-        supports: ['subjects', 'instructionRequirement', 'recordkeepingRequirement']
+        supports: ['subjects', 'instructionRequirement', 'recordkeepingRequirement', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'South Carolina',
@@ -1900,7 +1945,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Option 1: students take the annual statewide tests. Options 2 and 3: no state testing in the statute; the association sets its own academic standards.',
     recordkeepingRequirement: 'Options 1 and 3: keep a plan book or diary, a portfolio of work samples, and progress records, with a semiannual progress report (submitted to the district under Option 1).',
     teacherQualifications: 'The parent must hold at least a high school diploma or GED (General Educational Development) certificate. Option 1 also accepts a bachelor\'s degree.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'required' },
+    submissionForReview: 'Option 1 (district approval) requires a semiannual progress report submitted to the local school district. Options 2 and 3 (home school associations) do not file those progress reports with the district.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'required', submissionForReview: 'some' },
     programApproval: 'some',
     sources: [
       {
@@ -1908,7 +1954,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.scstatehouse.gov/code/t59c065.php',
         description: 'The three home schooling options and their requirements',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'South Carolina Department of Education Home Schooling',
@@ -1916,7 +1962,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home schooling page'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'South Dakota',
@@ -1941,7 +1987,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing is required by Section 13-27-3.',
     recordkeepingRequirement: 'No records are required by Section 13-27-3.',
     teacherQualifications: 'The instructor is not required to be certified.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond the Alternative Instruction Notification.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -1949,7 +1996,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://sdlegislature.gov/Statutes/13-27-3',
         description: 'Alternative instruction: notification, basic skills, and instructor rules',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'South Dakota Department of Education Home Schooling',
@@ -1958,7 +2005,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'teacherQualifications']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Tennessee',
@@ -1990,7 +2037,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Independent home school students in grades 5, 7, and 9 take a parent-selected nationally normed standardized test in English language arts and mathematics, or the same state board-approved assessment required of public school students. Public Chapter 912 (House Bill 1729), effective May 1, 2026, deleted the former low-score consultation, remediation, and forced-enrollment rules. The Classic Learning Test is recognized alongside the ACT and SAT for certain statewide purposes, and CLT10 is among the preparatory exams home school students may take at a public school if space is available.',
     recordkeepingRequirement: 'Independent home school: keep attendance records, open to inspection by the local director of schools, and submit them to the director at the end of each school year. For umbrella schools, the church-related school keeps records.',
     teacherQualifications: 'Independent home school: the parent must hold a high school diploma or an approved equivalency credential.',
-    requires: { noticeRequirement: 'some', subjects: 'none', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'some' },
+    submissionForReview: 'Independent home school students in grades 5, 7, and 9 must have standardized test results provided to the local director of schools and the State Board of Education. Church-related umbrella school students are not under that independent home school testing and filing rule.',
+    requires: { noticeRequirement: 'some', subjects: 'none', instructionRequirement: 'some', assessmentRequirement: 'some', recordkeepingRequirement: 'some', teacherQualifications: 'some', submissionForReview: 'some' },
     programApproval: 'none',
     sources: [
       {
@@ -1998,7 +2046,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://www.tn.gov/education/families/school-options/home-schooling-in-tn.html',
         description: 'Official page: options, notice of intent, testing grades, and parent credential',
         primary: true,
-        supports: ['noticeRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Tennessee Code Annotated (free public access)',
@@ -2009,7 +2057,7 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Tennessee Department of Education Independent Home School Requirements',
         url: 'https://www.tn.gov/content/dam/tn/education/nonpublic/Independent_Home_School_Requirements.pdf',
         description: 'Official summary: 4 hours a day for 180 days, attendance records, and the two testing options for grades 5, 7, and 9',
-        supports: ['instructionRequirement', 'recordkeepingRequirement', 'assessmentRequirement']
+        supports: ['instructionRequirement', 'recordkeepingRequirement', 'assessmentRequirement', 'submissionForReview']
       },
       {
         title: 'Tennessee House Bill 1729 / Public Chapter 912 (2026)',
@@ -2021,10 +2069,10 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Tennessee HB 1729 House Amendment 1 (HA0714)',
         url: 'https://www.capitol.tn.gov/Bills/114/Amend/HA0714.pdf',
         description: 'Enacted substitute text: rewritten Section 49-6-3050(b)(5) testing options and deletion of (b)(6)',
-        supports: ['assessmentRequirement']
+        supports: ['assessmentRequirement', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['subjects']
   },
   {
@@ -2049,7 +2097,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     additionalNotes: 'Texas homeschool law rests on the 1994 Texas Supreme Court decision in Texas Education Agency v. Leeper, which recognized bona fide home schools as private schools. The Texas Education Agency does not regulate, monitor, approve, or register homeschools.',
     sources: [
@@ -2069,7 +2118,7 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Texas Education Agency v. Leeper, 893 S.W.2d 432 (Tex. 1994)',
         url: 'https://www.courtlistener.com/opinion/1528595/texas-education-agency-v-leeper/',
         description: 'Texas Supreme Court decision recognizing bona fide home schools as private schools (free copy on CourtListener)',
-        supports: ['subjects', 'instructionRequirement']
+        supports: ['subjects', 'instructionRequirement', 'submissionForReview']
       },
       {
         title: 'Texas Education Code Section 25.086 (private school exemption)',
@@ -2077,7 +2126,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory attendance exemption for private or parochial schools that teach good citizenship. It does not list the other subjects.'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -2102,7 +2151,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Parents evaluate their own instruction. Districts may not require standardized or other testing.',
     recordkeepingRequirement: 'Districts may not require records of instruction or attendance.',
     teacherQualifications: 'Districts may not require instructor credentials.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments. Districts may not require testing or instructional records.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     additionalNotes: 'Utah Code 53G-6-204 (as amended in 2025) replaced the annual affidavit with a one-time notification and prohibits districts from requiring attendance records, instructor credentials, facility inspections, or testing. On request, the local school board must share recommended grade level knowledge and skills.',
     sources: [
@@ -2111,10 +2161,10 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://le.utah.gov/xcode/Title53G/Chapter6/53G-6-S204.html',
         description: 'Home school exemption: notification and limits on district requirements',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'Vermont',
@@ -2139,7 +2189,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Assess each student at the end of the school year and keep the result. It is no longer sent to the Agency unless you want it reviewed.',
     recordkeepingRequirement: 'Keep your Minimum Course of Study and documentation of each student\'s progress.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none' },
+    submissionForReview: 'Since July 1, 2023, families attest that they maintain a Minimum Course of Study and an end-of-year assessment, but those materials are kept by the family and are no longer submitted to the Agency of Education for review. First-time enrollment may include a public school record or Independent Professional Evidence about disability status, which is not an academic plan or progress review.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -2147,7 +2198,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://education.vermont.gov/vermont-schools/school-operations/home-study',
         description: 'Official page: Notice of Intent, 175 days, end-of-year assessment, and records after the July 2023 changes',
         primary: true,
-        supports: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Vermont Statutes Title 16 Section 166b',
@@ -2158,10 +2209,10 @@ const stateRecords: StateRequirementRecord[] = [
         title: 'Vermont Statutes Title 16 Section 906',
         url: 'https://legislature.vermont.gov/statutes/section/16/023/00906',
         description: 'Minimum course of study for public schools, independent schools, and home study programs',
-        supports: ['subjects']
+        supports: ['subjects', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['teacherQualifications']
   },
   {
@@ -2190,7 +2241,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'By August 1 after each school year, give the superintendent a standardized test composite at or above the fourth stanine (or equivalent ACT, SAT, or PSAT score), or an evaluation showing adequate progress.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'The parent must meet one of four options: hold a high school diploma, be a teacher with Board-prescribed qualifications, provide a program of study or curriculum, or show the ability to provide an adequate education.',
-    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
+    submissionForReview: 'Under the home instruction statute, evidence of progress (a standardized test composite or an evaluation) must be given to the division superintendent by August 1 after each school year. Religious exemption under a separate statute does not require that filing.',
+    requires: { noticeRequirement: 'required', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required', submissionForReview: 'some' },
     programApproval: 'none',
     sources: [
       {
@@ -2198,7 +2250,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://law.lis.virginia.gov/vacode/title22.1/chapter14/section22.1-254.1/',
         description: 'Home instruction law: notice, qualifications, and annual evidence of progress',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'Virginia Department of Education Home Instruction',
@@ -2206,7 +2258,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home instruction page'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -2232,7 +2284,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Each year, a standardized achievement test approved by the State Board of Education, or an assessment by a certificated person.',
     recordkeepingRequirement: 'Keep test scores or annual assessments and immunization records, and forward them (with any other instructional records) if your child transfers to a school.',
     teacherQualifications: 'The parent must be supervised by a certificated person, have 45 college quarter credit hours (or the semester equivalent), complete a course in home-based instruction, or be deemed qualified by the local superintendent.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'Annual standardized test scores or certificated assessments are kept in the child\'s permanent records and forwarded if the child transfers to a school. They are not filed with the district for routine review.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -2240,7 +2293,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://app.leg.wa.gov/rcw/default.aspx?cite=28A.200.010',
         description: 'Parent duties: annual declaration by September 15, records, and annual testing',
         primary: true,
-        supports: ['noticeRequirement', 'assessmentRequirement', 'recordkeepingRequirement']
+        supports: ['noticeRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'submissionForReview']
       },
       {
         title: 'Revised Code of Washington 28A.225.010',
@@ -2254,7 +2307,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Official home-based instruction page'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   },
   {
     state: 'West Virginia',
@@ -2278,7 +2331,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'Obtain an academic assessment every year (standardized test, public school testing, portfolio review by a certified teacher, or an agreed alternative). Submit results for grades 3, 5, 8, and 11 to the county superintendent by June 30.',
     recordkeepingRequirement: 'No specific state requirements, but records are recommended.',
     teacherQualifications: 'The instructor must submit evidence of a high school diploma or equivalent, or a post-secondary degree or certificate.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required' },
+    submissionForReview: 'Academic assessment results for grades 3, 5, 8, and 11 must be submitted to the county superintendent by June 30.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'required', recordkeepingRequirement: 'none', teacherQualifications: 'required', submissionForReview: 'required' },
     programApproval: 'none',
     sources: [
       {
@@ -2286,7 +2340,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://wvde.us/academics/school-choice/homeschool-state-code',
         description: 'Official page summarizing Section 18-8-1: notice, subjects, credentials, and assessment',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'West Virginia Code Section 18-8-1',
@@ -2294,7 +2348,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'Compulsory school attendance and home instruction'
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
@@ -2319,15 +2373,16 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments beyond the annual PI-1206 Homeschool Enrollment Report.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
         title: 'Wisconsin Department of Public Instruction Home-Based Private Educational Programs',
         url: 'https://dpi.wi.gov/parental-education-options/home-based',
-        description: 'Official page: PI-1206 each year, 875 hours, and six subject areas',
+        description: 'Official page: PI-1206 each year, 875 hours, and six subject areas; no plan or assessment filing for review',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'submissionForReview']
       },
       {
         title: 'Wisconsin Statutes Section 118.165',
@@ -2336,7 +2391,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['subjects', 'instructionRequirement']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -2361,7 +2416,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing or assessment required.',
     recordkeepingRequirement: 'No state-mandated recordkeeping.',
     teacherQualifications: 'No specific qualifications required.',
-    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none' },
+    submissionForReview: 'No submission of plans, reports, portfolios, or assessments to a public official under current home-based education law.',
+    requires: { noticeRequirement: 'none', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -2369,7 +2425,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://wyoleg.gov/statutes/compress/title21.pdf',
         description: 'Sections 21-4-101 and 21-4-102: basic academic program subjects, home-based program rule, and withdrawal',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'submissionForReview']
       },
       {
         title: 'Wyoming Department of Education Homeschooling',
@@ -2384,7 +2440,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement']
       }
     ],
-    lastReviewed: '2026-12-01',
+    lastReviewed: '2026-12-02',
     unverifiedItems: ['assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
   },
   {
@@ -2410,7 +2466,8 @@ const stateRecords: StateRequirementRecord[] = [
     assessmentRequirement: 'No testing required. The Office of the State Superintendent of Education may review the portfolio on request.',
     recordkeepingRequirement: 'Keep a portfolio of the student\'s work and materials for at least one year and make it available for review on request.',
     teacherQualifications: 'The parent must have a high school diploma or its equivalent, or petition for a waiver.',
-    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required' },
+    submissionForReview: 'The portfolio is kept for at least one year and made available for review only if the Office of the State Superintendent of Education requests it. There is no routine filing of plans, reports, or assessments.',
+    requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'required', teacherQualifications: 'required', submissionForReview: 'none' },
     programApproval: 'none',
     sources: [
       {
@@ -2418,7 +2475,7 @@ const stateRecords: StateRequirementRecord[] = [
         url: 'https://osse.dc.gov/page/homeschooling-district-local-requirements',
         description: 'Official homeschool page: notification, subjects, portfolio, and parent requirements',
         primary: true,
-        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications']
+        supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       },
       {
         title: 'DC Code Section 38-202',
@@ -2426,7 +2483,7 @@ const stateRecords: StateRequirementRecord[] = [
         description: 'District of Columbia compulsory attendance law'
       }
     ],
-    lastReviewed: '2026-12-01'
+    lastReviewed: '2026-12-02'
   }
 ]
 
@@ -2461,6 +2518,11 @@ const commonRequirements: HomeschoolData['commonRequirements'] = [
     field: 'teacherQualifications',
     category: 'Parent Qualifications',
     description: 'The teaching parent must hold a credential such as a high school diploma or a GED certificate, or meet one of several qualification options.'
+  },
+  {
+    field: 'submissionForReview',
+    category: 'Submission for Official Review',
+    description: 'The family must submit plans, progress reports, portfolios, test results, or evaluations to a public official or school district for review. Filing a plain notice of intent does not count.'
   }
 ]
 

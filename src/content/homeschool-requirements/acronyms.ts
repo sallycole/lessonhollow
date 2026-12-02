@@ -62,6 +62,7 @@ export const REQUIREMENT_FIELDS: RequirementField[] = [
   'assessmentRequirement',
   'recordkeepingRequirement',
   'teacherQualifications',
+  'submissionForReview',
 ]
 
 export const REQUIREMENT_FIELD_LABELS: Record<RequirementField, string> = {
@@ -71,4 +72,5 @@ export const REQUIREMENT_FIELD_LABELS: Record<RequirementField, string> = {
   assessmentRequirement: 'Testing or assessment',
   recordkeepingRequirement: 'Recordkeeping',
   teacherQualifications: 'Teacher qualifications',
+  submissionForReview: 'Submission for official review',
 }

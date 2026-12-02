@@ -179,6 +179,13 @@ export default async function StateHomeschoolPage({ params }: Props) {
               {renderSourceRefs(state, 'teacherQualifications', src)}
             </dd>
           </div>
+          <div>
+            <dt>Submission for official review</dt>
+            <dd>
+              {x(state.submissionForReview)}
+              {renderSourceRefs(state, 'submissionForReview', src)}
+            </dd>
+          </div>
         </dl>
       </section>
 
