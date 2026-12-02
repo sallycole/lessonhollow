@@ -11,12 +11,10 @@ import {
   SUBMISSION_POINTS,
   MODERATE_SCORE_AT,
   HIGH_SCORE_AT,
-  PAPERWORK_FIELDS_IN_SCORE,
   REQUIREMENT_FIELDS_IN_SCORE,
   SCORED_FIELD_LABELS,
   getRegulatoryLevelLabel,
   getRegulatoryLevelColor,
-  getApprovalLabel,
   countStatesByLevel,
   formatNameList,
   statesInLevel,
@@ -54,9 +52,7 @@ export const metadata: Metadata = {
 }
 
 export default function HowWeRatePage() {
-  const states = [...getAllStates()].sort(
-    (a, b) => b.regulationScore - a.regulationScore || a.state.localeCompare(b.state),
-  )
+  const states = [...getAllStates()].sort((a, b) => a.state.localeCompare(b.state))
   const total = getJurisdictionCount()
   const counts = countStatesByLevel(states)
   const highNames = statesInLevel(states, 'high').map((s) => s.state)
@@ -102,7 +98,7 @@ export default function HowWeRatePage() {
       </section>
 
       <section className="rating-rules">
-        <h2>The things we track</h2>
+        <h2>The Things We Track and How We Score Them</h2>
         <p>
           For each state we read the official sources and mark whether families using the usual homeschool option must meet each of these requirements. If a rule applies only under some legal options, we mark it as some. Recommendations and best practices do not count.
         </p>
@@ -110,9 +106,8 @@ export default function HowWeRatePage() {
           {REQUIREMENT_FIELDS_IN_SCORE.map((field) => (
             <li key={field}>{SCORED_FIELD_LABELS[field]}</li>
           ))}
+          <li>Program approval</li>
         </ol>
-
-        <h2>How points work</h2>
         <p>
           Ordinary paperwork that families keep at home weighs the least. For notice or registration, required subjects, instruction days or hours, recordkeeping, and teacher qualifications, we add {PAPERWORK_POINTS.required} point if the item is required, half a point if it applies only under some options, and {PAPERWORK_POINTS.none} points if it is not required by state law.
         </p>
@@ -124,9 +119,6 @@ export default function HowWeRatePage() {
         </p>
         <p>
           Submission for official review means the family must turn in plans, progress reports, portfolios, test results, or evaluations to a public official or school district for review. Filing a notice, an affidavit, or a declaration of intent alone does not count as submission for review. That filing is the notice field. Joining a private cover school, umbrella school, or association does not, by itself, count as program approval or as submission for review.
-        </p>
-        <p>
-          The ordinary paperwork items we score are {formatNameList(PAPERWORK_FIELDS_IN_SCORE.map((field) => SCORED_FIELD_LABELS[field].toLowerCase()))}.
         </p>
 
         <h2>The thresholds</h2>
@@ -164,8 +156,6 @@ export default function HowWeRatePage() {
               <tr>
                 <th scope="col">State</th>
                 <th scope="col">Points</th>
-                <th scope="col">Program approval</th>
-                <th scope="col">Submission for review</th>
                 <th scope="col">Label</th>
               </tr>
             </thead>
@@ -176,8 +166,6 @@ export default function HowWeRatePage() {
                     <Link href={`/homeschool-requirements/${state.slug}`}>{state.state}</Link>
                   </th>
                   <td>{state.regulationScore}</td>
-                  <td>{getApprovalLabel(state.programApproval)}</td>
-                  <td>{getApprovalLabel(state.requires.submissionForReview)}</td>
                   <td>
                     <span className={`regulatory-badge ${getRegulatoryLevelColor(state.regulatoryLevel)}`}>
                       {getRegulatoryLevelLabel(state.regulatoryLevel)}
@@ -188,11 +176,6 @@ export default function HowWeRatePage() {
             </tbody>
           </table>
         </div>
-        <p className="count-rule">
-          <small>
-            Program approval and submission for review are listed as required, some options, or not required. These labels are based on state law, not on how a local district may apply that law.
-          </small>
-        </p>
       </section>
 
       <section className="related-links">
