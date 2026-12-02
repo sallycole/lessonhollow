@@ -3,7 +3,6 @@ import Link from 'next/link'
 import {
   getAllStates,
   homeschoolData,
-  getJurisdictionCount,
   HOW_WE_RATE_PATH,
   PAPERWORK_POINTS,
   ASSESSMENT_POINTS,
@@ -12,14 +11,9 @@ import {
   MODERATE_SCORE_AT,
   HIGH_SCORE_AT,
   PAPERWORK_FIELDS_IN_SCORE,
-  REQUIREMENT_FIELDS_IN_SCORE,
   SCORED_FIELD_LABELS,
   getRegulatoryLevelLabel,
   getRegulatoryLevelColor,
-  countStatesByLevel,
-  formatNameList,
-  statesInLevel,
-  maxRegulationScore,
 } from '@/content/homeschool-requirements'
 import { SITE_URL, SITE_NAME, trimMetaDescription } from '@/lib/seo'
 import { JsonLd } from '@/components/json-ld'
@@ -91,10 +85,6 @@ const SCORECARD_ROWS: ScorecardRow[] = [
 
 export default function HowWeRatePage() {
   const states = [...getAllStates()].sort((a, b) => a.state.localeCompare(b.state))
-  const total = getJurisdictionCount()
-  const counts = countStatesByLevel(states)
-  const highNames = statesInLevel(states, 'high').map((s) => s.state)
-  const maxScore = maxRegulationScore()
 
   const articleData = {
     '@context': 'https://schema.org',
@@ -120,115 +110,56 @@ export default function HowWeRatePage() {
       </nav>
 
       <section className="common-hero">
-        <hgroup>
-          <h1>How We Rate Homeschool Regulation</h1>
-          <p>
-            Every state and the District of Columbia gets a low, moderate, or high regulation label. Those labels are calculated from the same published rules, using each state&apos;s law. They are not assigned by hand, and they do not reflect how a particular school district applies the law in practice.
-          </p>
-        </hgroup>
+        <h1>How We Rate Homeschool Regulation</h1>
       </section>
 
-      <section className="common-disclaimer">
-        <details>
-          <summary>Important legal notice</summary>
-          <p>{homeschoolData.disclaimer}</p>
-        </details>
-      </section>
-
-      <section className="rating-scorecard" aria-labelledby="rating-scorecard-heading">
-        <h2 id="rating-scorecard-heading">Point system at a glance</h2>
-        <p>
-          Here is the quick scorecard. Always Required means every family on the usual homeschool path must meet it. Sometimes Required means it applies only under some of the state&apos;s legal homeschool options.
-        </p>
-        <div className="rating-scorecard-wrap">
-          <table className="rating-scorecard-table">
-            <caption>Points added for each tracked requirement</caption>
-            <thead>
-              <tr>
-                <th scope="col">Requirement</th>
-                <th scope="col">Always Required</th>
-                <th scope="col">Sometimes Required</th>
-              </tr>
-            </thead>
-            <tbody>
-              {SCORECARD_ROWS.map((row) => (
-                <tr
-                  key={row.key}
-                  className={row.heavy ? 'rating-scorecard-heavy' : undefined}
-                >
-                  <th scope="row">{row.label}</th>
-                  <td>{row.required}</td>
-                  <td>{row.some}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <div className="rating-scorecard-levels" aria-label="Regulation level thresholds">
-          <span className="regulatory-badge regulatory-low">
-            Low 0 to {MODERATE_SCORE_AT - 1}
-          </span>
-          <span className="regulatory-badge regulatory-moderate">
-            Moderate {MODERATE_SCORE_AT} to {HIGH_SCORE_AT - 1}
-          </span>
-          <span className="regulatory-badge regulatory-high">
-            High {HIGH_SCORE_AT} or more
-          </span>
-        </div>
-      </section>
-
-      <section className="rating-rules">
+      <section className="rating-overview">
         <h2>The Things We Track and How We Score Them</h2>
         <p>
-          For each state we read the official sources and mark whether families using the usual homeschool option must meet each of these requirements. If a rule applies only under some legal options, we mark it as some. Recommendations and best practices do not count.
-        </p>
-        <ol className="rating-field-list">
-          {REQUIREMENT_FIELDS_IN_SCORE.map((field) => (
-            <li key={field}>{SCORED_FIELD_LABELS[field]}</li>
-          ))}
-          <li>Program approval</li>
-        </ol>
-        <p>
-          Ordinary paperwork that families keep at home weighs the least. For notice or registration, required subjects, instruction days or hours, recordkeeping, and teacher qualifications, we add {PAPERWORK_POINTS.required} point if the item is required, half a point if it applies only under some options, and {PAPERWORK_POINTS.none} points if it is not required by state law.
-        </p>
-        <p>
-          Testing or assessment adds {ASSESSMENT_POINTS.required} points if required and {ASSESSMENT_POINTS.some} points if it applies only under some options.
-        </p>
-        <p>
-          Two items weigh the most because they mean a public official reviews or approves the family&apos;s program. Required program approval adds {APPROVAL_POINTS.required} points ({APPROVAL_POINTS.some} points if it applies only under some legal options). Required submission for official review adds {SUBMISSION_POINTS.required} points ({SUBMISSION_POINTS.some} points if it applies only under some options).
-        </p>
-        <p>
-          Submission for official review means the family must turn in plans, progress reports, portfolios, test results, or evaluations to a public official or school district for review. Filing a notice, an affidavit, or a declaration of intent alone does not count as submission for review. That filing is the notice field. Joining a private cover school, umbrella school, or association does not, by itself, count as program approval or as submission for review.
+          We read each state&apos;s official sources and add points for every requirement families on the usual homeschool path must meet, with the most points going to rules where a public official approves or reviews the family&apos;s work. The total sets the label, so the same rules always get the same rating.
         </p>
 
-        <h2>The thresholds</h2>
-        <p>
-          We add the points together. The highest possible score is {maxScore}. The label follows the total:
-        </p>
-        <ul className="rating-threshold-list">
-          <li>
-            <span className="regulatory-badge regulatory-low">Low regulation</span>
-            {' '}0 to {MODERATE_SCORE_AT - 1} points
-          </li>
-          <li>
-            <span className="regulatory-badge regulatory-moderate">Moderate regulation</span>
-            {' '}{MODERATE_SCORE_AT} to {HIGH_SCORE_AT - 1} points
-          </li>
-          <li>
-            <span className="regulatory-badge regulatory-high">High regulation</span>
-            {' '}{HIGH_SCORE_AT} or more points
-          </li>
-        </ul>
-        <p>
-          The same inputs always produce the same label. If a state&apos;s law changes, we update the requirement marks, the submission mark, or the approval mark, and the label follows the new total.
-        </p>
+        <div className="rating-scorecard" aria-label="Point system at a glance">
+          <div className="rating-scorecard-wrap">
+            <table className="rating-scorecard-table">
+              <caption>Points added for each tracked requirement</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Requirement</th>
+                  <th scope="col">Always Required</th>
+                  <th scope="col">Sometimes Required</th>
+                </tr>
+              </thead>
+              <tbody>
+                {SCORECARD_ROWS.map((row) => (
+                  <tr
+                    key={row.key}
+                    className={row.heavy ? 'rating-scorecard-heavy' : undefined}
+                  >
+                    <th scope="row">{row.label}</th>
+                    <td>{row.required}</td>
+                    <td>{row.some}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <div className="rating-scorecard-levels" aria-label="Regulation level thresholds">
+            <span className="regulatory-badge regulatory-low">
+              Low 0 to {MODERATE_SCORE_AT - 1}
+            </span>
+            <span className="regulatory-badge regulatory-moderate">
+              Moderate {MODERATE_SCORE_AT} to {HIGH_SCORE_AT - 1}
+            </span>
+            <span className="regulatory-badge regulatory-high">
+              High {HIGH_SCORE_AT} or more
+            </span>
+          </div>
+        </div>
       </section>
 
       <section className="rating-current">
-        <h2>Current labels</h2>
-        <p>
-          Out of {total} jurisdictions, {counts.low} are low regulation, {counts.moderate} are moderate regulation, and {counts.high} are high regulation. The high regulation jurisdictions are {formatNameList(highNames)}.
-        </p>
+        <h2>Current Ratings</h2>
         <div className="rating-table-wrap">
           <table className="rating-table">
             <caption>Regulation score for every state and the District of Columbia</caption>
@@ -257,6 +188,10 @@ export default function HowWeRatePage() {
           </table>
         </div>
       </section>
+
+      <p className="rating-disclaimer">
+        <small>{homeschoolData.disclaimer}</small>
+      </p>
 
       <section className="related-links">
         <h2>Related resources</h2>
