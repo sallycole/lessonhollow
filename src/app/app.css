@@ -8231,18 +8231,87 @@ html {
   filter: brightness(0.97);
 }
 .pico .rating-rules,
-.pico .rating-current {
+.pico .rating-current,
+.pico .rating-scorecard {
   margin-bottom: 2.5rem;
 }
 .pico .rating-rules h2,
-.pico .rating-current h2 {
+.pico .rating-current h2,
+.pico .rating-scorecard h2 {
   font-size: 1.5rem;
   margin-bottom: 1rem;
 }
 .pico .rating-rules p,
-.pico .rating-current p {
+.pico .rating-current p,
+.pico .rating-scorecard > p {
   font-size: 1.125rem;
   max-width: 48rem;
+}
+.pico .rating-scorecard-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0 1rem;
+  max-width: 40rem;
+}
+.pico .rating-scorecard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.125rem;
+}
+.pico .rating-scorecard-table caption {
+  text-align: left;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  margin-bottom: 0.65rem;
+  color: var(--pico-muted-color);
+}
+.pico .rating-scorecard-table th,
+.pico .rating-scorecard-table td {
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  vertical-align: middle;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+}
+.pico .rating-scorecard-table thead th {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0172ad;
+  border-bottom: 2px solid color-mix(in oklab, #0172ad 35%, var(--pico-muted-border-color));
+}
+.pico .rating-scorecard-table tbody th {
+  font-weight: 600;
+}
+.pico .rating-scorecard-table td {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.pico .rating-scorecard-table .rating-scorecard-heavy th,
+.pico .rating-scorecard-table .rating-scorecard-heavy td {
+  background: color-mix(in oklab, #0172ad 7%, transparent);
+  font-weight: 700;
+}
+.pico .rating-scorecard-table .rating-scorecard-heavy th {
+  border-left: 3px solid #0172ad;
+  padding-left: calc(0.85rem - 3px);
+}
+.pico .rating-scorecard-levels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 0.75rem;
+  align-items: center;
+  margin-top: 0.25rem;
+}
+.pico .rating-scorecard-levels .regulatory-badge {
+  font-size: 0.9375rem;
+}
+@media (max-width: 36rem) {
+  .pico .rating-scorecard-table {
+    font-size: 1rem;
+  }
+  .pico .rating-scorecard-table th,
+  .pico .rating-scorecard-table td {
+    padding: 0.6rem 0.55rem;
+  }
 }
 .pico .rating-field-list,
 .pico .rating-threshold-list {

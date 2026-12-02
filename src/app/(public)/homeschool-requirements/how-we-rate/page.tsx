@@ -11,6 +11,7 @@ import {
   SUBMISSION_POINTS,
   MODERATE_SCORE_AT,
   HIGH_SCORE_AT,
+  PAPERWORK_FIELDS_IN_SCORE,
   REQUIREMENT_FIELDS_IN_SCORE,
   SCORED_FIELD_LABELS,
   getRegulatoryLevelLabel,
@@ -50,6 +51,43 @@ export const metadata: Metadata = {
     images: ['/og/lesson-hollow-collage-og.png'],
   },
 }
+
+type ScorecardRow = {
+  key: string
+  label: string
+  required: number
+  some: number
+  heavy?: boolean
+}
+
+const SCORECARD_ROWS: ScorecardRow[] = [
+  ...PAPERWORK_FIELDS_IN_SCORE.map((field) => ({
+    key: field,
+    label: SCORED_FIELD_LABELS[field],
+    required: PAPERWORK_POINTS.required,
+    some: PAPERWORK_POINTS.some,
+  })),
+  {
+    key: 'assessmentRequirement',
+    label: SCORED_FIELD_LABELS.assessmentRequirement,
+    required: ASSESSMENT_POINTS.required,
+    some: ASSESSMENT_POINTS.some,
+  },
+  {
+    key: 'programApproval',
+    label: 'Program approval',
+    required: APPROVAL_POINTS.required,
+    some: APPROVAL_POINTS.some,
+    heavy: true,
+  },
+  {
+    key: 'submissionForReview',
+    label: SCORED_FIELD_LABELS.submissionForReview,
+    required: SUBMISSION_POINTS.required,
+    some: SUBMISSION_POINTS.some,
+    heavy: true,
+  },
+]
 
 export default function HowWeRatePage() {
   const states = [...getAllStates()].sort((a, b) => a.state.localeCompare(b.state))
@@ -95,6 +133,48 @@ export default function HowWeRatePage() {
           <summary>Important legal notice</summary>
           <p>{homeschoolData.disclaimer}</p>
         </details>
+      </section>
+
+      <section className="rating-scorecard" aria-labelledby="rating-scorecard-heading">
+        <h2 id="rating-scorecard-heading">Point system at a glance</h2>
+        <p>
+          Here is the quick scorecard. Required means the usual homeschool path must meet it. Some options means it applies only under certain legal paths.
+        </p>
+        <div className="rating-scorecard-wrap">
+          <table className="rating-scorecard-table">
+            <caption>Points added for each tracked requirement</caption>
+            <thead>
+              <tr>
+                <th scope="col">Requirement</th>
+                <th scope="col">Required</th>
+                <th scope="col">Some options</th>
+              </tr>
+            </thead>
+            <tbody>
+              {SCORECARD_ROWS.map((row) => (
+                <tr
+                  key={row.key}
+                  className={row.heavy ? 'rating-scorecard-heavy' : undefined}
+                >
+                  <th scope="row">{row.label}</th>
+                  <td>{row.required}</td>
+                  <td>{row.some}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <div className="rating-scorecard-levels" aria-label="Regulation level thresholds">
+          <span className="regulatory-badge regulatory-low">
+            Low 0 to {MODERATE_SCORE_AT - 1}
+          </span>
+          <span className="regulatory-badge regulatory-moderate">
+            Moderate {MODERATE_SCORE_AT} to {HIGH_SCORE_AT - 1}
+          </span>
+          <span className="regulatory-badge regulatory-high">
+            High {HIGH_SCORE_AT} or more
+          </span>
+        </div>
       </section>
 
       <section className="rating-rules">
