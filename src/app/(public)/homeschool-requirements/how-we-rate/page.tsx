@@ -138,7 +138,7 @@ export default function HowWeRatePage() {
       <section className="rating-scorecard" aria-labelledby="rating-scorecard-heading">
         <h2 id="rating-scorecard-heading">Point system at a glance</h2>
         <p>
-          Here is the quick scorecard. Required means the usual homeschool path must meet it. Some options means it applies only under certain legal paths.
+          Here is the quick scorecard. Always Required means every family on the usual homeschool path must meet it. Sometimes Required means it applies only under some of the state&apos;s legal homeschool options.
         </p>
         <div className="rating-scorecard-wrap">
           <table className="rating-scorecard-table">
@@ -146,8 +146,8 @@ export default function HowWeRatePage() {
             <thead>
               <tr>
                 <th scope="col">Requirement</th>
-                <th scope="col">Required</th>
-                <th scope="col">Some options</th>
+                <th scope="col">Always Required</th>
+                <th scope="col">Sometimes Required</th>
               </tr>
             </thead>
             <tbody>
