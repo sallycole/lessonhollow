@@ -1,53 +1,109 @@
 import type {
   RegulatoryLevel,
+  RequirementField,
   RequirementStatus,
   StateRequirement,
   StateRequirementRecord,
 } from './types'
 import { REQUIREMENT_FIELD_LABELS } from './acronyms'
 
-/** Points for each of the six tracked requirements. */
-export const REQUIREMENT_POINTS: Record<RequirementStatus, number> = {
-  required: 2,
-  some: 1,
+/**
+ * Points for ordinary paperwork kept at home: notice, subjects, instruction
+ * time, recordkeeping, and teacher qualifications.
+ */
+export const PAPERWORK_POINTS: Record<RequirementStatus, number> = {
+  required: 1,
+  some: 0.5,
+  none: 0,
+}
+
+/** Points for testing or assessment requirements. */
+export const ASSESSMENT_POINTS: Record<RequirementStatus, number> = {
+  required: 3,
+  some: 1.5,
   none: 0,
 }
 
 /**
  * Extra points when a public authority must approve the homeschool program.
- * This is weighted more than one ordinary requirement because the family
- * cannot legally begin (or, under some options, cannot use that option)
- * without that approval.
+ * Weighted with submission for review because the family cannot legally begin
+ * (or, under some options, cannot use that option) without that approval.
  */
 export const APPROVAL_POINTS: Record<RequirementStatus, number> = {
-  required: 4,
-  some: 2,
+  required: 5,
+  some: 2.5,
   none: 0,
 }
 
+/**
+ * Points when the family must submit plans, reports, portfolios, test results,
+ * or evaluations to a public official or school district for review. Filing a
+ * plain notice of intent does not count.
+ */
+export const SUBMISSION_POINTS: Record<RequirementStatus, number> = {
+  required: 5,
+  some: 2.5,
+  none: 0,
+}
+
+/** @deprecated Use PAPERWORK_POINTS. Kept for any older imports during transition. */
+export const REQUIREMENT_POINTS = PAPERWORK_POINTS
+
 /** A score at or above this number is moderate regulation (below it is low). */
-export const MODERATE_SCORE_AT = 5
+export const MODERATE_SCORE_AT = 7
 
 /** A score at or above this number is high regulation. */
-export const HIGH_SCORE_AT = 10
+export const HIGH_SCORE_AT = 12
 
 export const HOW_WE_RATE_PATH = '/homeschool-requirements/how-we-rate'
 
-export const REQUIREMENT_FIELDS_IN_SCORE = [
+/** Ordinary paperwork fields scored at PAPERWORK_POINTS. */
+export const PAPERWORK_FIELDS_IN_SCORE = [
   'noticeRequirement',
   'subjects',
   'instructionRequirement',
-  'assessmentRequirement',
   'recordkeepingRequirement',
   'teacherQualifications',
-] as const
+] as const satisfies readonly RequirementField[]
 
-export function pointsForRequirement(status: RequirementStatus): number {
-  return REQUIREMENT_POINTS[status]
+/**
+ * All tracked requirement fields shown on the how we rate page, in display order.
+ * Assessment and submission for review use their own point tables.
+ */
+export const REQUIREMENT_FIELDS_IN_SCORE = [
+  ...PAPERWORK_FIELDS_IN_SCORE,
+  'assessmentRequirement',
+  'submissionForReview',
+] as const satisfies readonly RequirementField[]
+
+export function pointsForPaperwork(status: RequirementStatus): number {
+  return PAPERWORK_POINTS[status]
+}
+
+export function pointsForAssessment(status: RequirementStatus): number {
+  return ASSESSMENT_POINTS[status]
 }
 
 export function pointsForApproval(status: RequirementStatus): number {
   return APPROVAL_POINTS[status]
+}
+
+export function pointsForSubmission(status: RequirementStatus): number {
+  return SUBMISSION_POINTS[status]
+}
+
+/** @deprecated Use pointsForPaperwork. */
+export function pointsForRequirement(status: RequirementStatus): number {
+  return pointsForPaperwork(status)
+}
+
+export function pointsForTrackedField(
+  field: RequirementField,
+  status: RequirementStatus,
+): number {
+  if (field === 'assessmentRequirement') return pointsForAssessment(status)
+  if (field === 'submissionForReview') return pointsForSubmission(status)
+  return pointsForPaperwork(status)
 }
 
 export function regulationScoreFromParts(
@@ -55,7 +111,7 @@ export function regulationScoreFromParts(
   programApproval: RequirementStatus,
 ): number {
   const requirementPoints = REQUIREMENT_FIELDS_IN_SCORE.reduce(
-    (sum, field) => sum + pointsForRequirement(requires[field]),
+    (sum, field) => sum + pointsForTrackedField(field, requires[field]),
     0,
   )
   return requirementPoints + pointsForApproval(programApproval)
@@ -153,3 +209,14 @@ export function countStatesByLevel(states: StateRequirement[]) {
 /** Human-readable field names used on the rating page. */
 export const SCORED_FIELD_LABELS: Record<(typeof REQUIREMENT_FIELDS_IN_SCORE)[number], string> =
   REQUIREMENT_FIELD_LABELS
+
+/** Highest score if every tracked item and program approval is required. */
+export function maxRegulationScore(): number {
+  const paperworkMax = PAPERWORK_FIELDS_IN_SCORE.length * PAPERWORK_POINTS.required
+  return (
+    paperworkMax +
+    ASSESSMENT_POINTS.required +
+    SUBMISSION_POINTS.required +
+    APPROVAL_POINTS.required
+  )
+}

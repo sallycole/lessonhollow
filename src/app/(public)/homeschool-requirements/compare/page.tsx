@@ -139,6 +139,13 @@ function StateColumn({ state }: { state: StateRequirement }) {
             {renderSourceRefs(state, 'teacherQualifications', src)}
           </dd>
         </div>
+        <div>
+          <dt>Submission for official review</dt>
+          <dd>
+            {x(state.submissionForReview)}
+            {renderSourceRefs(state, 'submissionForReview', src)}
+          </dd>
+        </div>
       </dl>
 
       {state.legalOptions.length > 1 && (
