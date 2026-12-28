@@ -7,7 +7,7 @@ import { createAcronymExpander } from '@/content/homeschool-requirements/acronym
 
 const PAGE_URL = `${SITE_URL}/homeschool-requirements`
 const title = 'Homeschool Requirements by State'
-const description = 'Homeschool laws and requirements for all 50 U.S. states plus D.C. Notice, subjects, testing, recordkeeping, and teacher qualifications.'
+const description = 'Compare homeschool laws for all 50 states and Washington, D.C., including notice, subjects, testing, recordkeeping, and teacher rules.'
 const lastReviewed = '2026-12-28'
 
 export const metadata: Metadata = {
@@ -89,13 +89,13 @@ export default function HomeschoolRequirementsPage() {
         <span className="last-reviewed">Last reviewed: {lastReviewed}</span>
       </section>
 
-      <section className="homeschool-federal-update">
+      <section className="homeschool-quick-links">
         <h2>Federal student aid update (December 23, 2026)</h2>
         <p>
-          H.R. 6392, the Home School Graduation Recognition Act (119th Congress), was signed into law by President Donald Trump on December 23, 2026. It amends Section 484(d) of the Higher Education Act of 1965, clarifying that a student who completes secondary school education in a home school setting treated as a home school or private school under state law counts as a high school graduate for federal student aid purposes.
+          House Resolution 6392 (H.R. 6392), the Home School Graduation Recognition Act (119th Congress), was signed into law by President Donald Trump on December 23, 2026. It amends Section 484(d) of the Higher Education Act of 1965, replacing the old &quot;Students Who Are Not High School Graduates&quot; heading with &quot;Students From Non-Traditional Settings&quot; and clarifying that a student who completes secondary school education in a home school setting treated as a home school or private school under state law counts as a high school graduate for federal student aid purposes.
         </p>
         <p>
-          State laws still govern how a family completes homeschooling (notice, subjects, testing, and recordkeeping). This federal law confirms that qualifying homeschool graduates may apply for federal student aid, such as the Free Application for Federal Student Aid (FAFSA), on the same basis as other high school graduates.
+          Parents still follow their state&apos;s homeschool law to complete high school and issue a homeschool diploma. H.R. 6392 confirms that qualifying homeschool graduates may apply for federal student aid, including the Free Application for Federal Student Aid (FAFSA), on the same basis as other high school graduates.
         </p>
       </section>
 
