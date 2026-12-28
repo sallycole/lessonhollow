@@ -313,6 +313,7 @@ const stateRecords: StateRequirementRecord[] = [
     submissionForReview: 'Under the home-based education statute, test or evaluation results at grades 3, 5, 7, 9, and 11 must be submitted to the school district that received the notice of intent, or to a Colorado independent or parochial school (with the school name given to the district). Families enrolled in an independent or parochial umbrella school are not under that filing rule.',
     requires: { noticeRequirement: 'required', subjects: 'required', instructionRequirement: 'required', assessmentRequirement: 'required', recordkeepingRequirement: 'required', teacherQualifications: 'none', submissionForReview: 'some' },
     programApproval: 'none',
+    additionalNotes: 'On December 9, 2026, the Colorado State Board of Education voted 8 to 1 to adopt permanent rules for state funded, part time homeschool enrichment programs, requiring school districts, charter schools, and Boards of Cooperative Educational Services (BOCES) to directly operate those programs rather than outsourcing operations to private groups (local education providers may still contract with private groups for individual classes). These rules apply to publicly funded part time enrichment programs, not to independent homeschool compliance requirements.',
     sources: [
       {
         title: 'Colorado Department of Education Homeschool Information',
@@ -333,7 +334,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'recordkeepingRequirement', 'teacherQualifications', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-02'
+    lastReviewed: '2026-12-28'
   },
   {
     state: 'Connecticut',
@@ -1470,6 +1471,7 @@ const stateRecords: StateRequirementRecord[] = [
     submissionForReview: 'No submission of plans, reports, portfolios, or assessments. The local board does not review the program.',
     requires: { noticeRequirement: 'none', subjects: 'none', instructionRequirement: 'none', assessmentRequirement: 'none', recordkeepingRequirement: 'none', teacherQualifications: 'none', submissionForReview: 'none' },
     programApproval: 'none',
+    additionalNotes: 'Pending legislation: On December 17, 2026, New Jersey Senate Bill 5013 (S5013, Assembly counterpart A5965), sponsored by Sen. John Burzichelli, passed the Senate by a recorded roll call of 23 to 14 (with 3 not voting) and was referred to the Assembly Education Committee. If enacted, S5013 would require parents of children not attending public school to file an annual withdrawal form and wellness evaluation form (physical examination within 30 days) with their resident school district. This bill is not yet law, and the requirements above reflect current New Jersey law.',
     sources: [
       {
         title: 'New Jersey Department of Education Homeschooling Questions and Answers',
@@ -1479,7 +1481,7 @@ const stateRecords: StateRequirementRecord[] = [
         supports: ['noticeRequirement', 'subjects', 'instructionRequirement', 'assessmentRequirement', 'teacherQualifications', 'submissionForReview']
       }
     ],
-    lastReviewed: '2026-12-02',
+    lastReviewed: '2026-12-28',
     unverifiedItems: ['recordkeepingRequirement']
   },
   {
