@@ -1013,11 +1013,11 @@ const stateRecords: StateRequirementRecord[] = [
       },
       {
         title: 'Maryland State Department of Education Homeschooling',
-        url: 'https://msde.maryland.gov/academics-0/home-instruction',
+        url: 'https://msde.maryland.gov/academics/homeschooling',
         description: 'Official home instruction page and forms'
       }
     ],
-    lastReviewed: '2026-12-02'
+    lastReviewed: '2027-01-01'
   },
   {
     state: 'Massachusetts',
