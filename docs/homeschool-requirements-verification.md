@@ -1965,3 +1965,38 @@ From hslda.org/legal map legend and state pages, plus the October 2026 summary t
 - HSLDA rates Vermont moderate (matches our new moderate label after the 2023 law change)
 - Our high set also includes Maine and North Dakota; HSLDA's published four-tier summary places those in moderate. We did not hand-adjust scores to force an HSLDA match.
 
+---
+
+## January 2027 monthly review (2027-01-01)
+
+Reviewed all 50 states and the District of Columbia against official legislature, code, regulation, and education department sources. Checked the watch list from December 2026 and confirmed that no homeschool laws took effect on January 1, 2027. The December 28, 2026 update (pull request #42) added notes about House Resolution 6392, New Jersey Senate Bill 5013, and the Colorado State Board of Education vote; those remain accurate and unchanged.
+
+### State field changes
+
+None. No state homeschool requirements changed since the December 2026 review.
+
+### Link check (2027-01-01)
+
+All source links were tested with a browser user agent. The same sites that returned 403 to automated requests in December 2026 (California Legislative Information, Colorado Department of Education, Delaware Department of Education, Florida Department of Education, Missouri Department of Elementary and Secondary Education, Westlaw New York Codes Rules and Regulations, Rhode Island Department of Education, Virginia Department of Education) still return 403 and are not treated as broken. Illinois General Assembly and Tennessee Department of Education timed out but opened with readable content in separate tests.
+
+One link was broken:
+
+- **Maryland**: The MSDE home instruction page moved from `https://msde.maryland.gov/academics-0/home-instruction` (now 404) to `https://msde.maryland.gov/academics/homeschooling` (returns 200 with official home instruction requirements). Updated in data.ts.
+
+### Watch list status
+
+- **Connecticut Public Act 26-37**: Still takes effect for the 2027-28 school year (withdrawal form and Department of Children and Families records check from July 1, 2027; annual October 1 intent-to-educate form from July 1, 2028). The Connecticut notice mark remains `none` for the current 2026-27 school year.
+- **New Jersey Senate Bill 5013 / Assembly Bill 5965**: S5013 passed the Senate 23-14 on December 17, 2026 and was referred to the Assembly Education Committee the same day. Companion bill A5965 was introduced December 17, 2026 and is also pending in the Assembly Education Committee. No hearing scheduled as of January 1, 2027. Not yet law; New Jersey entry already reflects the December 17 Senate passage.
+- **Illinois House Bill 2827**: Still in House Rules Committee since April 11, 2025. Will die with the 104th General Assembly in January 2027. Not law.
+- **New Hampshire House Bill 1268**: Sections 11-20 take effect January 1, 2027, but those sections govern pharmacy benefits managers, not home education. The home education provisions (sections 1-10, RSA 193-A rewrite) already took effect July 1, 2026 and are reflected in the data.
+
+### Checked, no tracked-field change
+
+All 50 states and the District of Columbia were checked against official sources. No state homeschool laws or regulations changed since December 2026. The notes added December 28, 2026 (H.R. 6392, NJ S5013, CO State Board vote) remain accurate.
+
+### Watch list (not yet in effect or not yet law)
+
+- Connecticut Public Act 26-37: switch notice toward some or required after July 1, 2027; annual form from the 2028-29 school year.
+- New Jersey Senate Bill 5013 / Assembly Bill 5965: pending in Assembly Education Committee.
+- New Hampshire SB 269 (2027 session): introduced, would restructure home education again. Not yet law.
+
